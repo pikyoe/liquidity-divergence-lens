@@ -1,5 +1,7 @@
 # Liquidity Divergence Lens
 
+![Two price lines start together, then diverge — CEX flat, Solana rising](screenshots/hero.jpg)
+
 **The price you see isn't the price you can trade on Solana.**
 
 For tokenized stocks, ETFs and gold, this dashboard compares what you get
@@ -11,20 +13,30 @@ Built for the [Long Tail hackathon](https://superteam.fun/earn/hackathon/long-ta
 (CoinGecko API x Superteam Earn), **Analytics, Data & Media** track.
 Submissions close 15 Dec 2026 23:59 UTC; results 22 Dec 2026.
 
-## Headline findings (snapshot 8 Dec 2026, US market open)
+## Headline findings (snapshot 8 Dec 2026, 20:59 UTC — right at the US market close)
 
-- **Premiums are tiny while US markets are open: −20 to +5 bps.** The two
-  venues agree on price — the gap lives in the spread, not the price.
-- **Solana spreads run 2–60× wider than CEX.** META: 16.0% on Solana vs
-  0.41% on CEX (39.5×). AAPL: 9.1% vs 0.15% (60×).
-- **Solana is a thin slice of every asset: 1.4–11.2% of 24h volume.**
-  TSLA is the highest at 11.2%.
-- **Gold (XAU) has zero Solana presence** — $417.6M of 24h volume, none of
+- **Premiums: −32.8 to +33.9 bps.** NVDA +33.9, META −32.8. The series is
+  young (one point every 30 minutes) and this snapshot lands on the close,
+  which is where the premium is expected to move.
+- **Solana spreads run 1.7–27× wider than CEX.** META: 14.5% on Solana vs
+  0.54% on CEX (26.7×). AAPL: 7.4% vs 0.36% (20.8×).
+- **Solana is a thin slice of every asset: 1.5–11.3% of 24h volume**
+  (excluding gold, which has no Solana market). TSLA is the highest at 11.3%.
+- **Gold (XAU) has zero Solana presence** — $409.5M of 24h volume, none of
   it on a Solana DEX.
 
 The premium is expected to blow out when US markets close and over weekends,
-when CEX reference prices freeze and Solana keeps trading. The history charts
-track that as the collector runs.
+when CEX reference prices freeze and Solana keeps trading. That is a
+hypothesis, not an observation yet: the history charts track it as the
+collector runs, and the series does not cover a full close or weekend yet.
+
+## Sharing
+
+Every asset detail has a share bar: download a 1200×675 share card as PNG
+or SVG (one big number, the venue colours, source line included) or copy a
+pre-written post text for X. The overview has a "Copy headline summary"
+button with the same treatment. The hero also shows whether the US market is
+open or closed right now, and every view shows the snapshot time and age.
 
 ## Screenshots
 
@@ -33,6 +45,8 @@ track that as the collector runs.
 ![Asset detail — Meta (META)](screenshots/detail-meta.png)
 
 ![Methodology](screenshots/methodology.png)
+
+![Mobile layout, 390 px](screenshots/mobile.png)
 
 ## Setup
 
@@ -86,7 +100,7 @@ mode-600 temp config file; it never appears in the app, in logs, or in the repo.
 Every number in the dashboard comes from the CoinGecko Pro API:
 
 - `/rwas/list` — the universe of tokenized assets (1,912: 1,584 stocks,
-  316 ETFs, 12 commodities). The basket is the 8 most-traded: NVDA, TSLA,
+  316 ETFs, 12 commodities). The basket is 8 of the largest: NVDA, TSLA,
   AAPL, MSFT, AMZN, GOOGL, META and XAU (gold).
 - `/rwas/{id}/tickers` — the workhorse. For each asset it lists every market
   with price, 24h volume and bid/ask spread. CEX and Solana prices, the
@@ -102,7 +116,7 @@ every data view.
 
 Solana is the other half of every comparison. A market counts as a Solana DEX
 when its identifier contains raydium, orca, meteora, whirlpool, phoenix or
-lifinity; the dashboard shows each asset's Solana VWAP, Solana volume share,
+lifinity, or is byreal or pancakeswap-v3-solana; the dashboard shows each asset's Solana VWAP, Solana volume share,
 Solana spread and the per-market Solana DEX breakdown (Raydium CLMM, Orca,
 Meteora, …). The whole question the project asks — can you actually trade a
 tokenized stock on Solana at the quoted price? — is only answerable with
@@ -125,6 +139,12 @@ assets. Everything here comes from the tickers feed.
 - **Solana share.** Solana DEX 24h volume / total 24h volume.
 - **Spread.** Average `bid_ask_spread_percentage` across the venue's markets.
   Spread ratio = Solana spread / CEX spread.
+- **Other venues.** Markets that are neither a named CEX nor a Solana DEX —
+  mostly on-chain DEXes outside Solana — are counted separately and shown in
+  the asset detail with their share of volume. They belong to neither side of
+  the comparison, so the CEX and Solana figures never silently include them.
+  CEX coverage of total volume runs 17–94% by asset (META is the lowest,
+  gold the highest); the rest is Solana plus other venues.
 - **Divergence score (ours, 0–100).** 40 points from the premium (full marks
   at |25| bps), 40 from the spread ratio (full marks at 10×), 20 from
   thinness (full marks when Solana share is under 10%). An asset with no
@@ -137,6 +157,7 @@ assets. Everything here comes from the tickers feed.
 ```text
 app/                  static dashboard (index.html, styles.css, app.js)
 collector.py          snapshot collector: /rwas/{id}/tickers -> data/
+rwa_common.py         shared venue split, VWAP, spread and fetch helpers
 probe.py              original prototype of the metric (same formulas)
 refresh.sh            ./refresh.sh re-snapshots the basket
 data/
