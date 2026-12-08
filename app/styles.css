@@ -1,26 +1,46 @@
-/* Liquidity Divergence Lens — editorial broadsheet identity.
-   Warm paper, ink text, two flat venue colours used everywhere:
-   CEX is steel blue, Solana is vermilion. No gradients, no glow,
-   no purple. Serif display type, hairline rules, flat SVG charts. */
+/* Liquidity Divergence Lens — "Capital in motion" visual language.
+   Cream paper, dark teal ink, grotesque-sans display type (Archivo),
+   numbered small-caps section labels, dark rules, dense rule-topped
+   panels with a big number + a small chart each. No boxed cards.
+   Venue colours never change: CEX is steel blue, Solana is vermilion.
+   The teal/gold/coral of the reference is used only for neutral ink,
+   text and accents that do not encode a venue. */
 :root {
-  --paper: #f6f1e7;
-  --paper-2: #fffdf7;
-  --paper-3: #ece4d0;
-  --ink: #191510;
-  --ink-2: #4a4438;
-  --muted: #6f675a;
-  --rule: #d9d0bd;
-  --rule-soft: #e4dcc8;
+  --paper: #f4f1e5;
+  --paper-2: #fbf9f1;
+  --paper-3: #e9e3cf;
+  --teal-ink: #0f2b27;
+  --ink: #1c2a26;
+  --ink-2: #3c4a45;
+  --muted: #5f6f6a;
+  --rule: #d8d2bd;
+  --rule-soft: #e3ddc9;
   --cex: #0e5e8a;
   --cex-soft: #dbe9f1;
   --sol: #e2480c;
+  /* Deepened vermilion for vermilion TEXT ≤14px: #e2480c on our paper is
+     only 3.59:1 (below the 4.5:1 small-text threshold); #b8380a is 5.14:1
+     on #f4f1e5, 5.17:1 on #f6f1e7, 4.53:1 on #e9e3cf. Large bars, lines
+     and display numbers keep #e2480c. */
+  --sol-text: #b8380a;
   --sol-soft: #fbe3d6;
-  --pos: #e2480c;
+  --pos: #b8380a;
   --neg: #0e5e8a;
   --bad: #c22f2f;
   --link: #0e5e8a;
+  --display: "Archivo", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
 * { box-sizing: border-box; }
+/* Tabular monospace for every numeric in the app: bps, spreads, volumes,
+   timestamps, axis ticks. Archivo stays for display headings and big
+   numbers; the system sans stays for UI labels. If the font CDNs are
+   unreachable the stacks fall back to local fonts, so the layout never breaks. */
+td.num, th.num, .bar-label strong, .bar-note strong,
+.meta, .chart .tick, .dumbbell text, .mb-val, .sb-lab, .rb-labels {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
 body {
   margin: 0;
   background: var(--paper);
@@ -29,101 +49,234 @@ body {
   font-size: 15px;
   line-height: 1.55;
 }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 28px; }
 a { color: var(--link); }
 code { background: var(--paper-3); padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
 
+/* ---------- masthead ---------- */
 .hero {
   background: var(--paper);
-  border-top: 6px solid var(--ink);
+  border-top: 6px solid var(--teal-ink);
   border-bottom: 1px solid var(--rule);
-  padding: 30px 0 20px;
+  padding: 26px 0 22px;
 }
-.eyebrow { color: var(--muted); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 10px; }
-h1 { font-family: Georgia, "Times New Roman", serif; font-size: 46px; line-height: 1.05; margin: 0 0 8px; letter-spacing: -0.01em; }
-.tagline { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 21px; color: var(--ink); margin: 0 0 12px; }
-.tagline em { font-style: italic; color: var(--sol); }
-.sub { color: var(--ink-2); max-width: 720px; margin: 0 0 12px; }
+.hero-grid { display: flex; gap: 40px; align-items: flex-start; justify-content: space-between; }
+.hero-main { flex: 1; min-width: 0; }
+.masthead-dashes { display: flex; gap: 6px; margin: 0 0 14px; }
+.masthead-dashes .dash { display: block; width: 30px; height: 6px; border-radius: 3px; }
+.dash-cex { background: var(--cex); }
+.dash-sol { background: var(--sol); }
+.dash-ink { background: var(--teal-ink); }
+.eyebrow { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 10px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: 54px; line-height: 1.0; margin: 0 0 10px; letter-spacing: -0.02em; color: var(--teal-ink); }
+.tagline { font-size: 20px; color: var(--ink); margin: 0 0 12px; }
+.tagline em { font-style: normal; color: var(--sol); font-weight: 700; }
 .meta { color: var(--muted); font-size: 13px; margin: 0; }
 .meta strong { color: var(--ink); }
 
-.motif { margin: 18px 0 4px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 10px 0 4px; }
-.motif svg { width: 100%; height: auto; display: block; }
-.motif .motif-cap { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
-.motif .motif-cap .sw-cex, .motif .motif-cap .sw-sol { vertical-align: -1px; }
+/* finding-first hero strip: the strongest verified finding as a huge number */
+.hero-finding { border-top: 2px solid var(--teal-ink); margin-top: 20px; padding-top: 14px; display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; }
+.hf-num { font-family: var(--display); font-weight: 800; font-size: 56px; line-height: 1; letter-spacing: -0.02em; color: var(--teal-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hf-num .hf-unit { font-size: 22px; font-weight: 700; color: var(--muted); }
+.hf-body { flex: 1; min-width: 260px; }
+.hf-label { color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; margin: 2px 0 4px; }
+.hf-text { color: var(--ink-2); font-size: 14px; margin: 0; }
+.hf-text strong { color: var(--ink); }
+.hf-sub { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+.hf-actions { margin: 10px 0 0; }
+.hf-method { flex-basis: 100%; color: var(--muted); font-size: 12px; margin: 12px 0 0; border-top: 1px solid var(--rule-soft); padding-top: 8px; }
+.hero-side { flex: 0 0 auto; text-align: right; padding-top: 6px; }
+.live-pill { display: inline-block; background: var(--teal-ink); color: var(--paper); border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.live-pill .dot { margin-right: 8px; }
+.side-label { color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 10px 2px 0; }
 
-h2 { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
-h3 { font-size: 16px; margin: 18px 0 8px; }
+/* ---------- numbered sections ---------- */
+.sec-label { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 40px 0 4px; }
+h2 { font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: -0.01em; color: var(--teal-ink); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 2px solid var(--teal-ink); }
+h3 { font-family: var(--display); font-weight: 700; font-size: 17px; color: var(--teal-ink); margin: 0 0 8px; }
 .hint { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
 .foot-note { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
 
 .legend { font-size: 13px; color: var(--ink-2); margin: 0 0 10px; }
+.sort-label { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
 .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin: 0 5px 0 12px; vertical-align: -1px; }
 .swatch:first-child { margin-left: 0; }
 .sw-cex { background: var(--cex); }
 .sw-sol { background: var(--sol); }
 
+/* ---------- finding panels: rule-topped, big number + small chart ---------- */
 .cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin: 26px 0 6px;
+  gap: 28px;
+  margin: 30px 0 6px;
 }
 .card {
-  background: var(--paper-2);
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  border-top: 2px solid var(--teal-ink);
+  border-radius: 0;
+  padding: 10px 6px 0 0;
 }
-.card .label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; }
-.card .big { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 700; margin: 4px 0 2px; line-height: 1.1; }
+.card .label { color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; }
+.card .panel-title { font-family: var(--display); font-weight: 700; font-size: 19px; color: var(--teal-ink); margin: 4px 0 2px; letter-spacing: -0.01em; }
+.card .big { font-family: var(--display); font-weight: 800; font-size: 38px; line-height: 1.05; margin: 4px 0 2px; letter-spacing: -0.02em; color: var(--teal-ink); font-variant-numeric: tabular-nums; }
+.card .big-sm { font-size: 28px; }
 .card .big .unit { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; color: var(--muted); }
 .card .note { color: var(--muted); font-size: 13px; }
+.panel-copy { margin: 10px 0 0; }
 .card .accent-sol { color: var(--sol); }
 .card .accent-bad { color: var(--bad); }
 .card .accent-pos { color: var(--pos); }
+.panel-viz { margin-top: 12px; }
 
+/* mini two-bar comparison (CEX vs Solana) inside a panel */
+.mini-bars { display: flex; flex-direction: column; gap: 6px; }
+.mb-row { display: flex; align-items: center; gap: 8px; }
+.mb-lab { flex: 0 0 30px; font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--muted); }
+.mb-track { flex: 1; height: 10px; background: var(--paper-3); }
+.mb-fill { height: 100%; }
+.mb-cex { background: var(--cex); }
+.mb-sol { background: var(--sol); }
+.mb-val { flex: 0 0 auto; font-size: 11px; font-weight: 600; color: var(--ink); }
+
+/* diverging premium-range bar, centred on 0 */
+.range-bar { margin-top: 4px; }
+.rb-track { position: relative; height: 12px; background: var(--paper-3); }
+.rb-neg { position: absolute; top: 0; bottom: 0; background: var(--cex); }
+.rb-pos { position: absolute; top: 0; bottom: 0; background: var(--sol); }
+.rb-zero { position: absolute; top: -2px; bottom: -2px; left: 50%; width: 2px; background: var(--teal-ink); }
+.rb-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+/* eight tiny vertical bars: Solana share per asset */
+.share-bars { display: flex; align-items: flex-end; gap: 6px; height: 64px; border-bottom: 1px solid var(--rule); padding-bottom: 0; }
+.sb { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
+.sb-fill { width: 100%; max-width: 18px; background: var(--sol); }
+.sb-lab { font-size: 9px; color: var(--muted); margin-top: 3px; line-height: 1; }
+
+/* ---------- tables: hairlines, no box ---------- */
 .table-scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; font-size: 14px; }
-th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--rule-soft); }
-thead th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; background: var(--paper-3); }
+table { width: 100%; border-collapse: collapse; background: transparent; border: none; border-radius: 0; font-size: 14px; }
+th, td { padding: 8px 8px; text-align: left; border-bottom: 1px solid var(--rule); }
+thead th { color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; background: transparent; border-bottom: 2px solid var(--teal-ink); }
 tbody tr:last-child td { border-bottom: none; }
 tbody tr.clickable { cursor: pointer; }
-tbody tr.clickable:hover td { background: #f3ecdb; }
+tbody tr.clickable:hover td { background: #ece5d2; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 td .ticker { color: var(--muted); font-size: 12px; white-space: nowrap; }
-.prem-pos { color: var(--sol); font-weight: 700; }
-.prem-neg { color: var(--cex); font-weight: 700; }
-.pill {
-  display: inline-block; padding: 2px 9px; border-radius: 3px;
-  font-size: 12px; font-weight: 700; white-space: nowrap; color: #fff;
-}
-.pill-tight { background: #2e7d4f; }
-.pill-widening { background: #b98a12; }
-.pill-wide { background: #d95d1e; }
-.pill-extreme { background: #c22f2f; }
+/* Premium / gap values are neutral ink with a sign. Venue colours encode
+   venues only (dumbbell dots, bars, legend) — never direction. */
+.prem-pos { color: var(--ink); font-weight: 700; }
+.prem-neg { color: var(--ink); font-weight: 700; }
+/* divergence score as a thin horizontal bar (replaces the coloured pills) */
+.score-bar { display: inline-flex; align-items: center; gap: 8px; }
+.score-track { display: block; position: relative; width: 72px; height: 8px; background: var(--paper-3); }
+/* tick at 50 — the "actionable" threshold — on the shared 0–100 scale */
+.score-tick { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 2px; background: var(--teal-ink); }
+.score-th-sub { display: block; font-size: 9px; font-weight: 600; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
+.score-fill { display: block; height: 100%; }
+.score-fill-tight { background: #0f2b27; }
+.score-fill-widening { background: #b98a12; }
+.score-fill-wide { background: #d95d1e; }
+.score-fill-extreme { background: #c22f2f; }
+.score-text { font-size: 12px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+/* stacked segment bar under the score: the real formula components, widths
+   on the shared 0–100 scale so the segments stack to the score itself.
+   Premium = teal ink, spread ratio = vermilion, thinness = amber.
+   Values live in the title attribute (hover/tap). */
+.score-cell { display: inline-flex; flex-direction: column; gap: 3px; align-items: flex-end; }
+.score-seg { display: flex; width: 72px; height: 4px; background: var(--paper-3); }
+.score-seg .seg { display: block; height: 100%; }
+.seg-prem { background: #0f2b27; }
+.seg-spread { background: #e2480c; }
+.seg-thin { background: #b98a12; }
+.score-seg-lg { width: 100%; height: 6px; margin-top: 10px; }
+.seg-legend { color: var(--muted); font-size: 12px; font-family: var(--mono); margin: 6px 0 0; }
+tr.top-row td { background: #ece5d2; }
 .na { color: var(--muted); }
+.spark { display: block; }
 
-.bars-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.bar-card { background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px; padding: 16px; }
+/* ---------- detail: flat panels, dark top rules ---------- */
+.bars-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.bar-card { background: transparent; border: none; border-top: 2px solid var(--teal-ink); border-radius: 0; padding: 12px 0 0; }
 .bar-row { margin: 12px 0; }
 .bar-row .bar-label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
-.bar-track { height: 14px; background: var(--paper-3); border-radius: 3px; overflow: hidden; }
-.bar-fill { height: 100%; border-radius: 3px; }
+.bar-track { height: 14px; background: var(--paper-3); border-radius: 0; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 0; }
 .bar-cex { background: var(--cex); }
 .bar-sol { background: var(--sol); }
+.bar-neutral { background: var(--teal-ink); }
+
+/* Volume-split donut: ring of total 24h volume, echoing panel 03 of the
+   "Capital in motion" reference (ring + big centre number). Cream paper,
+   dark teal ink, hairline rules, no gradients. */
+.donut-wrap { display: flex; gap: 20px; align-items: center; margin-top: 6px; }
+.donut-card { grid-column: 1 / -1; } /* full row: the bars-grid has 5 cards, a lone half-row would look unfinished */
+.donut-svg { width: 170px; height: 170px; flex: none; }
+.donut-num { font-family: var(--display); font-weight: 800; font-size: 30px; fill: var(--teal-ink); font-variant-numeric: tabular-nums; }
+.donut-cap { font-family: var(--mono); font-size: 10.5px; fill: var(--muted); }
+.donut-legend { flex: 1; min-width: 0; max-width: 560px; }
+.donut-leg-row { display: grid; grid-template-columns: 14px 1fr auto auto; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid var(--rule-soft); font-size: 13px; }
+.donut-swatch { width: 12px; height: 12px; display: inline-block; align-self: center; }
+.donut-leg-vol, .donut-leg-pct { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.donut-leg-pct { color: var(--muted); min-width: 44px; text-align: right; }
+@media (max-width: 560px) {
+  .donut-svg { width: 140px; height: 140px; }
+  .donut-wrap { gap: 12px; }
+}
 .bar-note { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
 
-.chart-block { background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px; padding: 16px; margin-top: 16px; }
+.chart-block { background: transparent; border: none; border-top: 2px solid var(--teal-ink); border-radius: 0; padding: 12px 0 0; margin-top: 28px; }
 .chart-block h3 { margin-top: 0; }
 .chart svg { width: 100%; height: auto; display: block; }
-.chart .axis { stroke: var(--bad); stroke-width: 1; stroke-dasharray: 4 3; }
+/* chart draw-on-load: the main line draws in once, under 1s. Screenshots
+   wait past it, so captures always show the finished state. */
+.chart path.draw { stroke-dasharray: 100; stroke-dashoffset: 100; animation: drawline 0.8s ease-out forwards; }
+@keyframes drawline { to { stroke-dashoffset: 0; } }
+.chart .axis { stroke: var(--teal-ink); stroke-width: 1.5; }
+.chart .end-label { font-size: 12px; font-weight: 700; fill: var(--teal-ink); font-family: var(--mono); }
 .chart .grid { stroke: var(--rule-soft); }
 .chart .tick { fill: var(--muted); font-size: 11px; }
-.chart .closed { fill: #d8cfb8; opacity: 0.55; }
+.chart .closed { fill: #e8e0d0; opacity: 0.6; }
+.chart .closed-label { font-size: 10px; }
 .chart .dot { fill: var(--paper-2); stroke-width: 2; }
+.chart .close-rule { stroke: var(--teal-ink); stroke-width: 1; stroke-dasharray: 5 4; opacity: 0.55; }
+.chart .close-label { font-size: 10px; }
+.chart .crosshair line { stroke: var(--teal-ink); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.7; }
+.chart .ch-label { font-size: 11px; fill: var(--ink); }
 
-.markets-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+/* large divergence gauge in the detail view: same 0–100 scale as the table */
+.gauge-card { grid-column: 1 / -1; }
+.gauge { margin: 12px 0 4px; }
+.gauge-track { position: relative; height: 16px; background: var(--paper-3); }
+.gauge-tick { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--teal-ink); }
+.gauge-labels { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 4px; }
+.dumbbell-cell { min-width: 150px; }
+.dumbbell-cell .dumbbell { width: 160px; max-width: 100%; height: auto; display: block; }
+.dumbbell .db-gap { font-weight: 700; }
+.dumbbell-card { grid-column: 1 / -1; }
+.dumbbell-card .dumbbell { width: 100%; height: auto; display: block; }
+
+/* live share-card preview */
+.card-preview { margin: 0 0 18px; }
+.card-preview .preview-label { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+.card-preview img { display: block; width: 100%; max-width: 640px; height: auto; border: 1px solid var(--rule); border-radius: 0; background: var(--paper-2); }
+
+.markets-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+/* single collapsible "Trading venues" section (replaces the two side-by-side
+   top-5 tables). Grouped rows carry a venue chip each; the toggle defaults
+   to open and collapses on click. */
+.venues { border-top: 2px solid var(--teal-ink); padding: 12px 0 0; margin-top: 28px; }
+.venues-toggle { display: flex; align-items: baseline; gap: 10px; width: 100%; background: transparent; border: none; padding: 0; margin: 0 0 8px; cursor: pointer; text-align: left; font: inherit; }
+.venues-toggle h3 { margin: 0; }
+.venues-count { color: var(--muted); font-size: 13px; }
+.venues-caret { margin-left: auto; color: var(--teal-ink); font-size: 13px; transition: transform 0.2s; }
+.venues-toggle.collapsed .venues-caret { transform: rotate(-90deg); }
+.venue-chip { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: #ffffff; padding: 2px 7px; border-radius: 2px; white-space: nowrap; }
+.chip-cex { background: #0e5e8a; }
+/* Deepened vermilion for the small white chip text: white on #e2480c is
+   4.14:1, white on #b8380a is 5.93:1. */
+.chip-sol { background: #b8380a; }
 table.mini { font-size: 13px; }
 table.mini th, table.mini td { padding: 7px 10px; }
 
@@ -132,24 +285,43 @@ table.mini th, table.mini td { padding: 7px 10px; }
 #method li strong { color: var(--ink); }
 
 footer { border-top: 1px solid var(--rule); margin: 36px 0 40px; padding-top: 16px; color: var(--muted); font-size: 13px; }
-.error { background: #fbe3d6; border: 1px solid var(--bad); color: #7f1d1d; border-radius: 4px; padding: 14px 16px; margin: 24px 0; }
+.error { background: #fbe3d6; border: 1px solid var(--bad); color: #7f1d1d; border-radius: 0; padding: 14px 16px; margin: 24px 0; }
 
+@media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+}
 @media (max-width: 760px) {
-  .cards { grid-template-columns: repeat(2, 1fr); }
-  .bars-grid, .markets-grid { grid-template-columns: 1fr; }
-  h1 { font-size: 32px; }
+  .wrap { padding: 0 18px; }
+  .hero-grid { flex-direction: column; gap: 16px; }
+  .hero-side { text-align: left; padding-top: 0; }
+  .bars-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 36px; }
+  .hf-num { font-size: 40px; }
+  .hero-finding { gap: 12px; }
+  .cards { grid-template-columns: 1fr; }
+  .card .big { font-size: 32px; }
+  .card .big-sm { font-size: 28px; }
+  .card .panel-title { font-size: 18px; }
 }
 
-/* market status (hero) */
-#market-status { font-weight: 600; color: var(--ink); }
+/* market status (hero pill) — the LIVE dot pulses so liveness is visible
+   in the first frame. */
+#market-status { font-weight: 700; color: var(--paper); }
+.live-pill .dot { animation: pulse-dot 2s ease-in-out infinite; }
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) {
+  .live-pill .dot { animation: none; }
+  .chart path.draw { animation: none; stroke-dashoffset: 0; }
+}
 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
-.dot-open { background: #2e7d32; }
-.dot-closed { background: #b3261e; }
+.dot-open { background: #7dd87d; }
+.dot-closed { background: #e0655a; }
 
 /* share bar + buttons */
-.share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 18px; padding: 12px 14px; background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px; }
-.share-label { font-weight: 700; }
-.btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 4px; padding: 8px 14px; cursor: pointer; }
-.btn:hover { background: var(--ink); color: var(--paper); }
+.share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 18px; padding: 12px 14px; background: transparent; border: 1px solid var(--rule); border-radius: 0; }
+.share-label { font-weight: 700; color: var(--teal-ink); }
+.btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--teal-ink); border-radius: 0; padding: 8px 14px; cursor: pointer; }
+.btn-small { padding: 5px 10px; font-size: 13px; }
+.btn:hover { background: var(--teal-ink); color: var(--paper); }
 .share-status { color: var(--muted); font-size: 14px; }
 .chart .na { color: var(--muted); font-size: 15px; padding: 24px 0; }
