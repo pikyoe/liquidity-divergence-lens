@@ -13,17 +13,24 @@ Built for the [Long Tail hackathon](https://superteam.fun/earn/hackathon/long-ta
 (CoinGecko API x Superteam Earn), **Analytics, Data & Media** track.
 Submissions close 15 Dec 2026 23:59 UTC; results 22 Dec 2026.
 
-## Headline findings (snapshot 8 Dec 2026, 20:59 UTC — right at the US market close)
+## Headline findings (snapshot 8 Dec 2026, 23:15 UTC)
 
-- **Premiums: −32.8 to +33.9 bps.** NVDA +33.9, META −32.8. The series is
-  young (one point every 30 minutes) and this snapshot lands on the close,
-  which is where the premium is expected to move.
-- **Solana spreads run 1.7–27× wider than CEX.** META: 14.5% on Solana vs
-  0.54% on CEX (26.7×). AAPL: 7.4% vs 0.36% (20.8×).
-- **Solana is a thin slice of every asset: 1.5–11.3% of 24h volume**
+- **Premiums: −22.6 to +8.5 bps.** AAPL −22.6, NVDA +8.5. The series is
+  young (one point every 30 minutes); the premium is expected to move
+  when US markets close and over weekends.
+- **Solana spreads run 1.5–5.3× wider than CEX (volume-weighted).**
+  AMZN: 0.76% on Solana vs 0.14% on CEX (5.3×). NVDA: 0.61% vs 0.16%
+  (3.7×). The largest effective trade gap is NVDA at +38.8 bps.
+- **Solana is a thin slice of every asset: 1.6–11.3% of 24h volume**
   (excluding gold, which has no Solana market). TSLA is the highest at 11.3%.
-- **Gold (XAU) has zero Solana presence** — $409.5M of 24h volume, none of
+- **Gold (XAU) has zero Solana presence** — $385.0M of 24h volume, none of
   it on a Solana DEX.
+
+Spreads are volume-weighted averages over tickers that are not flagged
+stale or anomalous — see "How the numbers are made". (An earlier version
+used a plain average: one stale Meteora pool for META, 135.6% spread on
+$17K of volume, dragged it to 14.5% and a 27× headline. That was wrong
+and was fixed on 8 Dec 2026; the history series restarted at the fix.)
 
 The premium is expected to blow out when US markets close and over weekends,
 when CEX reference prices freeze and Solana keeps trading. That is a
@@ -118,7 +125,9 @@ Solana is the other half of every comparison. A market counts as a Solana DEX
 when its identifier contains raydium, orca, meteora, whirlpool, phoenix or
 lifinity, or is byreal or pancakeswap-v3-solana; the dashboard shows each asset's Solana VWAP, Solana volume share,
 Solana spread and the per-market Solana DEX breakdown (Raydium CLMM, Orca,
-Meteora, …). The whole question the project asks — can you actually trade a
+Meteora, …). The venue lists live in the snapshot file
+(`data/divergence-snapshot.json`), so the collector and the app read the
+same lists and can never drift apart. The whole question the project asks — can you actually trade a
 tokenized stock on Solana at the quoted price? — is only answerable with
 Solana onchain market data.
 
@@ -135,10 +144,21 @@ assets. Everything here comes from the tickers feed.
   in the pair's target currency, so SOL pairs read ~2.17 and would corrupt
   the average.
 - **Premium (bps).** (Solana VWAP − CEX VWAP) / CEX VWAP × 10,000. Positive
-  means you pay more on Solana.
+  means you pay more on Solana. The premium is versus the tokenized CEX
+  price, not the underlying stock: while the US market is closed the CEX
+  reference can be stale, so the premium then measures the tokenized CEX
+  quote against live Solana trading, not the stock itself.
 - **Solana share.** Solana DEX 24h volume / total 24h volume.
-- **Spread.** Average `bid_ask_spread_percentage` across the venue's markets.
-  Spread ratio = Solana spread / CEX spread.
+- **Spread.** Volume-weighted average `bid_ask_spread_percentage` across
+  the venue's markets, weighted by `converted_volume.usd`. Tickers
+  CoinGecko flags `is_stale` or `is_anomaly` are excluded. A plain average
+  would let one tiny illiquid pool dominate: on 8 Dec 2026 a single stale
+  Meteora pool for META showed a 135.6% spread on $17K of volume and
+  dragged the plain average to 14.5%, while the volume-weighted spread
+  for the same feed was 0.6%. The spread ratio is Solana spread / CEX
+  spread. The history series restarted on 8 Dec 2026 (~23:15 UTC) when
+  this method replaced the plain average; earlier rows are archived in
+  `data/history-20261208-spread-method-v1.jsonl` and are not mixed in.
 - **Other venues.** Markets that are neither a named CEX nor a Solana DEX —
   mostly on-chain DEXes outside Solana — are counted separately and shown in
   the asset detail with their share of volume. They belong to neither side of
@@ -148,9 +168,17 @@ assets. Everything here comes from the tickers feed.
 - **Divergence score (ours, 0–100).** 40 points from the premium (full marks
   at |25| bps), 40 from the spread ratio (full marks at 10×), 20 from
   thinness (full marks when Solana share is under 10%). An asset with no
-  Solana market at all scores 100. Bands: 0–24 Tight, 25–49 Widening,
+  Solana market at all is not scored (shown as —): an absent market is not
+  the most divergent market. Bands: 0–24 Tight, 25–49 Widening,
   50–74 Wide, 75–100 Extreme. The score is our own computation, not a
   CoinGecko field — the app labels it as such wherever it appears.
+  Why these thresholds: 25 bps is about half a typical CEX spread, so beyond
+  it the dislocation is bigger than the cost of trading it away on CEX;
+  10× is one order of magnitude, beyond which the on-chain market is
+  effectively unusable for size; under 10% of volume, a venue is a satellite
+  and price discovery happens elsewhere. The weights (40/40/20) and
+  saturations are kept as first defined and are not tuned to any asset's
+  rank.
 
 ## Project structure
 
@@ -161,8 +189,11 @@ rwa_common.py         shared venue split, VWAP, spread and fetch helpers
 probe.py              original prototype of the metric (same formulas)
 refresh.sh            ./refresh.sh re-snapshots the basket
 data/
-  divergence-snapshot.json   latest snapshot, 8 assets
+  divergence-snapshot.json   latest snapshot, 8 assets (with venue lists
+                             and spread method stamped on it)
   history.jsonl              one row per asset per run (time series)
+  history-20261208-spread-method-v1.jsonl   rows from the old plain-average
+                             spread method, archived, not mixed in
   tickers-<id>.json          raw tickers per asset (detail view)
 screenshots/          README screenshots
 ```
