@@ -6,35 +6,32 @@
 <title>Liquidity Divergence Lens — tokenized stocks on Solana vs CEX</title>
 <meta name="description" content="For tokenized stocks, ETFs and gold, the price you see is not the price you can trade on Solana. Premium, volume share and spread: CEX vs Solana DEX, from live CoinGecko data.">
 <link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Long Tail Hackathon &middot; Analytics, Data &amp; Media &middot; CoinGecko API on Solana</p>
-    <h1>Liquidity Divergence Lens</h1>
-    <p class="tagline">The price you see isn&rsquo;t the price you can trade on <em>Solana</em>.</p>
-    <p class="sub">For tokenized stocks, ETFs and gold we compare what you get on Solana
-    DEXes against centralized exchanges: the premium or discount in basis points,
-    Solana&rsquo;s share of volume, and how much wider the bid/ask spread runs on-chain.</p>
-    <p class="meta">
-      <span id="market-status">&hellip;</span><br>
-      Snapshot <strong id="snap-ts">&hellip;</strong>
-      <span id="snap-age"></span><br>
-      <a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a>
-      &middot; Divergence scores are computed by us, not CoinGecko fields.
-    </p>
-    <div class="motif" aria-hidden="true">
-      <svg viewBox="0 0 1000 110" role="img">
-        <line x1="20" y1="92" x2="980" y2="92" stroke="#d9d0bd" stroke-width="1"/>
-        <line x1="20" y1="78" x2="980" y2="72" stroke="#0e5e8a" stroke-width="3"/>
-        <polyline points="20,78 350,74 650,52 980,16" fill="none" stroke="#e2480c" stroke-width="3"/>
-        <circle cx="20" cy="78" r="4" fill="#191510"/>
-        <text x="30" y="72" font-size="12" fill="#6f675a">both venues quote the same price</text>
-        <text x="900" y="62" font-size="13" font-weight="700" fill="#0e5e8a" text-anchor="end">CEX</text>
-        <text x="980" y="12" font-size="13" font-weight="700" fill="#e2480c" text-anchor="end">SOLANA</text>
-      </svg>
-      <p class="motif-cap">The two lines start together. The gap between them is the spread, not the price.</p>
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <div class="masthead-dashes" aria-hidden="true"><span class="dash dash-cex"></span><span class="dash dash-sol"></span><span class="dash dash-ink"></span></div>
+      <p class="eyebrow">Long Tail Hackathon &middot; Analytics, Data &amp; Media &middot; CoinGecko API on Solana</p>
+      <h1>Liquidity Divergence Lens</h1>
+      <p class="tagline">The price you see isn&rsquo;t the price you can trade on <em>Solana</em>.</p>
+      <p class="meta">
+        Snapshot <strong id="snap-ts">&hellip;</strong>
+        <span id="snap-age"></span><br>
+        <a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a>
+        &middot; Divergence scores are computed by us, not CoinGecko fields.
+      </p>
     </div>
+    <div class="hero-side">
+      <div class="live-pill"><span id="market-status">&hellip;</span></div>
+      <p class="side-label">Live data &middot; CoinGecko API</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div id="hero-finding" class="hero-finding" aria-label="Strongest finding in this snapshot"></div>
   </div>
 </header>
 
@@ -42,11 +39,13 @@
   <section id="findings" aria-label="Headline findings"></section>
 
   <section id="overview">
-    <h2>Overview &mdash; 8 tokenized assets</h2>
+    <p class="sec-label">05 / Overview</p>
+    <h2>8 tokenized assets</h2>
     <p class="hint">Click a row for the asset detail: price and spread comparison, per-market
     breakdown and the divergence history. Prices are volume-weighted across markets
     (VWAP), in USD.</p>
     <p class="legend"><span class="swatch sw-cex"></span>Centralized exchanges <span class="swatch sw-sol"></span>Solana DEXes</p>
+    <p class="sort-label">Sorted by divergence &darr; &mdash; highest first</p>
     <div class="table-scroll">
       <table id="overview-table">
         <thead>
@@ -55,19 +54,25 @@
             <th class="num">CEX price</th>
             <th class="num">Solana price</th>
             <th class="num">Premium</th>
+            <th class="num">Trend</th>
+            <th class="num">Exec gap</th>
             <th class="num">Sol share</th>
             <th class="num">Spread CEX</th>
             <th class="num">Spread Sol</th>
             <th class="num">Spr. ratio</th>
-            <th class="num">Score</th>
+            <th class="num">Score<br><span class="score-th-sub">50 &middot; actionable</span></th>
           </tr>
         </thead>
         <tbody id="overview-body"></tbody>
       </table>
     </div>
     <p class="foot-note">Premium = (Solana VWAP &minus; CEX VWAP) / CEX VWAP, in basis points.
-    Spread = average bid/ask spread across the asset&rsquo;s markets in each venue.
-    Gold (XAU) has no Solana DEX market at all.</p>
+    Spread = volume-weighted average bid/ask spread across the asset&rsquo;s
+    markets in each venue (see Methodology). Gold (XAU) has no Solana DEX
+    market at all and is not scored. Score 0&ndash;100: higher means
+    greater divergence. Score = premium (max 40, full at |25| bps) + spread ratio
+    (max 40, full at 10&times;) + thinness (max 20, full when Solana share &lt; 10%);
+    the small segments under each score bar show the three components.</p>
     <p><button id="copy-summary" class="btn">Copy headline summary</button>
     <span id="summary-status" class="share-status" role="status"></span></p>
   </section>
@@ -82,10 +87,12 @@
       <button id="share-copy" class="btn">Copy post text</button>
       <span id="share-status" class="share-status" role="status"></span>
     </div>
+    <div id="card-preview" class="card-preview" aria-label="Live share-card preview"></div>
     <div id="detail-bars" class="bars-grid"></div>
     <div class="chart-block">
       <h3>Premium over time (bps)</h3>
       <p class="hint">Shaded bands are hours the US market is closed (NYSE 09:30&ndash;16:00 ET).
+      The dashed line marks the 16:00 ET close (13:00 on early-close days).
       The series grows as the collector runs every 30 minutes.</p>
       <div id="chart-premium" class="chart"></div>
     </div>
@@ -93,19 +100,32 @@
       <h3>Solana spread over time (%)</h3>
       <div id="chart-spread" class="chart"></div>
     </div>
-    <div class="markets-grid">
-      <div>
-        <h3>Top CEX markets by volume</h3>
-        <table class="mini"><thead><tr><th>Market</th><th class="num">Price</th><th class="num">24h vol</th><th class="num">Spread</th></tr></thead><tbody id="cex-markets"></tbody></table>
-      </div>
-      <div>
-        <h3>Top Solana DEX markets by volume</h3>
-        <table class="mini"><thead><tr><th>Market</th><th class="num">Price</th><th class="num">24h vol</th><th class="num">Spread</th></tr></thead><tbody id="sol-markets"></tbody></table>
+    <div class="venues">
+      <button class="venues-toggle" id="venues-toggle" type="button" aria-expanded="true" aria-controls="venues-body">
+        <h3>Trading venues</h3>
+        <span class="venues-count" id="venues-count"></span>
+        <span class="venues-caret" aria-hidden="true">&#9662;</span>
+      </button>
+      <div id="venues-body">
+        <div class="table-scroll">
+          <table class="mini"><thead><tr><th>Venue</th><th>Market</th><th class="num">Price</th><th class="num">24h vol</th><th class="num">Spread</th></tr></thead><tbody id="venues-markets"></tbody></table>
+        </div>
       </div>
     </div>
   </section>
 
+  <section id="divergence-chart">
+    <p class="sec-label">06 / Divergence over time</p>
+    <h2 id="divergence-title">Premium over time</h2>
+    <p class="hint" id="divergence-hint"></p>
+    <div id="chart-overview" class="chart"></div>
+    <p class="foot-note">Premium in bps. Positive means you pay more on Solana than on CEX.
+    Shaded bands are hours the US market is closed; the dashed line marks the
+    16:00 ET close (13:00 on early-close days). The large endpoint marker is the latest snapshot.</p>
+  </section>
+
   <section id="method">
+    <p class="sec-label">07 / Methodology</p>
     <h2>How the numbers are made</h2>
     <ul>
       <li><strong>Source.</strong> Every number comes from CoinGecko&rsquo;s
@@ -120,24 +140,52 @@
       (Binance, Coinbase, Kraken, Bybit, OKX, Gate, KuCoin, Poloniex, BigONE, KCEX,
       BloFin, MEXC and others). Markets that are neither — mostly on-chain DEXes
       outside Solana — are counted as other venues and shown separately in the
-      asset detail; they belong to neither side of this comparison.</li>
+      asset detail; they belong to neither side of this comparison. The venue
+      lists live in the snapshot file (<code>data/divergence-snapshot.json</code>),
+      so the collector and this app can never drift apart.</li>
       <li><strong>VWAP.</strong> Each venue&rsquo;s price is the volume-weighted average
       of <code>converted_last.usd</code> across its markets, weighted by
       <code>converted_volume.usd</code>. We never use the raw <code>last</code> field:
       it is quoted in the pair&rsquo;s target currency, so SOL pairs read ~2.17 and
       would corrupt the average.</li>
       <li><strong>Premium (bps).</strong> (Solana VWAP &minus; CEX VWAP) / CEX VWAP &times; 10,000.
-      Positive means you pay more on Solana; negative means you pay less.</li>
+      Positive means you pay more on Solana; negative means you pay less.
+      The premium is versus the tokenized CEX price, not the underlying
+      stock: while the US market is closed the CEX reference can be stale,
+      so the premium then measures the tokenized CEX quote against live
+      Solana trading, not the stock itself.
+      An observed premium is not an executable arbitrage opportunity: crossing
+      the spread, fees and available liquidity change the price you actually realise.</li>
+      <li><strong>Effective trade cost (ours).</strong> The CEX mid is the CEX VWAP.
+      Solana executable price = CEX VWAP &times; (1 + premium/10,000 + Solana spread/200):
+      the CEX mid adjusted by the premium in basis points plus half the Solana spread,
+      i.e. the cost of crossing the spread on Solana. The effective gap in bps is
+      premium + 50 &times; Solana spread %. It is an estimate from the tickers feed,
+      not a live quote, and not a slippage estimate &mdash; the feed carries spread %
+      but no orderbook depth, so no trade-size slippage is computed anywhere in this app.</li>
       <li><strong>Solana share.</strong> Solana DEX 24h volume divided by total 24h
       volume across all markets.</li>
-      <li><strong>Spread.</strong> The average <code>bid_ask_spread_percentage</code>
-      across the venue&rsquo;s markets. The spread ratio is Solana spread / CEX spread.</li>
+      <li><strong>Spread.</strong> The volume-weighted average of
+      <code>bid_ask_spread_percentage</code> across the venue&rsquo;s markets,
+      weighted by <code>converted_volume.usd</code>. Tickers CoinGecko flags
+      <code>is_stale</code> or <code>is_anomaly</code> are excluded. A plain
+      average would let one tiny illiquid pool dominate: on 8 Dec 2026 a
+      single stale Meteora pool for META showed a 135.6% spread on $17K of
+      volume and dragged the plain average to 14.5%, while the
+      volume-weighted spread for the same feed was 0.6%. The spread ratio
+      is Solana spread / CEX spread.</li>
       <li><strong>Divergence score (ours, 0&ndash;100).</strong> 40 points from the premium
       (full marks at |25| bps), 40 from the spread ratio (full marks at 10&times;),
       20 from thinness (full marks when Solana share is under 10%). An asset with
-      no Solana market at all scores 100. Bands: 0&ndash;24 Tight, 25&ndash;49 Widening,
+      no Solana market at all is not scored (shown as &mdash;): an absent market is
+      not the most divergent market. Bands: 0&ndash;24 Tight, 25&ndash;49 Widening,
       50&ndash;74 Wide, 75&ndash;100 Extreme. The score is our own computation, not a
-      CoinGecko field.</li>
+      CoinGecko field.
+      Why these thresholds: 25 bps is about half a typical CEX spread, so beyond
+      it the dislocation is bigger than the cost of trading it away on CEX;
+      10&times; is one order of magnitude, beyond which the on-chain market is
+      effectively unusable for size; under 10% of volume, a venue is a satellite
+      and price discovery happens elsewhere.</li>
       <li><strong>What we do not use.</strong> CoinGecko&rsquo;s onchain token endpoints
       do not index RWA mints (both NVDA Solana mints return 404, including on
       GeckoTerminal), so there is no onchain pool-depth data for these assets.
@@ -146,7 +194,12 @@
       assets every 30 minutes into <code>data/history.jsonl</code>. The charts
       above grow as it runs; the premium is expected to blow out when US markets
       close and over weekends, when CEX reference prices freeze and Solana keeps
-      trading.</li>
+      trading. The series restarted on 8 Dec 2026 (~23:15 UTC) when the spread
+      method changed from a plain average to a volume-weighted average with
+      stale/anomaly filtering; earlier rows (plain-average spreads, unfiltered
+      tickers) are archived in
+      <code>data/history-20261208-spread-method-v1.jsonl</code> and are not
+      mixed into these charts.</li>
     </ul>
   </section>
 
