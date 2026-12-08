@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidity Divergence Lens — tokenized stocks on Solana vs CEX</title>
+<meta name="description" content="For tokenized stocks, ETFs and gold, the price you see is not the price you can trade on Solana. Premium, volume share and spread: CEX vs Solana DEX, from live CoinGecko data.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Long Tail Hackathon &middot; Analytics, Data &amp; Media &middot; CoinGecko API on Solana</p>
+    <h1>Liquidity Divergence Lens</h1>
+    <p class="tagline">The price you see isn&rsquo;t the price you can trade on Solana.</p>
+    <p class="sub">For tokenized stocks, ETFs and gold we compare what you get on Solana
+    DEXes against centralized exchanges: the premium or discount in basis points,
+    Solana&rsquo;s share of volume, and how much wider the bid/ask spread runs on-chain.</p>
+    <p class="meta">
+      Snapshot <strong id="snap-ts">&hellip;</strong>
+      <span id="snap-age"></span><br>
+      <a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a>
+      &middot; Divergence scores are computed by us, not CoinGecko fields.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="findings" aria-label="Headline findings"></section>
+
+  <section id="overview">
+    <h2>Overview &mdash; 8 tokenized assets</h2>
+    <p class="hint">Click a row for the asset detail: price and spread comparison, per-market
+    breakdown and the divergence history. Prices are volume-weighted across markets
+    (VWAP), in USD.</p>
+    <div class="table-scroll">
+      <table id="overview-table">
+        <thead>
+          <tr>
+            <th>Asset</th>
+            <th class="num">CEX price</th>
+            <th class="num">Solana price</th>
+            <th class="num">Premium</th>
+            <th class="num">Sol share</th>
+            <th class="num">Spread CEX</th>
+            <th class="num">Spread Sol</th>
+            <th class="num">Spr. ratio</th>
+            <th class="num">Score</th>
+          </tr>
+        </thead>
+        <tbody id="overview-body"></tbody>
+      </table>
+    </div>
+    <p class="foot-note">Premium = (Solana VWAP &minus; CEX VWAP) / CEX VWAP, in basis points.
+    Spread = average bid/ask spread across the asset&rsquo;s markets in each venue.
+    Gold (XAU) has no Solana DEX market at all.</p>
+  </section>
+
+  <section id="detail" hidden>
+    <h2 id="detail-title"></h2>
+    <p class="hint"><a href="#" id="back-link">&larr; Back to overview</a></p>
+    <div id="detail-bars" class="bars-grid"></div>
+    <div class="chart-block">
+      <h3>Premium over time (bps)</h3>
+      <p class="hint">Shaded bands are hours the US market is closed (NYSE 09:30&ndash;16:00 ET).
+      The series grows as the collector runs every 30 minutes.</p>
+      <div id="chart-premium" class="chart"></div>
+    </div>
+    <div class="chart-block">
+      <h3>Solana spread over time (%)</h3>
+      <div id="chart-spread" class="chart"></div>
+    </div>
+    <div class="markets-grid">
+      <div>
+        <h3>Top CEX markets by volume</h3>
+        <table class="mini"><thead><tr><th>Market</th><th class="num">Price</th><th class="num">24h vol</th><th class="num">Spread</th></tr></thead><tbody id="cex-markets"></tbody></table>
+      </div>
+      <div>
+        <h3>Top Solana DEX markets by volume</h3>
+        <table class="mini"><thead><tr><th>Market</th><th class="num">Price</th><th class="num">24h vol</th><th class="num">Spread</th></tr></thead><tbody id="sol-markets"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <h2>How the numbers are made</h2>
+    <ul>
+      <li><strong>Source.</strong> Every number comes from CoinGecko&rsquo;s
+      <code>/rwas/{id}/tickers</code> endpoint (Pro API, Analyst plan), which lists
+      every market trading a tokenized asset with its price, 24h volume and
+      bid/ask spread. The basket is the 8 most-traded tokenized assets:
+      NVDA, TSLA, AAPL, MSFT, AMZN, GOOGL, META and XAU (gold).</li>
+      <li><strong>CEX vs Solana.</strong> A market counts as a Solana DEX when its
+      identifier contains raydium, orca, meteora, whirlpool, phoenix or lifinity.
+      A market counts as a CEX when it is one of the major centralized exchanges
+      (Binance, Coinbase, Kraken, Bybit, OKX, Gate, KuCoin and others).</li>
+      <li><strong>VWAP.</strong> Each venue&rsquo;s price is the volume-weighted average
+      of <code>converted_last.usd</code> across its markets, weighted by
+      <code>converted_volume.usd</code>. We never use the raw <code>last</code> field:
+      it is quoted in the pair&rsquo;s target currency, so SOL pairs read ~2.17 and
+      would corrupt the average.</li>
+      <li><strong>Premium (bps).</strong> (Solana VWAP &minus; CEX VWAP) / CEX VWAP &times; 10,000.
+      Positive means you pay more on Solana; negative means you pay less.</li>
+      <li><strong>Solana share.</strong> Solana DEX 24h volume divided by total 24h
+      volume across all markets.</li>
+      <li><strong>Spread.</strong> The average <code>bid_ask_spread_percentage</code>
+      across the venue&rsquo;s markets. The spread ratio is Solana spread / CEX spread.</li>
+      <li><strong>Divergence score (ours, 0&ndash;100).</strong> 40 points from the premium
+      (full marks at |25| bps), 40 from the spread ratio (full marks at 10&times;),
+      20 from thinness (full marks when Solana share is under 10%). An asset with
+      no Solana market at all scores 100. Bands: 0&ndash;24 Tight, 25&ndash;49 Widening,
+      50&ndash;74 Wide, 75&ndash;100 Extreme. The score is our own computation, not a
+      CoinGecko field.</li>
+      <li><strong>What we do not use.</strong> CoinGecko&rsquo;s onchain token endpoints
+      do not index RWA mints (both NVDA Solana mints return 404, including on
+      GeckoTerminal), so there is no onchain pool-depth data for these assets.
+      Everything here comes from the tickers feed.</li>
+      <li><strong>History.</strong> <code>collector.py</code> snapshots the same 8
+      assets every 30 minutes into <code>data/history.jsonl</code>. The charts
+      above grow as it runs; the premium is expected to blow out when US markets
+      close and over weekends, when CEX reference prices freeze and Solana keeps
+      trading.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Data: <a href="https://www.coingecko.com/en/api">CoinGecko API</a> (Pro, Analyst plan).
+    Solana DEX markets are Raydium, Orca, Meteora, Whirlpool, Phoenix and Lifinity.
+    Computed scores and labels are ours, not CoinGecko fields.</p>
+    <p>Refresh the data: <code>python3 collector.py</code> (needs a CoinGecko API key
+    in <code>.env</code>, see README) or <code>./refresh.sh</code>. Then reload this page.</p>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
