@@ -13,17 +13,33 @@ const ASSETS = {
   "gold":              { name: "Gold",     ticker: "XAU",   kind: "Commodity" },
   "meta-platforms":    { name: "Meta",     ticker: "META",  kind: "Stock" },
 };
-const ORDER = ["nvidia", "tesla", "apple", "microsoft", "amazon", "alphabet-class-a", "gold", "meta-platforms"];
 const SOL_DEX_KEYS = ["raydium", "orca", "meteora", "whirlpool", "phoenix", "lifinity"];
-const CEX_IDS = new Set(["binance", "bitget", "lbank", "kraken", "coinbase-exchange", "bybit",
-  "okx", "gate", "kucoin", "crypto-com-exchange", "bitstamp", "gemini",
-  "bitfinex", "huobi", "mexc", "bitmart", "bingx", "bitrue"]);
+const SOL_DEX_IDS = new Set(["byreal", "pancakeswap-v3-solana"]);
+const CEX_IDS = new Set(["binance", "bitget", "lbank", "kraken", "coinbase-exchange", "gdax",
+  "bybit", "bybit_spot", "okx", "okex", "gate", "kucoin", "crypto-com-exchange", "crypto_com",
+  "bitstamp", "gemini", "bitfinex", "huobi", "mexc", "mxc", "bitmart", "bingx", "bitrue",
+  "poloniex", "bigone", "kcex", "blofin_spot", "whitebit", "coinw", "xt", "phemex",
+  "tapbit", "bitunix", "ourbit", "hotcoin_global", "digifinex", "deepcoin", "azbit",
+  "bitdelta", "bittime", "nami", "niza-global", "orangex", "xbo_com", "zoomex", "valr",
+  "btcc", "coinup", "bitazza", "bitbaby-exchange", "bitkan", "pionex", "hibt",
+  "deribit_spot", "cex", "nado-spot", "coinstore", "weex", "aivora-exchange", "grovex",
+  "bitcastle", "dinari", "ondo_global_markets"]);
+/* NYSE full-day closures in the window this project covers. */
+const NYSE_HOLIDAYS = new Set(["2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15"]);
 
 /* ---------- formatting ---------- */
 const fmtUsd = (v, d = 2) => v == null ? "—" : "$" + v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const fmtVol = v => v == null ? "—" : "$" + (v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : v >= 1e3 ? (v / 1e3).toFixed(0) + "K" : v.toFixed(0));
-const fmtBps = v => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(1) + " bps";
-const fmtPct = (v, d = 2) => v == null ? "—" : v.toFixed(d) + "%";
+const fmtBps = v => {
+  if (v == null) return "—";
+  if (Math.abs(v) < 0.05) v = 0;
+  return (v > 0 ? "+" : "") + v.toFixed(1) + " bps";
+};
+const fmtBpsNum = v => {
+  if (v == null) return "—";
+  if (Math.abs(v) < 0.05) return "0.0";
+  return (v > 0 ? "+" : "") + v.toFixed(1);
+};
 const fmtSpread = v => v == null ? "—" : v.toFixed(3) + "%";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -52,32 +68,83 @@ async function loadJSON(path) {
 async function loadHistory() {
   const res = await fetch("../data/history.jsonl");
   if (!res.ok) throw new Error("history.jsonl -> HTTP " + res.status);
-  return (await res.text()).split("\n").filter(Boolean).map(l => JSON.parse(l));
+  const rows = [];
+  const seen = new Set();
+  for (const line of (await res.text()).split("\n")) {
+    if (!line.trim()) continue;
+    let r;
+    try { r = JSON.parse(line); } catch (e) { continue; } // one corrupt line must not kill the app
+    const key = r.ts + "|" + r.id;
+    if (seen.has(key)) continue; // exact duplicate
+    seen.add(key);
+    rows.push(r);
+  }
+  return rows;
+}
+
+/* ---------- US market status (NYSE 09:30-16:00 ET, Mon-Fri) ---------- */
+function etNow(date = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", weekday: "short", year: "numeric",
+    month: "2-digit", day: "2-digit", hour: "numeric", minute: "numeric",
+    hourCycle: "h23",
+  }).formatToParts(date);
+  const o = {};
+  for (const p of parts) o[p.type] = p.value;
+  return { weekday: o.weekday, hour: +o.hour, minute: +o.minute,
+           dateStr: `${o.year}-${o.month}-${o.day}` };
+}
+function isTradingDay(dateStr, weekday) {
+  return weekday !== "Sat" && weekday !== "Sun" && !NYSE_HOLIDAYS.has(dateStr);
+}
+function marketIsOpen(now = new Date()) {
+  const et = etNow(now);
+  if (!isTradingDay(et.dateStr, et.weekday)) return false;
+  const mins = et.hour * 60 + et.minute;
+  return mins >= 570 && mins < 960;
+}
+function nextOpenLabel(now = new Date()) {
+  for (let i = 0; i < 8; i++) {
+    const d = new Date(now.getTime() + i * 86400000);
+    const et = etNow(d);
+    if (isTradingDay(et.dateStr, et.weekday)) {
+      return (i === 0 ? "today" : et.weekday) + " 09:30 ET";
+    }
+  }
+  return "next trading day 09:30 ET";
+}
+function renderMarketStatus() {
+  const el = document.getElementById("market-status");
+  if (!el) return;
+  el.innerHTML = marketIsOpen()
+    ? `<span class="dot open"></span>US market OPEN &middot; closes 16:00 ET`
+    : `<span class="dot closed"></span>US market CLOSED &middot; opens ${nextOpenLabel()} <span class="fine">(excl. US holidays)</span>`;
 }
 
 /* ---------- findings ---------- */
 function renderFindings(rows) {
   const withSol = rows.filter(r => r.sol_spread_pct != null && r.cex_spread_pct);
-  const widest = withSol.reduce((a, b) => b.sol_spread_pct > a.sol_spread_pct ? b : a);
-  const ratio = widest.sol_spread_pct / widest.cex_spread_pct;
   const premiums = rows.filter(r => r.premium_bps != null).map(r => r.premium_bps);
-  const shares = rows.filter(r => r.sol_share_pct != null).map(r => r.sol_share_pct);
-  const topShare = rows.filter(r => r.sol_share_pct != null).reduce((a, b) => b.sol_share_pct > a.sol_share_pct ? b : a);
+  const withShare = rows.filter(r => r.sol_share_pct != null && (r.solana_dex_tickers || 0) > 0);
+  const shares = withShare.map(r => r.sol_share_pct);
   const gold = rows.find(r => r.id === "gold");
+  const widest = withSol.length ? withSol.reduce((a, b) => b.sol_spread_pct > a.sol_spread_pct ? b : a) : null;
+  const topShare = withShare.length ? withShare.reduce((a, b) => b.sol_share_pct > a.sol_share_pct ? b : a) : null;
+  const ratio = widest ? widest.sol_spread_pct / widest.cex_spread_pct : null;
   document.getElementById("findings").innerHTML = `
     <div class="cards">
       <div class="card"><div class="label">Widest Solana spread</div>
-        <div class="big accent-bad">${fmtSpread(widest.sol_spread_pct)}</div>
-        <div class="note">${ASSETS[widest.id].name} on Solana vs ${fmtSpread(widest.cex_spread_pct)} on CEX &mdash; <strong>${ratio.toFixed(1)}&times; wider</strong></div></div>
-      <div class="card"><div class="label">Premiums, market open</div>
-        <div class="big">${Math.min(...premiums).toFixed(1)} <span class="unit">to</span> +${Math.max(...premiums).toFixed(1)} <span class="unit">bps</span></div>
-        <div class="note">Tiny while US markets are open. The premium is what should blow out after the close.</div></div>
+        <div class="big accent-bad">${widest ? fmtSpread(widest.sol_spread_pct) : "—"}</div>
+        <div class="note">${widest ? `${ASSETS[widest.id].name} on Solana vs ${fmtSpread(widest.cex_spread_pct)} on CEX &mdash; <strong>${ratio.toFixed(1)}&times; wider</strong>` : "No Solana spreads in this snapshot."}</div></div>
+      <div class="card"><div class="label">Premiums, latest snapshot</div>
+        <div class="big">${premiums.length ? `${fmtBpsNum(Math.min(...premiums))} <span class="unit">to</span> ${fmtBpsNum(Math.max(...premiums))} <span class="unit">bps</span>` : "—"}</div>
+        <div class="note">From the latest snapshot, taken at the US market close. This is the range to watch widen after hours.</div></div>
       <div class="card"><div class="label">Solana share of volume</div>
-        <div class="big">${Math.min(...shares).toFixed(1)}&ndash;${Math.max(...shares).toFixed(1)}<span class="unit">%</span></div>
-        <div class="note">Highest is ${ASSETS[topShare.id].name} at ${topShare.sol_share_pct.toFixed(1)}%. Solana is a thin slice of every asset.</div></div>
+        <div class="big">${shares.length ? `${Math.min(...shares).toFixed(1)}&ndash;${Math.max(...shares).toFixed(1)}<span class="unit">%</span>` : "—"}</div>
+        <div class="note">${topShare ? `Highest is ${ASSETS[topShare.id].name} at ${topShare.sol_share_pct.toFixed(1)}%. Solana is a thin slice of every asset.` : "No Solana volume in this snapshot."} Gold excluded: it has no Solana market.</div></div>
       <div class="card"><div class="label">Gold on Solana</div>
-        <div class="big accent-sol">${gold.solana_dex_tickers === 0 ? "0 markets" : gold.solana_dex_tickers + " markets"}</div>
-        <div class="note">XAU has ${fmtVol(gold.total_volume_usd)} of 24h volume and none of it on Solana.</div></div>
+        <div class="big accent-sol">${gold ? (gold.solana_dex_tickers === 0 ? "0 markets" : gold.solana_dex_tickers + " markets") : "—"}</div>
+        <div class="note">${gold ? `XAU has ${fmtVol(gold.total_volume_usd)} of 24h volume and none of it on Solana.` : "No gold row in this snapshot."}</div></div>
     </div>`;
 }
 
@@ -113,18 +180,25 @@ function barRow(label, valueText, pct, cls) {
 function renderDetail(row, tickers, historyRows) {
   const a = ASSETS[row.id];
   const s = divergenceScore(row);
+  CURRENT_ROW = row;
   document.getElementById("detail-title").textContent = `${a.name} (${a.ticker}) — divergence ${s.score} · ${s.label}`;
   const maxSpread = Math.max(row.cex_spread_pct || 0, row.sol_spread_pct || 0, 0.01);
   const premScale = 50; // bps shown on the premium bar
-  const premPct = row.premium_bps == null ? 0 : Math.min(Math.abs(row.premium_bps) / premScale, 1) * 50;
+  const hasPrem = row.premium_bps != null;
+  const premPct = hasPrem ? Math.min(Math.abs(row.premium_bps) / premScale, 1) * 50 : 0;
+  const premNote = hasPrem
+    ? `<p class="bar-note">Premium <strong class="${row.premium_bps > 0 ? "prem-pos" : "prem-neg"}">${fmtBps(row.premium_bps)}</strong>
+      on a &plusmn;${premScale} bps scale. The two prices sit almost on top of each other while the market is open &mdash; the gap lives in the spread, not the price.</p>
+      <div class="bar-track" style="margin-top:10px"><div class="bar-fill ${row.premium_bps >= 0 ? "bar-sol" : "bar-cex"}" style="width:${premPct}%;margin-left:${row.premium_bps >= 0 ? "50%" : (50 - premPct) + "%"}"></div></div>
+      <p class="bar-note">Premium bar, centred on 0. Positive = you pay more on Solana.</p>`
+    : `<p class="bar-note">No Solana price for this asset, so there is no premium to show. Gold has no Solana DEX market at all.</p>`;
+  const otherNote = (row.other_volume_usd != null && row.total_volume_usd)
+    ? `<p class="bar-note">Other venues (on-chain DEXes outside Solana, not CEX): ${fmtVol(row.other_volume_usd)} &mdash; ${((row.other_volume_usd / row.total_volume_usd) * 100).toFixed(1)}% of volume. They belong to neither side of this comparison.</p>` : "";
   document.getElementById("detail-bars").innerHTML = `
     <div class="bar-card"><h3>Price: CEX vs Solana VWAP</h3>
       ${barRow("CEX VWAP", fmtUsd(row.cex_vwap), 100, "bar-cex")}
       ${barRow("Solana VWAP", fmtUsd(row.sol_vwap), row.sol_vwap && row.cex_vwap ? (row.sol_vwap / row.cex_vwap) * 100 : 0, "bar-sol")}
-      <p class="bar-note">Premium <strong class="${row.premium_bps > 0 ? "prem-pos" : "prem-neg"}">${fmtBps(row.premium_bps)}</strong>
-      on a &plusmn;${premScale} bps scale. The two prices sit almost on top of each other while the market is open &mdash; the gap lives in the spread, not the price.</p>
-      <div class="bar-track" style="margin-top:10px"><div class="bar-fill ${row.premium_bps >= 0 ? "bar-sol" : "bar-cex"}" style="width:${50 + premPct}%;margin-left:${row.premium_bps >= 0 ? "50%" : (50 - premPct) + "%"}"></div></div>
-      <p class="bar-note">Premium bar, centred on 0. Positive = you pay more on Solana.</p>
+      ${premNote}
     </div>
     <div class="bar-card"><h3>Spread: what it costs to trade</h3>
       ${barRow("CEX spread", fmtSpread(row.cex_spread_pct), (row.cex_spread_pct || 0) / maxSpread * 100, "bar-cex")}
@@ -132,12 +206,13 @@ function renderDetail(row, tickers, historyRows) {
       <p class="bar-note">Solana spread is <strong>${row.sol_spread_pct && row.cex_spread_pct ? (row.sol_spread_pct / row.cex_spread_pct).toFixed(1) + "&times;" : "—"}</strong> the CEX spread.
       Divergence score <strong>${s.score} &middot; ${s.label}</strong> (ours, not a CoinGecko field).</p>
       <p class="bar-note">Solana volume ${fmtVol(row.sol_volume_usd)} of ${fmtVol(row.total_volume_usd)} total &mdash; a ${row.sol_share_pct}% share across ${row.solana_dex_tickers || 0} Solana DEX markets.</p>
+      ${otherNote}
     </div>`;
 
   // per-market tables
   const tk = tickers.tickers || [];
   const usd = tk.filter(t => t.converted_last && t.converted_last.usd != null);
-  const sol = usd.filter(t => SOL_DEX_KEYS.some(k => t.market.identifier.includes(k)))
+  const sol = usd.filter(t => SOL_DEX_KEYS.some(k => t.market.identifier.includes(k)) || SOL_DEX_IDS.has(t.market.identifier))
     .sort((x, y) => y.converted_volume.usd - x.converted_volume.usd).slice(0, 5);
   const cex = usd.filter(t => CEX_IDS.has(t.market.identifier))
     .sort((x, y) => y.converted_volume.usd - x.converted_volume.usd).slice(0, 5);
@@ -145,20 +220,25 @@ function renderDetail(row, tickers, historyRows) {
   document.getElementById("cex-markets").innerHTML = cex.length ? cex.map(rowHtml).join("") : `<tr><td colspan="4" class="na">No CEX tickers in this snapshot.</td></tr>`;
   document.getElementById("sol-markets").innerHTML = sol.length ? sol.map(rowHtml).join("") : `<tr><td colspan="4" class="na">No Solana DEX market for this asset.</td></tr>`;
 
-  // history charts
-  drawLineChart(document.getElementById("chart-premium"), historyRows, "premium_bps", "bps", "#f59e0b", true);
-  drawLineChart(document.getElementById("chart-spread"), historyRows, "sol_spread_pct", "%", "#b07cff", false);
+  // history charts: premium in ink, Solana spread in the Solana colour.
+  const noSol = (row.solana_dex_tickers || 0) === 0;
+  const emptyMsg = noSol ? "No Solana market for this asset, so there is no premium or spread series to chart." : null;
+  drawLineChart(document.getElementById("chart-premium"), historyRows, "premium_bps", "bps", "#191510", true, emptyMsg);
+  drawLineChart(document.getElementById("chart-spread"), historyRows, "sol_spread_pct", "%", "#e2480c", false, emptyMsg);
 }
 
 /* ---------- SVG line chart with US-market-closed shading ----------
    NYSE hours 09:30-16:00 ET. In December that is EST (UTC-5): 14:30-21:00 UTC.
    Shaded = market closed. */
+/* NYSE holidays (market closed all day). The ET date at noon UTC is the
+   ET calendar date for that UTC day, so this key is correct. */
 function closedIntervals(t0, t1) {
   const out = [];
   const day = new Date(t0); day.setUTCHours(0, 0, 0, 0);
   while (day.getTime() <= t1) {
     const d = day.getTime(), dow = day.getUTCDay();
-    if (dow === 0 || dow === 6) {
+    const etDate = new Date(d + 12 * 3600000).toISOString().slice(0, 10);
+    if (dow === 0 || dow === 6 || NYSE_HOLIDAYS.has(etDate)) {
       out.push([d, d + 86400000]);
     } else {
       out.push([d, d + 14.5 * 3600000]);
@@ -169,21 +249,23 @@ function closedIntervals(t0, t1) {
   return out.map(([a, b]) => [Math.max(a, t0), Math.min(b, t1)]).filter(([a, b]) => b > a);
 }
 
-function drawLineChart(el, rows, field, unit, color, showZero) {
+function drawLineChart(el, rows, field, unit, color, showZero, emptyMsg) {
   const pts = rows.filter(r => r[field] != null).map(r => ({ t: new Date(r.ts).getTime(), v: r[field] })).sort((a, b) => a.t - b.t);
-  if (pts.length === 0) { el.innerHTML = `<p class="na">No data points yet for this series.</p>`; return; }
+  if (pts.length === 0) { el.innerHTML = `<p class="na">${emptyMsg || "No data points yet for this series."}</p>`; return; }
   const W = 1000, H = 260, P = { l: 64, r: 16, t: 16, b: 30 };
   let t0 = pts[0].t, t1 = pts[pts.length - 1].t;
   if (t1 - t0 < 3600000) { const mid = (t0 + t1) / 2; t0 = mid - 1800000; t1 = mid + 1800000; }
   let vs = pts.map(p => p.v);
   let vMin = Math.min(...vs), vMax = Math.max(...vs);
   if (showZero) { vMin = Math.min(vMin, 0); vMax = Math.max(vMax, 0); }
-  if (vMax - vMin < 1e-9) { vMax += 1; vMin -= 1; }
+  // Minimum axis range: a nearly flat series (e.g. the Solana spread
+  // hovering near 16%) must not print the same label on every gridline.
+  if (vMax - vMin < 0.5) { const mid = (vMin + vMax) / 2; vMin = mid - 0.25; vMax = mid + 0.25; }
   const pad = (vMax - vMin) * 0.12; vMin -= pad; vMax += pad;
-  // Tick decimals follow the range, so a nearly flat series (e.g. the
-  // Solana spread hovering near 16%) does not print the same label on
-  // every gridline. This is formatting only; the values are unchanged.
-  const dec = (vMax - vMin) < 0.5 ? 2 : (vMax - vMin) < 5 ? 1 : 0;
+  // Tick decimals follow the gridline step, so labels stay distinct.
+  const step = (vMax - vMin) / 4;
+  const dec = step < 0.005 ? 3 : step < 0.05 ? 2 : step < 0.5 ? 1 : 0;
+  const fmtTick = v => { let s = v.toFixed(dec); if (s.startsWith("-0") && Number(s) === 0) s = s.slice(1); return s; };
   const X = t => P.l + (t - t0) / (t1 - t0) * (W - P.l - P.r);
   const Y = v => P.t + (1 - (v - vMin) / (vMax - vMin)) * (H - P.t - P.b);
   const fmtT = t => { const d = new Date(t); return `${d.getUTCDate()} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getUTCMonth()]} ${String(d.getUTCHours()).padStart(2,"0")}:${String(d.getUTCMinutes()).padStart(2,"0")} UTC`; };
@@ -193,11 +275,11 @@ function drawLineChart(el, rows, field, unit, color, showZero) {
   }
   for (let i = 0; i <= 4; i++) {
     const v = vMin + (vMax - vMin) * i / 4, y = Y(v);
-    svg += `<line class="grid" x1="${P.l}" y1="${y.toFixed(1)}" x2="${W - P.r}" y2="${y.toFixed(1)}"/><text class="tick" x="${P.l - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end">${v.toFixed(dec)} ${unit}</text>`;
+    svg += `<line class="grid" x1="${P.l}" y1="${y.toFixed(1)}" x2="${W - P.r}" y2="${y.toFixed(1)}"/><text class="tick" x="${P.l - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end">${fmtTick(v)} ${unit}</text>`;
   }
   if (showZero && vMin < 0 && vMax > 0) svg += `<line class="axis" x1="${P.l}" y1="${Y(0).toFixed(1)}" x2="${W - P.r}" y2="${Y(0).toFixed(1)}"/>`;
   const d = pts.map((p, i) => (i ? "L" : "M") + X(p.t).toFixed(1) + "," + Y(p.v).toFixed(1)).join(" ");
-  svg += `<path d="${d}" fill="none" stroke="${color}" stroke-width="2"/>`;
+  svg += `<path d="${d}" fill="none" stroke="${color}" stroke-width="2.5"/>`;
   for (const p of pts) svg += `<circle class="dot" cx="${X(p.t).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="4" stroke="${color}"><title>${fmtT(p.t)}: ${p.v}</title></circle>`;
   svg += `<text class="tick" x="${P.l}" y="${H - 8}">${fmtT(t0)}</text><text class="tick" x="${W - P.r}" y="${H - 8}" text-anchor="end">${fmtT(t1)}</text>`;
   svg += `<text class="tick" x="${W / 2}" y="${H - 8}" text-anchor="middle">${pts.length} snapshot${pts.length === 1 ? "" : "s"} &middot; shaded = US market closed</text></svg>`;
@@ -209,6 +291,7 @@ let SNAPSHOT = null, HISTORY = null;
 async function showDetail(id) {
   if (!ASSETS[id]) return;
   const row = SNAPSHOT.find(r => r.id === id);
+  if (!row) return;
   let tickers = { tickers: [] };
   try { tickers = await loadJSON(`../data/tickers-${id}.json`); } catch (e) { /* detail still renders without per-market data */ }
   const hist = HISTORY.filter(r => r.id === id);
@@ -224,6 +307,90 @@ function selectedId() {
   if (q && ASSETS[q]) return q;
   const h = location.hash.replace("#", "");
   return ASSETS[h] ? h : null;
+}
+
+/* ---------- share card (1200x675 SVG, downloadable PNG/SVG, copyable post) ---------- */
+let CURRENT_ROW = null;
+function shareCardText(row) {
+  const a = ASSETS[row.id];
+  const s = divergenceScore(row);
+  const mult = row.sol_spread_pct && row.cex_spread_pct ? (row.sol_spread_pct / row.cex_spread_pct).toFixed(1) : null;
+  if (!row.sol_vwap) return `${a.name} (${a.ticker}) has no Solana market at all — ${fmtVol(row.total_volume_usd)} of 24h volume, 0% on Solana. Liquidity Divergence Lens: github.com/pikyoe/liquidity-divergence-lens`;
+  return `${a.name} (${a.ticker}): same stock, ${mult}× the spread on Solana vs CEX (${fmtSpread(row.sol_spread_pct)} vs ${fmtSpread(row.cex_spread_pct)}). Premium ${fmtBps(row.premium_bps)}, Solana share ${row.sol_share_pct}%. Liquidity Divergence Lens: github.com/pikyoe/liquidity-divergence-lens`;
+}
+function buildShareCardSVG(row) {
+  const a = ASSETS[row.id];
+  const s = divergenceScore(row);
+  const escX = v => String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const mult = row.sol_spread_pct && row.cex_spread_pct ? (row.sol_spread_pct / row.cex_spread_pct).toFixed(1) + "×" : "—";
+  const big = row.sol_vwap ? mult : "0";
+  const bigLabel = row.sol_vwap ? "wider spread on Solana than on CEX" : "Solana markets for this asset";
+  const line2 = row.sol_vwap
+    ? `${a.name} (${a.ticker}) · Solana spread ${fmtSpread(row.sol_spread_pct)} vs CEX ${fmtSpread(row.cex_spread_pct)} · premium ${fmtBps(row.premium_bps)} · Solana share ${row.sol_share_pct}%`
+    : `${a.name} (${a.ticker}) · ${fmtVol(row.total_volume_usd)} of 24h volume — none of it on Solana`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#f6f1e7"/>
+<rect width="1200" height="10" fill="#191510"/>
+<text x="64" y="86" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#191510">Liquidity Divergence Lens</text>
+<text x="64" y="118" font-family="Georgia, serif" font-size="19" fill="#6b6257">Tokenized stocks: CEX vs Solana — same asset, different market</text>
+<text x="64" y="330" font-family="Georgia, serif" font-size="230" font-weight="bold" fill="#e2480c">${escX(big)}</text>
+<text x="64" y="392" font-family="Georgia, serif" font-size="30" fill="#191510">${escX(bigLabel)}</text>
+<text x="64" y="440" font-family="Georgia, serif" font-size="21" fill="#6b6257">${escX(line2)}</text>
+<rect x="64" y="500" width="260" height="44" fill="#0e5e8a"/><text x="194" y="529" font-family="Georgia, serif" font-size="20" fill="#ffffff" text-anchor="middle">CEX ${escX(fmtSpread(row.cex_spread_pct))} spread</text>
+<rect x="348" y="500" width="260" height="44" fill="#e2480c"/><text x="478" y="529" font-family="Georgia, serif" font-size="20" fill="#ffffff" text-anchor="middle">Solana ${escX(fmtSpread(row.sol_spread_pct))} spread</text>
+<text x="64" y="620" font-family="Georgia, serif" font-size="18" fill="#6b6257">Divergence score ${s.score} · ${escX(s.label)} · CoinGecko API · github.com/pikyoe/liquidity-divergence-lens</text>
+</svg>`;
+}
+function downloadBlob(blob, name) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+function shareCardPNG(row) {
+  const svg = buildShareCardSVG(row);
+  const img = new Image();
+  img.onload = () => {
+    const c = document.createElement("canvas"); c.width = 1200; c.height = 675;
+    c.getContext("2d").drawImage(img, 0, 0, 1200, 675);
+    c.toBlob(b => { if (b) downloadBlob(b, `divergence-${row.id}-card.png`); }, "image/png");
+  };
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+function shareCardSVG(row) {
+  downloadBlob(new Blob([buildShareCardSVG(row)], { type: "image/svg+xml" }), `divergence-${row.id}-card.svg`);
+}
+async function copyText(text, statusEl, okMsg) {
+  try { await navigator.clipboard.writeText(text); statusEl.textContent = okMsg; }
+  catch (e) { statusEl.textContent = "Copy failed — select the text manually."; }
+}
+function wireShareButtons() {
+  const st = document.getElementById("share-status");
+  document.getElementById("share-png").addEventListener("click", () => { if (CURRENT_ROW) { shareCardPNG(CURRENT_ROW); st.textContent = "Card PNG downloading."; } });
+  document.getElementById("share-svg").addEventListener("click", () => { if (CURRENT_ROW) { shareCardSVG(CURRENT_ROW); st.textContent = "Card SVG downloading."; } });
+  document.getElementById("share-copy").addEventListener("click", () => { if (CURRENT_ROW) copyText(shareCardText(CURRENT_ROW), st, "Post text copied — paste it on X."); });
+  document.getElementById("copy-summary").addEventListener("click", () => {
+    const rows = SNAPSHOT.filter(r => r.sol_spread_pct != null);
+    const widest = rows.length ? rows.reduce((a, b) => b.sol_spread_pct > a.sol_spread_pct ? b : a) : null;
+    const txt = widest
+      ? `Tokenized stocks on Solana trade at ${widest ? (widest.sol_spread_pct / widest.cex_spread_pct).toFixed(1) : ""}× the CEX spread (${ASSETS[widest.id].name} ${fmtSpread(widest.sol_spread_pct)} vs ${fmtSpread(widest.cex_spread_pct)}), while premiums stay within a few bps when US markets are open. Gold has no Solana market at all. Liquidity Divergence Lens: github.com/pikyoe/liquidity-divergence-lens`
+      : "Liquidity Divergence Lens: github.com/pikyoe/liquidity-divergence-lens";
+    copyText(txt, document.getElementById("summary-status"), "Headline summary copied.");
+  });
+}
+
+function renderMarketStatus() {
+  const el = document.getElementById("market-status");
+  if (!el) return;
+  const now = new Date();
+  const et = new Date(now.getTime() - 5 * 3600000); // EST (UTC-5) in December
+  const dow = et.getUTCDay();
+  const mins = et.getUTCHours() * 60 + et.getUTCMinutes();
+  const etDate = et.toISOString().slice(0, 10);
+  const open = dow !== 0 && dow !== 6 && !NYSE_HOLIDAYS.has(etDate) && mins >= 570 && mins < 960;
+  const hh = String(et.getUTCHours()).padStart(2, "0"), mm = String(et.getUTCMinutes()).padStart(2, "0");
+  el.innerHTML = open
+    ? `<span class="dot dot-open"></span> US market open &middot; ${hh}:${mm} ET`
+    : `<span class="dot dot-closed"></span> US market closed &middot; ${hh}:${mm} ET`;
 }
 
 /* ---------- boot ---------- */
@@ -248,6 +415,9 @@ function selectedId() {
   }
   renderFindings(SNAPSHOT);
   renderOverview(SNAPSHOT);
+  renderMarketStatus();
+  setInterval(renderMarketStatus, 60000);
+  wireShareButtons();
   document.getElementById("back-link").addEventListener("click", ev => {
     ev.preventDefault();
     document.getElementById("detail").hidden = true;
