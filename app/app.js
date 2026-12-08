@@ -180,6 +180,10 @@ function drawLineChart(el, rows, field, unit, color, showZero) {
   if (showZero) { vMin = Math.min(vMin, 0); vMax = Math.max(vMax, 0); }
   if (vMax - vMin < 1e-9) { vMax += 1; vMin -= 1; }
   const pad = (vMax - vMin) * 0.12; vMin -= pad; vMax += pad;
+  // Tick decimals follow the range, so a nearly flat series (e.g. the
+  // Solana spread hovering near 16%) does not print the same label on
+  // every gridline. This is formatting only; the values are unchanged.
+  const dec = (vMax - vMin) < 0.5 ? 2 : (vMax - vMin) < 5 ? 1 : 0;
   const X = t => P.l + (t - t0) / (t1 - t0) * (W - P.l - P.r);
   const Y = v => P.t + (1 - (v - vMin) / (vMax - vMin)) * (H - P.t - P.b);
   const fmtT = t => { const d = new Date(t); return `${d.getUTCDate()} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getUTCMonth()]} ${String(d.getUTCHours()).padStart(2,"0")}:${String(d.getUTCMinutes()).padStart(2,"0")} UTC`; };
@@ -189,7 +193,7 @@ function drawLineChart(el, rows, field, unit, color, showZero) {
   }
   for (let i = 0; i <= 4; i++) {
     const v = vMin + (vMax - vMin) * i / 4, y = Y(v);
-    svg += `<line class="grid" x1="${P.l}" y1="${y.toFixed(1)}" x2="${W - P.r}" y2="${y.toFixed(1)}"/><text class="tick" x="${P.l - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end">${v.toFixed(1)} ${unit}</text>`;
+    svg += `<line class="grid" x1="${P.l}" y1="${y.toFixed(1)}" x2="${W - P.r}" y2="${y.toFixed(1)}"/><text class="tick" x="${P.l - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end">${v.toFixed(dec)} ${unit}</text>`;
   }
   if (showZero && vMin < 0 && vMax > 0) svg += `<line class="axis" x1="${P.l}" y1="${Y(0).toFixed(1)}" x2="${W - P.r}" y2="${Y(0).toFixed(1)}"/>`;
   const d = pts.map((p, i) => (i ? "L" : "M") + X(p.t).toFixed(1) + "," + Y(p.v).toFixed(1)).join(" ");
@@ -204,12 +208,14 @@ function drawLineChart(el, rows, field, unit, color, showZero) {
 let SNAPSHOT = null, HISTORY = null;
 async function showDetail(id) {
   if (!ASSETS[id]) return;
-  document.getElementById("detail").hidden = false;
   const row = SNAPSHOT.find(r => r.id === id);
   let tickers = { tickers: [] };
   try { tickers = await loadJSON(`../data/tickers-${id}.json`); } catch (e) { /* detail still renders without per-market data */ }
   const hist = HISTORY.filter(r => r.id === id);
   renderDetail(row, tickers, hist);
+  // Only reveal the section once it is fully rendered, so a fast
+  // capture (or a fast click) never sees empty chart boxes and tables.
+  document.getElementById("detail").hidden = false;
   document.getElementById("detail").scrollIntoView();
   if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
 }
