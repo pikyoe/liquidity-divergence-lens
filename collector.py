@@ -9,8 +9,10 @@ the per-market tables never go stale. The time series is what shows
 the premium blowing out when US markets close and over the weekend.
 
 Venue split, VWAP math and fetching live in rwa_common.py, shared
-with probe.py. Key lookup, in order:
-  1. the local CoinGecko helper (Secure Vault, this VM), if present;
+with probe.py. The snapshot file also carries the venue lists and the
+spread method, so the dashboard app reads them from there instead of
+keeping its own copy. Key lookup, in order:
+  1. the local CoinGecko helper, if present;
   2. COINGECKO_API_KEY from a .env file next to this script (see
      .env.example). The key is passed to curl in a mode-600 temp config
      file, never in argv or logs.
@@ -22,7 +24,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from rwa_common import BASKET, atomic_write_json, compute_row, fetch
+from rwa_common import BASKET, SPREAD_METHOD, atomic_write_json, compute_row, fetch, venue_config
 
 DATA = HERE / "data"
 
@@ -64,7 +66,12 @@ def main():
         with open(DATA / "history.jsonl", "a") as f:
             for r in new_rows:
                 f.write(json.dumps(r) + "\n")
-    atomic_write_json(DATA / "divergence-snapshot.json", rows)
+    atomic_write_json(DATA / "divergence-snapshot.json", {
+        "generated_ts": ts,
+        "spread_method": SPREAD_METHOD,
+        "venues": venue_config(),
+        "rows": rows,
+    })
     print(ts, "collected", len(rows), "assets",
           f"({len(new_rows)} new history rows)")
 
