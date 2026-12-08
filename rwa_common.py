@@ -3,7 +3,10 @@
 
 Used by collector.py (the 30-minute snapshot collector) and probe.py
 (the original prototype). One definition of the venue split, the VWAP
-math and the fetch logic, so the two tools can never drift apart.
+math and the fetch logic, so the two tools can never drift apart. The
+venue lists are also shipped in the snapshot file (see venue_config),
+so the dashboard app reads them from there instead of keeping its own
+copy.
 
 Venue rules:
   - A market is a Solana DEX when its identifier contains one of
@@ -50,12 +53,24 @@ CEX_IDS = {
 
 
 def helper_path(here):
-    """Path of the local CoinGecko helper (Secure Vault), if present."""
-    here = Path(here)
-    candidates = [
-        here.parent.parent / "custom-connectors" / "custom.coingecko"
+    """Path of the local CoinGecko helper, if present.
+
+    The helper is an optional local convenience: it holds the API key
+    outside the repo and calls the API for us. It is looked up from the
+    COINGECKO_HELPER environment variable, then from the usual workspace
+    location, then next to this repo. Nothing here is required to run
+    the collector: without a helper it falls back to COINGECKO_API_KEY
+    in .env (see .env.example).
+    """
+    candidates = []
+    env_path = os.environ.get("COINGECKO_HELPER")
+    if env_path:
+        candidates.append(Path(env_path))
+    candidates += [
+        Path.home() / "workspace" / "custom-connectors" / "custom.coingecko"
         / "bin" / "coingecko.py",
-        Path("/home/hatch/workspace/custom-connectors/custom.coingecko/bin/coingecko.py"),
+        Path(here).parent.parent / "custom-connectors" / "custom.coingecko"
+        / "bin" / "coingecko.py",
     ]
     for c in candidates:
         if c.exists():
@@ -120,8 +135,18 @@ def fetch(path, here):
 
 
 def usable_ticker(t):
-    """True when a ticker row has the fields the metric needs."""
+    """True when a ticker row has the fields the metric needs.
+
+    Rows CoinGecko flags as stale or anomalous are dropped: a stale
+    quote is not a price anyone can trade at, and an anomalous row is
+    one the feed itself does not trust. (Before the 8 Dec 2026 fix this
+    check was missing, and one stale Meteora pool for META — 135.6%
+    spread on $17K of volume — dragged the plain spread average to
+    14.5%.)
+    """
     if not isinstance(t, dict):
+        return False
+    if t.get("is_stale") or t.get("is_anomaly"):
         return False
     market = t.get("market")
     if not isinstance(market, dict) or not isinstance(market.get("identifier"), str):
@@ -158,9 +183,44 @@ def vwap(tickers):
 
 
 def avg_spread(tickers):
-    vals = [t["bid_ask_spread_percentage"] for t in tickers
-            if isinstance(t.get("bid_ask_spread_percentage"), (int, float))]
-    return round(sum(vals) / len(vals), 3) if vals else None
+    """Volume-weighted average bid/ask spread.
+
+    Weighted by converted_volume.usd, so one tiny illiquid pool cannot
+    dominate the average: on 8 Dec 2026 a single stale Meteora pool for
+    META showed a 135.6% spread on $17K of volume and dragged the plain
+    average to 14.5%, while the volume-weighted spread was 0.6%. (The
+    plain average was the method until the 8 Dec 2026 fix; the history
+    series restarted at that point.) Tickers without a spread value or
+    with no volume are skipped.
+    """
+    num = 0.0
+    den = 0.0
+    for t in tickers:
+        s = t.get("bid_ask_spread_percentage")
+        v = (t.get("converted_volume") or {}).get("usd")
+        if isinstance(s, (int, float)) and isinstance(v, (int, float)) and v > 0:
+            num += s * v
+            den += v
+    return round(num / den, 3) if den > 0 else None
+
+
+# Spread method, stamped on every snapshot row and the snapshot file so
+# the method behind a number is always checkable. v1 (until 8 Dec 2026)
+# was a plain average of bid_ask_spread_percentage over unfiltered
+# tickers; v2 is volume-weighted over tickers that are not flagged
+# stale or anomalous.
+SPREAD_METHOD = "volume-weighted-v2"
+
+
+def venue_config():
+    """The venue classification, as data, so the snapshot can carry it
+    for the app: app.js reads these lists from divergence-snapshot.json
+    instead of keeping its own copy (single source of truth)."""
+    return {
+        "sol_dex_keys": list(SOL_DEX_KEYS),
+        "sol_dex_ids": sorted(SOL_DEX_IDS),
+        "cex_ids": sorted(CEX_IDS),
+    }
 
 
 def compute_row(rid, tickers_data, ts):
@@ -169,8 +229,14 @@ def compute_row(rid, tickers_data, ts):
     Formulas (unchanged since the prototype): VWAP uses
     converted_last.usd weighted by converted_volume.usd, never the raw
     `last` field; premium is (sol_vwap - cex_vwap) / cex_vwap * 10000.
+    Spreads are volume-weighted averages over tickers that are not
+    flagged stale or anomalous (see avg_spread / usable_ticker).
+    Each row stamps its spread method, so rows from different methods
+    are never silently mixed.
     """
     tk = tickers_data.get("tickers") or []
+    dropped_stale = sum(1 for t in tk if isinstance(t, dict) and t.get("is_stale"))
+    dropped_anomaly = sum(1 for t in tk if isinstance(t, dict) and t.get("is_anomaly"))
     usd_rows = [t for t in tk if usable_ticker(t)]
     sol, cex, other = classify(usd_rows)
     cex_price, cex_vol = vwap(cex)
@@ -182,6 +248,9 @@ def compute_row(rid, tickers_data, ts):
         premium = round((sol_price - cex_price) / cex_price * 10000, 1)
     return {
         "ts": ts, "id": rid,
+        "spread_method": SPREAD_METHOD,
+        "dropped_stale": dropped_stale,
+        "dropped_anomaly": dropped_anomaly,
         "tickers": len(tk),
         "cex_tickers": len(cex),
         "solana_dex_tickers": len(sol),
