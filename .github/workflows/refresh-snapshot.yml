@@ -1,0 +1,55 @@
+name: Refresh snapshot
+
+# Keeps the live dashboard honest: re-collects the 8-asset CoinGecko snapshot
+# every 30 minutes and pushes only the data files, so GitHub Pages refreshes
+# on its own. The CoinGecko key lives in the repo secret COINGECKO_API_KEY
+# (Settings -> Secrets and variables -> Actions); it is written to a
+# mode-600 .env on the runner and deleted right after the run, never
+# committed (.env is gitignored) and never printed to logs.
+#
+# Data commits use the noreply identity, same as the rest of the repo.
+# README, app code and screenshots are NOT touched here; they are re-frozen
+# by hand before submission.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-snapshot
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect fresh snapshot
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: |
+          if [ -z "$COINGECKO_API_KEY" ]; then
+            echo "COINGECKO_API_KEY secret is not set" >&2
+            exit 1
+          fi
+          printf 'COINGECKO_API_KEY=%s\n' "$COINGECKO_API_KEY" > .env
+          chmod 600 .env
+          python3 collector.py
+          rm -f .env
+
+      - name: Commit data files
+        run: |
+          git config user.name "Pikyoe"
+          git config user.email "29049899+pikyoe@users.noreply.github.com"
+          git add data/divergence-snapshot.json data/history.jsonl data/tickers-*.json
+          if git diff --cached --quiet; then
+            echo "no data changes"
+            exit 0
+          fi
+          git commit -m "Snapshot $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
