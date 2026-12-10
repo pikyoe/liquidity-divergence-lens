@@ -10,29 +10,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 125.6,
-   "volume": 772057.32,
+   "last": 125.9,
+   "volume": 622932.178,
    "converted_last": {
-    "btc": 0.0026562,
-    "eth": 0.08578152,
-    "usd": 125.53
+    "btc": 0.00265748,
+    "eth": 0.08621463,
+    "usd": 125.83
    },
    "converted_volume": {
-    "btc": 2051,
-    "eth": 66228,
-    "usd": 96919742
+    "btc": 1655,
+    "eth": 53706,
+    "usd": 78383849
    },
-   "bid_ask_spread_percentage": 0.017966,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.017952,
+   "timestamp": "2026-12-10T22:03:04+00:00",
+   "last_traded_at": "2026-12-10T22:03:04+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/NVDAB_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0XB20000000000000000000078EE7CE2FE4908108C",
@@ -43,29 +43,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 125.6147691996,
-   "volume": 277615.92209234,
+   "last": 125.819724304,
+   "volume": 246624.52296358,
    "converted_last": {
-    "btc": 0.00265651,
-    "eth": 0.08579161,
-    "usd": 125.55
+    "btc": 0.00265578,
+    "eth": 0.08615966,
+    "usd": 125.75
    },
    "converted_volume": {
-    "btc": 737.49,
-    "eth": 23817,
-    "usd": 34854443
+    "btc": 654.982,
+    "eth": 21249,
+    "usd": 31013093
    },
-   "bid_ask_spread_percentage": 0.602763,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.602762,
+   "timestamp": "2026-12-10T22:02:37+00:00",
+   "last_traded_at": "2026-12-10T22:02:37+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 13366103.467190713
+   "coin_mcap_usd": 13386122.43697566
   },
   {
    "base": "NVDAB",
@@ -76,62 +76,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 125.84,
-   "volume": 169013.249,
+   "last": 126.16,
+   "volume": 135073.29,
    "converted_last": {
-    "btc": 0.00266127,
-    "eth": 0.08594543,
-    "usd": 125.77
+    "btc": 0.00266297,
+    "eth": 0.08639268,
+    "usd": 126.09
    },
    "converted_volume": {
-    "btc": 449.79,
-    "eth": 14526,
-    "usd": 21257517
+    "btc": 359.696,
+    "eth": 11669,
+    "usd": 17031435
    },
-   "bid_ask_spread_percentage": 0.079453,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.031764,
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/nvdab_usdt",
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
-   "market": {
-    "name": "Uniswap V3 (Robinhood)",
-    "identifier": "uniswap-v3-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
-   },
-   "last": 0.08597233089509314,
-   "volume": 114833.93651615123,
-   "converted_last": {
-    "btc": 0.00264316,
-    "eth": 0.08576194,
-    "usd": 125.51
-   },
-   "converted_volume": {
-    "btc": 303.525,
-    "eth": 9848,
-    "usd": 14412318
-   },
-   "bid_ask_spread_percentage": 0.60294,
-   "timestamp": "2026-12-10T21:32:28+00:00",
-   "last_traded_at": "2026-12-10T21:32:28+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "RNVDA",
@@ -142,29 +109,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
    },
-   "last": 125.5,
-   "volume": 85932.079987251,
+   "last": 125.82,
+   "volume": 72320.2584390399,
    "converted_last": {
-    "btc": 0.00265408,
-    "eth": 0.08571322,
-    "usd": 125.43
+    "btc": 0.00265579,
+    "eth": 0.08615985,
+    "usd": 125.75
    },
    "converted_volume": {
-    "btc": 228.071,
-    "eth": 7366,
-    "usd": 10778842
+    "btc": 192.067,
+    "eth": 6231,
+    "usd": 9094310
    },
    "bid_ask_spread_percentage": 0.868691,
-   "timestamp": "2026-12-10T21:33:00+00:00",
-   "last_traded_at": "2026-12-10T21:33:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitget.com/en/spot/RNVDAUSDT_SPBL",
    "token_info_url": null,
    "coin_id": "nvidia-rstock-2",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 21991573.252160087
+   "coin_mcap_usd": 22057228.576166127
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
+   "market": {
+    "name": "Uniswap V3 (Robinhood)",
+    "identifier": "uniswap-v3-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
+   },
+   "last": 0.08602022174780709,
+   "volume": 67916.4082811756,
+   "converted_last": {
+    "btc": 0.00265112,
+    "eth": 0.08614859,
+    "usd": 125.73
+   },
+   "converted_volume": {
+    "btc": 180.054,
+    "eth": 5851,
+    "usd": 8539407
+   },
+   "bid_ask_spread_percentage": 0.602942,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "0XB20000000000000000000078EE7CE2FE4908108C",
@@ -175,62 +175,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 0.08596600429,
-   "volume": 65525.96524865,
+   "last": 0.08616040744,
+   "volume": 55866.91960826,
    "converted_last": {
-    "btc": 0.00264474,
-    "eth": 0.08580926,
-    "usd": 125.57
+    "btc": 0.00265093,
+    "eth": 0.08623856,
+    "usd": 125.87
    },
    "converted_volume": {
-    "btc": 173.299,
-    "eth": 5623,
-    "usd": 8228422
+    "btc": 148.099,
+    "eth": 4818,
+    "usd": 7031712
    },
-   "bid_ask_spread_percentage": 0.603651,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603674,
+   "timestamp": "2026-12-10T22:02:37+00:00",
+   "last_traded_at": "2026-12-10T22:02:37+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-coinbase-tokenized-stock",
    "target_coin_id": "l2-standard-bridged-weth-base",
-   "coin_mcap_usd": 13366103.467190713
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Uniswap V3 (Robinhood)",
-    "identifier": "uniswap-v3-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
-   },
-   "last": 125.39635816362988,
-   "volume": 57348.18185266116,
-   "converted_last": {
-    "btc": 0.00264167,
-    "eth": 0.08570977,
-    "usd": 125.43
-   },
-   "converted_volume": {
-    "btc": 151.495,
-    "eth": 4915,
-    "usd": 7193147
-   },
-   "bid_ask_spread_percentage": 0.60285,
-   "timestamp": "2026-12-10T21:32:28+00:00",
-   "last_traded_at": "2026-12-10T21:32:28+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 13386122.43697566
   },
   {
    "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
@@ -241,29 +208,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 125.60507637587071,
-   "volume": 57160.3346496271,
+   "last": 125.99559457995116,
+   "volume": 31836.900421816674,
    "converted_last": {
-    "btc": 0.00265631,
-    "eth": 0.08578499,
-    "usd": 125.54
+    "btc": 0.0026595,
+    "eth": 0.08628009,
+    "usd": 125.93
    },
    "converted_volume": {
-    "btc": 151.835,
-    "eth": 4903,
-    "usd": 7175878
+    "btc": 84.67,
+    "eth": 2747,
+    "usd": 4009094
    },
    "bid_ask_spread_percentage": 0.602815,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Uniswap V3 (Robinhood)",
+    "identifier": "uniswap-v3-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
+   },
+   "last": 125.60241976858305,
+   "volume": 27432.15506567702,
+   "converted_last": {
+    "btc": 0.00264604,
+    "eth": 0.08607949,
+    "usd": 125.63
+   },
+   "converted_volume": {
+    "btc": 72.587,
+    "eth": 2361,
+    "usd": 3446390
+   },
+   "bid_ask_spread_percentage": 0.60285,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
+   },
+   "last": 125.90843983612257,
+   "volume": 21474.771105544773,
+   "converted_last": {
+    "btc": 0.00265766,
+    "eth": 0.08622041,
+    "usd": 125.84
+   },
+   "converted_volume": {
+    "btc": 57.073,
+    "eth": 1852,
+    "usd": 2702362
+   },
+   "bid_ask_spread_percentage": 0.60437,
+   "timestamp": "2026-12-10T22:02:36+00:00",
+   "last_traded_at": "2026-12-10T22:02:36+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "0XA8DDB5CD96B5222AFE198316E9A57CAA642850D5",
@@ -274,128 +307,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
    },
-   "last": 125.8098364176,
-   "volume": 30207.1933094144,
+   "last": 126.1319084158,
+   "volume": 18170.4429522007,
    "converted_last": {
-    "btc": 0.00265038,
-    "eth": 0.08599239,
-    "usd": 125.84
+    "btc": 0.0026572,
+    "eth": 0.08644237,
+    "usd": 126.16
    },
    "converted_volume": {
-    "btc": 80.061,
-    "eth": 2598,
-    "usd": 3801363
+    "btc": 48.28242,
+    "eth": 1571,
+    "usd": 2292435
    },
    "bid_ask_spread_percentage": 0.602926,
-   "timestamp": "2026-12-10T21:32:57+00:00",
-   "last_traded_at": "2026-12-10T21:32:57+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:01:12+00:00",
+   "last_traded_at": "2026-12-10T22:01:12+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-nvidia-xstock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4782586.852773229
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Meteora",
-    "identifier": "meteora",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
-   },
-   "last": 125.60668656552123,
-   "volume": 23018.02365768307,
-   "converted_last": {
-    "btc": 0.00265634,
-    "eth": 0.08578609,
-    "usd": 125.54
-   },
-   "converted_volume": {
-    "btc": 61.144,
-    "eth": 1975,
-    "usd": 2889707
-   },
-   "bid_ask_spread_percentage": 0.604372,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
-   },
-   "last": 125.8483720586,
-   "volume": 22361.4422047826,
-   "converted_last": {
-    "btc": 0.00265447,
-    "eth": 0.08593561,
-    "usd": 125.76
-   },
-   "converted_volume": {
-    "btc": 59.358,
-    "eth": 1922,
-    "usd": 2812172
-   },
-   "bid_ask_spread_percentage": 0.605913,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
-   "market": {
-    "name": "Uniswap V3 (Robinhood)",
-    "identifier": "uniswap-v3-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
-   },
-   "last": 0.08598764562382855,
-   "volume": 21706.353650750978,
-   "converted_last": {
-    "btc": 0.00264316,
-    "eth": 0.08576194,
-    "usd": 125.51
-   },
-   "converted_volume": {
-    "btc": 57.373,
-    "eth": 1862,
-    "usd": 2724272
-   },
-   "bid_ask_spread_percentage": 0.603099,
-   "timestamp": "2026-12-10T21:31:35+00:00",
-   "last_traded_at": "2026-12-10T21:31:35+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 4798238.528596215
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -406,62 +340,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22394/small/open-uri20261023-53-rpr9vh.?1792722117"
    },
-   "last": 0.08596239079168307,
-   "volume": 19832.33023337974,
+   "last": 0.08601884799311878,
+   "volume": 18045.709300027436,
    "converted_last": {
-    "btc": 0.00264316,
-    "eth": 0.08576194,
-    "usd": 125.51
+    "btc": 0.00265112,
+    "eth": 0.08614859,
+    "usd": 125.73
    },
    "converted_volume": {
-    "btc": 52.42,
-    "eth": 1701,
-    "usd": 2489071
+    "btc": 47.841282,
+    "eth": 1555,
+    "usd": 2268961
    },
-   "bid_ask_spread_percentage": 0.604973,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605049,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "NVDAON",
-   "target": "USDON",
-   "market": {
-    "name": "Ondo Stocks",
-    "identifier": "ondo_global_markets",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
-   },
-   "last": 125.851802691,
-   "volume": 18524.793943426,
-   "converted_last": {
-    "btc": 0.00264388,
-    "eth": 0.08578152,
-    "usd": 125.53
-   },
-   "converted_volume": {
-    "btc": 48.977332,
-    "eth": 1589,
-    "usd": 2325499
-   },
-   "bid_ask_spread_percentage": 0.030145,
-   "timestamp": "2026-12-10T21:32:56+00:00",
-   "last_traded_at": "2026-12-10T21:32:56+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://app.gm.ondo.finance/",
-   "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "ondo-u-s-dollar-token",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "0XA8DDB5CD96B5222AFE198316E9A57CAA642850D5",
@@ -472,29 +373,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22157/small/open-uri20251124-2328-7jr04q.?1763999816"
    },
-   "last": 125.8753977845,
-   "volume": 17240.2950820012,
+   "last": 126.2747757971,
+   "volume": 13804.155482935,
    "converted_last": {
-    "btc": 0.00266202,
-    "eth": 0.08596961,
-    "usd": 125.81
+    "btc": 0.00266539,
+    "eth": 0.08647127,
+    "usd": 126.21
    },
    "converted_volume": {
-    "btc": 45.894047,
-    "eth": 1482,
-    "usd": 2168995
+    "btc": 36.793458,
+    "eth": 1194,
+    "usd": 1742154
    },
-   "bid_ask_spread_percentage": 0.602995,
-   "timestamp": "2026-12-10T21:32:30+00:00",
-   "last_traded_at": "2026-12-10T21:32:30+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.602994,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-nvidia-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 4782586.852773229
+   "coin_mcap_usd": 4798238.528596215
   },
   {
    "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
@@ -505,29 +406,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 126.0331843013,
-   "volume": 15020.4203573624,
+   "last": 126.0393900493,
+   "volume": 12557.755857664,
    "converted_last": {
-    "btc": 0.00265837,
-    "eth": 0.08606181,
-    "usd": 125.94
+    "btc": 0.00266125,
+    "eth": 0.08629738,
+    "usd": 125.95
    },
    "converted_volume": {
-    "btc": 39.929819,
-    "eth": 1293,
-    "usd": 1891740
+    "btc": 33.419327,
+    "eth": 1084,
+    "usd": 1581665
    },
-   "bid_ask_spread_percentage": 0.602933,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605836,
+   "timestamp": "2026-12-10T22:02:37+00:00",
+   "last_traded_at": "2026-12-10T22:02:37+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -538,161 +439,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22394/small/open-uri20261023-53-rpr9vh.?1792722117"
    },
-   "last": 125.40685274704677,
-   "volume": 12682.16822355453,
+   "last": 125.67044450621242,
+   "volume": 10991.266036455276,
    "converted_last": {
-    "btc": 0.00264189,
-    "eth": 0.08571694,
-    "usd": 125.44
+    "btc": 0.00264747,
+    "eth": 0.08612611,
+    "usd": 125.7
    },
    "converted_volume": {
-    "btc": 33.504889,
-    "eth": 1087,
-    "usd": 1590850
+    "btc": 29.099091,
+    "eth": 946.635,
+    "usd": 1381616
    },
-   "bid_ask_spread_percentage": 0.603284,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603283,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "Uniswap V3 (BSC)",
-    "identifier": "uniswap-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
-   },
-   "last": 125.8069921487,
-   "volume": 11583.7027020356,
-   "converted_last": {
-    "btc": 0.0026536,
-    "eth": 0.08590736,
-    "usd": 125.72
-   },
-   "converted_volume": {
-    "btc": 30.738489,
-    "eth": 995.125,
-    "usd": 1456286
-   },
-   "bid_ask_spread_percentage": 0.604547,
-   "timestamp": "2026-12-10T21:32:30+00:00",
-   "last_traded_at": "2026-12-10T21:32:30+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "SO11111111111111111111111111111111111111112",
-   "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
-   },
-   "last": 2.1405876693045607,
-   "volume": 10626.876401651134,
-   "converted_last": {
-    "btc": 0.00264757,
-    "eth": 0.08591232,
-    "usd": 125.73
-   },
-   "converted_volume": {
-    "btc": 28.135395,
-    "eth": 912.98,
-    "usd": 1336073
-   },
-   "bid_ask_spread_percentage": 0.603755,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
    "market": {
-    "name": "Metric (Robinhood)",
-    "identifier": "metric-robinhood",
+    "name": "Uniswap V3 (Robinhood)",
+    "identifier": "uniswap-v3-robinhood",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22400/small/data.?1793344038"
+    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 125.78584777091731,
-   "volume": 10034.506910125574,
+   "last": 0.08620629528023595,
+   "volume": 8779.601392108963,
    "converted_last": {
-    "btc": 0.00264987,
-    "eth": 0.08597599,
-    "usd": 125.82
+    "btc": 0.00265112,
+    "eth": 0.08614859,
+    "usd": 125.73
    },
    "converted_volume": {
-    "btc": 26.590176,
-    "eth": 862.727,
-    "usd": 1262531
+    "btc": 23.275748,
+    "eth": 756.35,
+    "usd": 1103895
    },
-   "bid_ask_spread_percentage": 0.603541,
-   "timestamp": "2026-12-10T21:32:57+00:00",
-   "last_traded_at": "2026-12-10T21:32:57+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603107,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "NVDAX",
-   "target": "USDT",
-   "market": {
-    "name": "Bybit",
-    "identifier": "bybit_spot",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
-   },
-   "last": 126.03,
-   "volume": 8686.25,
-   "converted_last": {
-    "btc": 0.00266529,
-    "eth": 0.0860752,
-    "usd": 125.96
-   },
-   "converted_volume": {
-    "btc": 23.15139,
-    "eth": 747.671,
-    "usd": 1094156
-   },
-   "bid_ask_spread_percentage": 0.063522,
-   "timestamp": "2026-12-10T21:32:57+00:00",
-   "last_traded_at": "2026-12-10T21:32:57+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/NVDAX/USDT",
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
+   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "NVDAX",
@@ -703,127 +505,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/29/small/kraken.jpg?1706864265"
    },
-   "last": 125.53597,
-   "volume": 8551.19505,
+   "last": 125.85507,
+   "volume": 6629.177076,
    "converted_last": {
-    "btc": 0.00264974,
-    "eth": 0.08582744,
-    "usd": 125.6
+    "btc": 0.00265922,
+    "eth": 0.08627914,
+    "usd": 125.92
    },
    "converted_volume": {
-    "btc": 22.658481,
-    "eth": 733.927,
-    "usd": 1074044
+    "btc": 17.628427,
+    "eth": 571.96,
+    "usd": 834777
    },
-   "bid_ask_spread_percentage": 0.015939,
-   "timestamp": "2026-12-10T21:33:00+00:00",
-   "last_traded_at": "2026-12-10T21:33:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.015915,
+   "timestamp": "2026-12-10T22:03:06+00:00",
+   "last_traded_at": "2026-12-10T22:03:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.kraken.com/app/trade/nvdax-usd",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
-   },
-   "last": 125.8941101597,
-   "volume": 7486.505546,
-   "converted_last": {
-    "btc": 0.00266242,
-    "eth": 0.08598239,
-    "usd": 125.83
-   },
-   "converted_volume": {
-    "btc": 19.932206,
-    "eth": 643.708,
-    "usd": 942015
-   },
-   "bid_ask_spread_percentage": 0.603376,
-   "timestamp": "2026-12-10T21:31:35+00:00",
-   "last_traded_at": "2026-12-10T21:31:35+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2740549.1550041437
-  },
-  {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "SO11111111111111111111111111111111111111112",
-   "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
-   },
-   "last": 2.1405622398,
-   "volume": 7240.291654,
-   "converted_last": {
-    "btc": 0.00264759,
-    "eth": 0.08591293,
-    "usd": 125.73
-   },
-   "converted_volume": {
-    "btc": 19.169312,
-    "eth": 622.035,
-    "usd": 910298
-   },
-   "bid_ask_spread_percentage": 0.60418,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 2740549.1550041437
-  },
-  {
-   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
-   "target": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
-   "market": {
-    "name": "CommunityV3",
-    "identifier": "communityv3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22396/small/open-uri20261029-68-9b8a1j.?1793245253"
-   },
-   "last": 0.3611638423,
-   "volume": 7090.8302936138,
-   "converted_last": {
-    "btc": 0.00263902,
-    "eth": 0.08562375,
-    "usd": 125.3
-   },
-   "converted_volume": {
-    "btc": 18.712825,
-    "eth": 607.144,
-    "usd": 888506
-   },
-   "bid_ask_spread_percentage": 0.602866,
-   "timestamp": "2026-12-10T21:32:00+00:00",
-   "last_traded_at": "2026-12-10T21:32:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "tesla-ondo-tokenized-stock",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAX",
@@ -834,62 +537,326 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/100/small/qcFFufEY_400x400.jpg?1706864287"
    },
-   "last": 126.1,
-   "volume": 6844.16,
+   "last": 126.4,
+   "volume": 6346.89,
    "converted_last": {
-    "btc": 0.00266677,
-    "eth": 0.08612301,
-    "usd": 126.03
+    "btc": 0.00266803,
+    "eth": 0.08655703,
+    "usd": 126.33
    },
    "converted_volume": {
-    "btc": 18.251814,
-    "eth": 589.44,
-    "usd": 862598
+    "btc": 16.933713,
+    "eth": 549.368,
+    "usd": 801804
    },
-   "bid_ask_spread_percentage": 0.38815,
-   "timestamp": "2026-12-10T21:30:51+00:00",
-   "last_traded_at": "2026-12-10T21:30:51+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.442898,
+   "timestamp": "2026-12-10T22:01:56+00:00",
+   "last_traded_at": "2026-12-10T22:01:56+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://big.one/trade/NVDAX-USDT",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "NVDAX",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
+   },
+   "last": 126.23,
+   "volume": 6316.689,
+   "converted_last": {
+    "btc": 0.00266444,
+    "eth": 0.08644061,
+    "usd": 126.16
+   },
+   "converted_volume": {
+    "btc": 16.83047,
+    "eth": 546.018,
+    "usd": 796915
+   },
+   "bid_ask_spread_percentage": 0.039632,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/NVDAX/USDT",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0XBB4CDB9CBD36B01BD1CBAEBF2DE08D9173BC095C",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
    "market": {
     "name": "PancakeSwap V3 (BSC)",
     "identifier": "pancakeswap-v3-bsc",
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 0.2847187229,
-   "volume": 6405.5306520049,
+   "last": 126.103462474,
+   "volume": 5940.2275900246,
    "converted_last": {
-    "btc": 0.00265984,
-    "eth": 0.08610951,
-    "usd": 126.01
+    "btc": 0.0026626,
+    "eth": 0.08634125,
+    "usd": 126.02
    },
    "converted_volume": {
-    "btc": 17.037701,
-    "eth": 551.577,
-    "usd": 807189
+    "btc": 15.816467,
+    "eth": 512.887,
+    "usd": 748559
    },
-   "bid_ask_spread_percentage": 0.603964,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.602934,
+   "timestamp": "2026-12-10T22:01:12+00:00",
+   "last_traded_at": "2026-12-10T22:01:12+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
-   "target_coin_id": "wbnb",
-   "coin_mcap_usd": 200843700.1842772
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 202473776.66745505
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
+   },
+   "last": 2.143292212943573,
+   "volume": 5432.564631298225,
+   "converted_last": {
+    "btc": 0.00265603,
+    "eth": 0.08637898,
+    "usd": 126.07
+   },
+   "converted_volume": {
+    "btc": 14.429037,
+    "eth": 469.259,
+    "usd": 684885
+   },
+   "bid_ask_spread_percentage": 0.603779,
+   "timestamp": "2026-12-10T21:58:27+00:00",
+   "last_traded_at": "2026-12-10T21:58:27+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Metric (Robinhood)",
+    "identifier": "metric-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22400/small/data.?1793344038"
+   },
+   "last": 125.9100014961582,
+   "volume": 5301.17300060278,
+   "converted_last": {
+    "btc": 0.00265252,
+    "eth": 0.08629029,
+    "usd": 125.94
+   },
+   "converted_volume": {
+    "btc": 14.061471,
+    "eth": 457.44,
+    "usd": 667634
+   },
+   "bid_ask_spread_percentage": 0.603497,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "NVDAON",
+   "target": "USDON",
+   "market": {
+    "name": "Ondo Stocks",
+    "identifier": "ondo_global_markets",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
+   },
+   "last": 126.060308756,
+   "volume": 5208.915733901,
+   "converted_last": {
+    "btc": 0.00264434,
+    "eth": 0.08602426,
+    "usd": 125.55
+   },
+   "converted_volume": {
+    "btc": 13.77416,
+    "eth": 448.093,
+    "usd": 653993
+   },
+   "bid_ask_spread_percentage": 0.030145,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.gm.ondo.finance/",
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "ondo-u-s-dollar-token",
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
+   },
+   "last": 2.1440687826,
+   "volume": 4864.460113,
+   "converted_last": {
+    "btc": 0.00265655,
+    "eth": 0.08637643,
+    "usd": 126.07
+   },
+   "converted_volume": {
+    "btc": 12.922696,
+    "eth": 420.175,
+    "usd": 613246
+   },
+   "bid_ask_spread_percentage": 0.604219,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 2746557.9094002373
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Rialto",
+    "identifier": "rialto",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22300/small/rialto.png?1783481682"
+   },
+   "last": 125.4034434239711,
+   "volume": 4741.12136531955,
+   "converted_last": {
+    "btc": 0.00264185,
+    "eth": 0.08594313,
+    "usd": 125.43
+   },
+   "converted_volume": {
+    "btc": 12.525327,
+    "eth": 407.467,
+    "usd": 594699
+   },
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-10T21:58:25+00:00",
+   "last_traded_at": "2026-12-10T21:58:25+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://stocks.rialto.xyz/markets",
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
+   "market": {
+    "name": "Uniswap V3 (BSC)",
+    "identifier": "uniswap-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
+   },
+   "last": 126.081115882,
+   "volume": 4617.6414598319,
+   "converted_last": {
+    "btc": 0.00266213,
+    "eth": 0.08632595,
+    "usd": 125.99
+   },
+   "converted_volume": {
+    "btc": 12.292766,
+    "eth": 398.622,
+    "usd": 581790
+   },
+   "bid_ask_spread_percentage": 0.604556,
+   "timestamp": "2026-12-10T22:00:39+00:00",
+   "last_traded_at": "2026-12-10T22:00:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 202473776.66745505
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
+   },
+   "last": 126.00182903002464,
+   "volume": 3962.283356788631,
+   "converted_last": {
+    "btc": 0.00265963,
+    "eth": 0.08628436,
+    "usd": 125.93
+   },
+   "converted_volume": {
+    "btc": 10.538202,
+    "eth": 341.883,
+    "usd": 498979
+   },
+   "bid_ask_spread_percentage": 0.604457,
+   "timestamp": "2026-12-10T22:03:04+00:00",
+   "last_traded_at": "2026-12-10T22:03:04+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
@@ -900,29 +867,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
-   "last": 2.139695208555931,
-   "volume": 5474.4498308929315,
+   "last": 2.1414667577021906,
+   "volume": 3477.4159125910764,
    "converted_last": {
-    "btc": 0.00264757,
-    "eth": 0.08591232,
-    "usd": 125.73
+    "btc": 0.00265603,
+    "eth": 0.08637898,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 14.493987,
-    "eth": 470.323,
-    "usd": 688280
+    "btc": 9.23611,
+    "eth": 300.376,
+    "usd": 438399
    },
-   "bid_ask_spread_percentage": 0.605659,
-   "timestamp": "2026-12-10T21:30:13+00:00",
-   "last_traded_at": "2026-12-10T21:30:13+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.618708,
+   "timestamp": "2026-12-10T22:02:36+00:00",
+   "last_traded_at": "2026-12-10T22:02:36+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAON",
@@ -934,226 +901,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
    "last": 125.57,
-   "volume": 5318.212,
+   "volume": 3340.977,
    "converted_last": {
-    "btc": 0.00265556,
-    "eth": 0.08576103,
+    "btc": 0.00265051,
+    "eth": 0.08598865,
     "usd": 125.5
    },
    "converted_volume": {
-    "btc": 14.12285,
-    "eth": 456.095,
-    "usd": 667459
+    "btc": 8.855305,
+    "eth": 287.286,
+    "usd": 419295
    },
-   "bid_ask_spread_percentage": 0.190931,
-   "timestamp": "2026-12-10T21:29:42+00:00",
-   "last_traded_at": "2026-12-10T21:29:42+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.135081,
+   "timestamp": "2026-12-10T22:03:04+00:00",
+   "last_traded_at": "2026-12-10T22:03:04+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/NVDAON_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Up V3",
-    "identifier": "up-v3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22321/small/data.?1784712509"
-   },
-   "last": 125.48349428724725,
-   "volume": 4953.472877841823,
-   "converted_last": {
-    "btc": 0.0026435,
-    "eth": 0.08576933,
-    "usd": 125.52
-   },
-   "converted_volume": {
-    "btc": 13.094526,
-    "eth": 424.856,
-    "usd": 621743
-   },
-   "bid_ask_spread_percentage": 0.612126,
-   "timestamp": "2026-12-10T21:32:57+00:00",
-   "last_traded_at": "2026-12-10T21:32:57+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Rialto",
-    "identifier": "rialto",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22300/small/rialto.png?1783481682"
-   },
-   "last": 126.88914398364463,
-   "volume": 4586.969450311522,
-   "converted_last": {
-    "btc": 0.00267312,
-    "eth": 0.08673011,
-    "usd": 126.92
-   },
-   "converted_volume": {
-    "btc": 12.261503,
-    "eth": 397.828,
-    "usd": 582190
-   },
-   "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-10T19:46:19+00:00",
-   "last_traded_at": "2026-12-10T19:46:19+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://stocks.rialto.xyz/markets",
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
-   },
-   "last": 125.8525998607,
-   "volume": 4591.5586829138,
-   "converted_last": {
-    "btc": 0.00265456,
-    "eth": 0.0859385,
-    "usd": 125.76
-   },
-   "converted_volume": {
-    "btc": 12.188568,
-    "eth": 394.592,
-    "usd": 577453
-   },
-   "bid_ask_spread_percentage": 0.605499,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "SO11111111111111111111111111111111111111112",
-   "market": {
-    "name": "Meteora",
-    "identifier": "meteora",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
-   },
-   "last": 2.1380260937487017,
-   "volume": 4372.069695791197,
-   "converted_last": {
-    "btc": 0.00264757,
-    "eth": 0.08591232,
-    "usd": 125.73
-   },
-   "converted_volume": {
-    "btc": 11.575359,
-    "eth": 375.615,
-    "usd": 549682
-   },
-   "bid_ask_spread_percentage": 0.618483,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Orca",
-    "identifier": "orca",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
-   },
-   "last": 125.72487625240397,
-   "volume": 4345.5328012903765,
-   "converted_last": {
-    "btc": 0.00265884,
-    "eth": 0.08586681,
-    "usd": 125.66
-   },
-   "converted_volume": {
-    "btc": 11.554072,
-    "eth": 373.137,
-    "usd": 546056
-   },
-   "bid_ask_spread_percentage": 0.604458,
-   "timestamp": "2026-12-10T21:32:56+00:00",
-   "last_traded_at": "2026-12-10T21:32:56+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.orca.so/",
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "NVDAON",
-   "target": "USDT",
-   "market": {
-    "name": "CoinW",
-    "identifier": "coinw",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
-   },
-   "last": 125.38,
-   "volume": 4179.719,
-   "converted_last": {
-    "btc": 0.00265155,
-    "eth": 0.08563127,
-    "usd": 125.31
-   },
-   "converted_volume": {
-    "btc": 11.082715,
-    "eth": 357.915,
-    "usd": 523779
-   },
-   "bid_ask_spread_percentage": 0.902827,
-   "timestamp": "2026-12-10T21:32:30+00:00",
-   "last_traded_at": "2026-12-10T21:32:30+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.coinw.com/front/market",
-   "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
@@ -1164,128 +933,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22396/small/open-uri20261029-68-9b8a1j.?1793245253"
    },
-   "last": 0.3612890816,
-   "volume": 4120.3305786382,
+   "last": 0.3611638423,
+   "volume": 3353.298211671,
    "converted_last": {
-    "btc": 0.00263993,
-    "eth": 0.08565344,
-    "usd": 125.35
+    "btc": 0.00263309,
+    "eth": 0.0856581,
+    "usd": 125.02
    },
    "converted_volume": {
-    "btc": 10.877395,
-    "eth": 352.921,
-    "usd": 516471
+    "btc": 8.829528,
+    "eth": 287.237,
+    "usd": 419223
    },
-   "bid_ask_spread_percentage": 0.602859,
-   "timestamp": "2026-12-10T21:32:00+00:00",
-   "last_traded_at": "2026-12-10T21:32:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.602866,
+   "timestamp": "2026-12-10T21:58:26+00:00",
+   "last_traded_at": "2026-12-10T21:58:26+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "tesla-ondo-tokenized-stock",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0XBB4CDB9CBD36B01BD1CBAEBF2DE08D9173BC095C",
    "market": {
-    "name": "Orca",
-    "identifier": "orca",
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
+    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 125.6426622398,
-   "volume": 3831.705345,
+   "last": 0.2847682039,
+   "volume": 3213.5216903656,
    "converted_last": {
-    "btc": 0.0026571,
-    "eth": 0.08581066,
-    "usd": 125.58
+    "btc": 0.00266429,
+    "eth": 0.086396,
+    "usd": 126.1
    },
    "converted_volume": {
-    "btc": 10.181225,
-    "eth": 328.801,
-    "usd": 481174
+    "btc": 8.561758,
+    "eth": 277.635,
+    "usd": 405210
    },
-   "bid_ask_spread_percentage": 0.606579,
-   "timestamp": "2026-12-10T21:32:56+00:00",
-   "last_traded_at": "2026-12-10T21:32:56+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.orca.so/",
-   "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2740549.1550041437
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X0000000000000000000000000000000000000000",
-   "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
-   },
-   "last": 0.08594554866740087,
-   "volume": 3734.7965699304386,
-   "converted_last": {
-    "btc": 0.00264513,
-    "eth": 0.085822,
-    "usd": 125.59
-   },
-   "converted_volume": {
-    "btc": 9.879013,
-    "eth": 320.528,
-    "usd": 469067
-   },
-   "bid_ask_spread_percentage": 0.60756,
-   "timestamp": "2026-12-10T21:30:14+00:00",
-   "last_traded_at": "2026-12-10T21:30:14+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603955,
+   "timestamp": "2026-12-10T21:57:57+00:00",
+   "last_traded_at": "2026-12-10T21:57:57+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "ethereum",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "SO11111111111111111111111111111111111111112",
-   "market": {
-    "name": "Orca",
-    "identifier": "orca",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
-   },
-   "last": 2.140389728640585,
-   "volume": 3529.1897355103793,
-   "converted_last": {
-    "btc": 0.00264757,
-    "eth": 0.08591232,
-    "usd": 125.73
-   },
-   "converted_volume": {
-    "btc": 9.343775,
-    "eth": 303.201,
-    "usd": 443710
-   },
-   "bid_ask_spread_percentage": 0.605805,
-   "timestamp": "2026-12-10T21:31:33+00:00",
-   "last_traded_at": "2026-12-10T21:31:33+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.orca.so/",
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "wbnb",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "NVDAX",
@@ -1296,95 +999,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 125.63,
-   "volume": 3478.396,
+   "last": 126.14,
+   "volume": 3048.211,
    "converted_last": {
-    "btc": 0.00265683,
-    "eth": 0.08580201,
-    "usd": 125.56
+    "btc": 0.00266255,
+    "eth": 0.08637898,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 9.241515,
-    "eth": 298.453,
-    "usd": 436763
+    "btc": 8.115999,
+    "eth": 263.301,
+    "usd": 384289
    },
-   "bid_ask_spread_percentage": 0.071639,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.118972,
+   "timestamp": "2026-12-10T22:02:37+00:00",
+   "last_traded_at": "2026-12-10T22:02:37+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/NVDAX_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
   },
   {
-   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
-   "target": "0X4200000000000000000000000000000000000006",
-   "market": {
-    "name": "Uniswap V3 (Base)",
-    "identifier": "uniswap-v3-base",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1212/small/uniswap-v3.jpg?1706865221"
-   },
-   "last": 0.0860456055,
-   "volume": 3359.9623582,
-   "converted_last": {
-    "btc": 0.00264718,
-    "eth": 0.08588872,
-    "usd": 125.69
-   },
-   "converted_volume": {
-    "btc": 8.894439,
-    "eth": 288.583,
-    "usd": 422318
-   },
-   "bid_ask_spread_percentage": 0.60437,
-   "timestamp": "2026-12-10T21:30:52+00:00",
-   "last_traded_at": "2026-12-10T21:30:52+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-coinbase-tokenized-stock",
-   "target_coin_id": "l2-standard-bridged-weth-base",
-   "coin_mcap_usd": 13366103.467190713
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
    "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
    "market": {
-    "name": "Byreal",
-    "identifier": "byreal",
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 125.77196766584208,
-   "volume": 3199.7120170220355,
+   "last": 126.022501637,
+   "volume": 2993.474662,
    "converted_last": {
-    "btc": 0.00265983,
-    "eth": 0.08589897,
-    "usd": 125.71
+    "btc": 0.00266007,
+    "eth": 0.08629852,
+    "usd": 125.95
    },
    "converted_volume": {
-    "btc": 8.510705,
-    "eth": 274.852,
-    "usd": 402224
+    "btc": 7.962837,
+    "eth": 258.332,
+    "usd": 377037
    },
-   "bid_ask_spread_percentage": 0.603926,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603378,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-xstock",
+   "coin_id": "nvidia-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
    "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
@@ -1395,29 +1065,128 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
-   "last": 2.1386816044959156,
-   "volume": 2719.317176902182,
+   "last": 2.1439743058692704,
+   "volume": 2956.9550649443136,
    "converted_last": {
-    "btc": 0.00264757,
-    "eth": 0.08591232,
-    "usd": 125.73
+    "btc": 0.00265603,
+    "eth": 0.08637898,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 7.199581,
-    "eth": 233.623,
-    "usd": 341888
+    "btc": 7.853752,
+    "eth": 255.419,
+    "usd": 372784
    },
-   "bid_ask_spread_percentage": 0.615844,
-   "timestamp": "2026-12-10T21:30:13+00:00",
-   "last_traded_at": "2026-12-10T21:30:13+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605783,
+   "timestamp": "2026-12-10T21:57:56+00:00",
+   "last_traded_at": "2026-12-10T21:57:56+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Up V3",
+    "identifier": "up-v3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22321/small/data.?1784712509"
+   },
+   "last": 125.64178929035486,
+   "volume": 2916.7513619708157,
+   "converted_last": {
+    "btc": 0.00264687,
+    "eth": 0.08610648,
+    "usd": 125.67
+   },
+   "converted_volume": {
+    "btc": 7.720263,
+    "eth": 251.151,
+    "usd": 366556
+   },
+   "bid_ask_spread_percentage": 0.612233,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "NVDAON",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
+   },
+   "last": 125.5,
+   "volume": 2656.634,
+   "converted_last": {
+    "btc": 0.00264904,
+    "eth": 0.08594072,
+    "usd": 125.43
+   },
+   "converted_volume": {
+    "btc": 7.037519,
+    "eth": 228.313,
+    "usd": 333223
+   },
+   "bid_ask_spread_percentage": 0.547141,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/front/market",
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
+   },
+   "last": 2.143639560037808,
+   "volume": 2482.425134615599,
+   "converted_last": {
+    "btc": 0.00265603,
+    "eth": 0.08637898,
+    "usd": 126.07
+   },
+   "converted_volume": {
+    "btc": 6.593388,
+    "eth": 214.429,
+    "usd": 312960
+   },
+   "bid_ask_spread_percentage": 0.605894,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAX",
@@ -1428,62 +1197,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1645/small/blofin_logo.jpeg?1718852326"
    },
-   "last": 126.14,
-   "volume": 2497.137,
+   "last": 126.27,
+   "volume": 2420.174,
    "converted_last": {
-    "btc": 0.00266762,
-    "eth": 0.08615033,
-    "usd": 126.07
+    "btc": 0.00266529,
+    "eth": 0.086468,
+    "usd": 126.2
    },
    "converted_volume": {
-    "btc": 6.661408,
-    "eth": 215.129,
-    "usd": 314824
+    "btc": 6.450464,
+    "eth": 209.268,
+    "usd": 305427
    },
-   "bid_ask_spread_percentage": 0.04763,
-   "timestamp": "2026-12-10T21:32:56+00:00",
-   "last_traded_at": "2026-12-10T21:32:56+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.213828,
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://blofin.com/spot/NVDAX-USDT",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "NVDA",
-   "target": "USDT",
-   "market": {
-    "name": "Poloniex",
-    "identifier": "poloniex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
-   },
-   "last": 125.51,
-   "volume": 2360.550824,
-   "converted_last": {
-    "btc": 0.00265429,
-    "eth": 0.08572005,
-    "usd": 125.44
-   },
-   "converted_volume": {
-    "btc": 6.265597,
-    "eth": 202.347,
-    "usd": 296118
-   },
-   "bid_ask_spread_percentage": 0.326096,
-   "timestamp": "2026-12-10T21:32:59+00:00",
-   "last_traded_at": "2026-12-10T21:32:59+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://poloniex.com/trade/NVDA_USDT/?type=spot",
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
@@ -1494,62 +1230,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22398/small/data.?1793343542"
    },
-   "last": 126.0063349636,
-   "volume": 2272.1476662251,
+   "last": 125.9587842309,
+   "volume": 2314.8303795751,
    "converted_last": {
-    "btc": 0.0026578,
-    "eth": 0.08604348,
-    "usd": 125.92
+    "btc": 0.00265955,
+    "eth": 0.08624219,
+    "usd": 125.87
    },
    "converted_volume": {
-    "btc": 6.03892,
-    "eth": 195.503,
-    "usd": 286104
+    "btc": 6.156403,
+    "eth": 199.636,
+    "usd": 291369
    },
-   "bid_ask_spread_percentage": 0.62854,
-   "timestamp": "2026-12-10T21:31:35+00:00",
-   "last_traded_at": "2026-12-10T21:31:35+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.650594,
+   "timestamp": "2026-12-10T22:00:41+00:00",
+   "last_traded_at": "2026-12-10T22:00:41+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 202473776.66745505
   },
   {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "base": "NVDA",
+   "target": "USDT",
    "market": {
-    "name": "Meteora",
-    "identifier": "meteora",
+    "name": "Poloniex",
+    "identifier": "poloniex",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
+    "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
    },
-   "last": 1.0000992715391541,
-   "volume": 2201.273564,
+   "last": 125.87,
+   "volume": 2290.692708,
    "converted_last": {
-    "btc": 0.00264783,
-    "eth": 0.08592085,
-    "usd": 125.74
+    "btc": 0.00265685,
+    "eth": 0.08619409,
+    "usd": 125.8
    },
    "converted_volume": {
-    "btc": 5.828603,
-    "eth": 189.135,
-    "usd": 276784
+    "btc": 6.086018,
+    "eth": 197.444,
+    "usd": 288170
    },
-   "bid_ask_spread_percentage": 0.611929,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.33336,
+   "timestamp": "2026-12-10T22:03:04+00:00",
+   "last_traded_at": "2026-12-10T22:03:04+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
+   "trade_url": "https://poloniex.com/trade/NVDA_USDT/?type=spot",
    "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
@@ -1563,59 +1299,224 @@
    "last": 2.7750552571,
    "volume": 2081.3248099326,
    "converted_last": {
-    "btc": 0.00267482,
-    "eth": 0.08678534,
-    "usd": 127.0
+    "btc": 0.0026719,
+    "eth": 0.08692067,
+    "usd": 126.86
    },
    "converted_volume": {
-    "btc": 5.567167,
-    "eth": 180.628,
-    "usd": 264335
+    "btc": 5.561088,
+    "eth": 180.91,
+    "usd": 264039
    },
    "bid_ask_spread_percentage": 0.602957,
    "timestamp": "2026-12-10T19:39:00+00:00",
    "last_traded_at": "2026-12-10T19:39:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "circle-internet-group-ondo-tokenized-stock",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
+   "target": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
+   "market": {
+    "name": "CommunityV3",
+    "identifier": "communityv3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22396/small/open-uri20261029-68-9b8a1j.?1793245253"
+   },
+   "last": 0.3612890816,
+   "volume": 2051.3327785715,
+   "converted_last": {
+    "btc": 0.002634,
+    "eth": 0.0856878,
+    "usd": 125.06
+   },
+   "converted_volume": {
+    "btc": 5.403212,
+    "eth": 175.774,
+    "usd": 256543
+   },
+   "bid_ask_spread_percentage": 0.602859,
+   "timestamp": "2026-12-10T21:45:06+00:00",
+   "last_traded_at": "2026-12-10T21:45:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "tesla-ondo-tokenized-stock",
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
+   "market": {
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
+   },
+   "last": 126.0958065407,
+   "volume": 1826.5697623266,
+   "converted_last": {
+    "btc": 0.00266244,
+    "eth": 0.08633601,
+    "usd": 126.01
+   },
+   "converted_volume": {
+    "btc": 4.863135,
+    "eth": 157.699,
+    "usd": 230162
+   },
+   "bid_ask_spread_percentage": 0.605488,
+   "timestamp": "2026-12-10T22:01:12+00:00",
+   "last_traded_at": "2026-12-10T22:01:12+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 202473776.66745505
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
+   },
+   "last": 2.1408042504573963,
+   "volume": 1787.125616097359,
+   "converted_last": {
+    "btc": 0.00265603,
+    "eth": 0.08637898,
+    "usd": 126.07
+   },
+   "converted_volume": {
+    "btc": 4.746654,
+    "eth": 154.37,
+    "usd": 225304
+   },
+   "bid_ask_spread_percentage": 0.616534,
+   "timestamp": "2026-12-10T22:02:36+00:00",
+   "last_traded_at": "2026-12-10T22:02:36+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "0XB20000000000000000000078EE7CE2FE4908108C",
-   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "target": "0X4200000000000000000000000000000000000006",
    "market": {
     "name": "Uniswap V3 (Base)",
     "identifier": "uniswap-v3-base",
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1212/small/uniswap-v3.jpg?1706865221"
    },
-   "last": 125.7662753251,
-   "volume": 1756.98546073,
+   "last": 0.08630560424,
+   "volume": 1784.12997219,
    "converted_last": {
-    "btc": 0.00265971,
-    "eth": 0.08589508,
-    "usd": 125.7
+    "btc": 0.0026554,
+    "eth": 0.08638389,
+    "usd": 126.08
    },
    "converted_volume": {
-    "btc": 4.67308,
-    "eth": 150.916,
-    "usd": 220854
+    "btc": 4.737575,
+    "eth": 154.12,
+    "usd": 224939
    },
-   "bid_ask_spread_percentage": 0.605924,
-   "timestamp": "2026-12-10T21:30:52+00:00",
-   "last_traded_at": "2026-12-10T21:30:52+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604376,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-coinbase-tokenized-stock",
+   "target_coin_id": "l2-standard-bridged-weth-base",
+   "coin_mcap_usd": 13386122.43697566
+  },
+  {
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Byreal",
+    "identifier": "byreal",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
+   },
+   "last": 125.97520111325147,
+   "volume": 1780.1453607563453,
+   "converted_last": {
+    "btc": 0.00265907,
+    "eth": 0.08626613,
+    "usd": 125.91
+   },
+   "converted_volume": {
+    "btc": 4.733525,
+    "eth": 153.566,
+    "usd": 224130
+   },
+   "bid_ask_spread_percentage": 0.603925,
+   "timestamp": "2026-12-10T21:58:26+00:00",
+   "last_traded_at": "2026-12-10T21:58:26+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 13366103.467190713
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X0000000000000000000000000000000000000000",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 0.08600465951485756,
+   "volume": 1746.3996384402133,
+   "converted_last": {
+    "btc": 0.00264682,
+    "eth": 0.08610484,
+    "usd": 125.67
+   },
+   "converted_volume": {
+    "btc": 4.622406,
+    "eth": 150.373,
+    "usd": 219470
+   },
+   "bid_ask_spread_percentage": 0.607618,
+   "timestamp": "2026-12-10T22:01:57+00:00",
+   "last_traded_at": "2026-12-10T22:01:57+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "ethereum",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "NVDAON",
@@ -1626,95 +1527,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 125.62,
-   "volume": 1742.184,
+   "last": 126.18,
+   "volume": 1670.623,
    "converted_last": {
-    "btc": 0.00265662,
-    "eth": 0.08579518,
-    "usd": 125.55
+    "btc": 0.00266339,
+    "eth": 0.08640637,
+    "usd": 126.11
    },
    "converted_volume": {
-    "btc": 4.628323,
-    "eth": 149.471,
-    "usd": 218739
+    "btc": 4.44952,
+    "eth": 144.352,
+    "usd": 210683
    },
    "bid_ask_spread_percentage": 0.523394,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:03:06+00:00",
+   "last_traded_at": "2026-12-10T22:03:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/NVDAON_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
-  },
-  {
-   "base": "NVDAX",
-   "target": "USDT",
-   "market": {
-    "name": "XT.COM",
-    "identifier": "xt",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
-   },
-   "last": 125.63,
-   "volume": 1731.03,
-   "converted_last": {
-    "btc": 0.00265683,
-    "eth": 0.08580201,
-    "usd": 125.56
-   },
-   "converted_volume": {
-    "btc": 4.599057,
-    "eth": 148.526,
-    "usd": 217356
-   },
-   "bid_ask_spread_percentage": 0.103759,
-   "timestamp": "2026-12-10T21:33:00+00:00",
-   "last_traded_at": "2026-12-10T21:33:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.xt.com/trade/nvdax_usdt",
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Alandale (CL)",
-    "identifier": "alandale-cl",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22344/small/open-uri20260821-23-vnr8yy.?1787303049"
-   },
-   "last": 125.52469596093536,
-   "volume": 1708.6146387173244,
-   "converted_last": {
-    "btc": 0.00264437,
-    "eth": 0.08579749,
-    "usd": 125.56
-   },
-   "converted_volume": {
-    "btc": 4.518213,
-    "eth": 146.595,
-    "usd": 214530
-   },
-   "bid_ask_spread_percentage": 0.639246,
-   "timestamp": "2026-12-10T21:30:12+00:00",
-   "last_traded_at": "2026-12-10T21:30:12+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -1725,128 +1560,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22305/small/Image%28CreamonGreen%29.png?1783585462"
    },
-   "last": 125.6279829815562,
-   "volume": 1616.1438794776411,
+   "last": 125.81728782266076,
+   "volume": 1589.8818311392715,
    "converted_last": {
-    "btc": 0.00264655,
-    "eth": 0.08586809,
-    "usd": 125.66
+    "btc": 0.00265057,
+    "eth": 0.08622675,
+    "usd": 125.85
    },
    "converted_volume": {
-    "btc": 4.277202,
-    "eth": 138.775,
-    "usd": 203086
+    "btc": 4.214089,
+    "eth": 137.09,
+    "usd": 200084
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-10T21:29:42+00:00",
-   "last_traded_at": "2026-12-10T21:29:42+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T21:57:03+00:00",
+   "last_traded_at": "2026-12-10T21:57:03+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.arcus.xyz/trade/spot",
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C",
-   "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
-   },
-   "last": 0.002659440611,
-   "volume": 1604.0547858642,
-   "converted_last": {
-    "btc": 0.00265779,
-    "eth": 0.08611718,
-    "usd": 126.03
-   },
-   "converted_volume": {
-    "btc": 4.263242,
-    "eth": 138.137,
-    "usd": 202152
-   },
-   "bid_ask_spread_percentage": 0.951333,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bitcoin",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Meteora",
-    "identifier": "meteora",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
-   },
-   "last": 124.8137744361,
-   "volume": 1574.857889,
-   "converted_last": {
-    "btc": 0.00263957,
-    "eth": 0.08524455,
-    "usd": 124.75
-   },
-   "converted_volume": {
-    "btc": 4.156949,
-    "eth": 134.248,
-    "usd": 196461
-   },
-   "bid_ask_spread_percentage": 0.603344,
-   "timestamp": "2026-12-10T21:32:31+00:00",
-   "last_traded_at": "2026-12-10T21:32:31+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": true,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "NVDAX",
-   "target": "USDC",
+   "target": "USDT",
    "market": {
-    "name": "Hyperliquid",
-    "identifier": "hyperliquid-spot",
+    "name": "XT.COM",
+    "identifier": "xt",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1571/small/PFP.png?1714470912"
+    "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
-   "last": 125.12,
-   "volume": 1470.9,
+   "last": 126.14,
+   "volume": 1513.43,
    "converted_last": {
-    "btc": 0.00264605,
-    "eth": 0.08545369,
-    "usd": 125.05
+    "btc": 0.00266255,
+    "eth": 0.08637898,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 3.89207,
-    "eth": 125.694,
-    "usd": 183943
+    "btc": 4.029576,
+    "eth": 130.729,
+    "usd": 190799
    },
-   "bid_ask_spread_percentage": 0.15119,
-   "timestamp": "2026-12-10T21:32:57+00:00",
-   "last_traded_at": "2026-12-10T21:32:57+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.126873,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://app.hyperliquid.xyz/trade/NVDAX/USDC",
+   "trade_url": "https://www.xt.com/trade/nvdax_usdt",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
@@ -1857,62 +1626,128 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 125.808870895,
-   "volume": 1381.067155,
+   "last": 125.9761578798,
+   "volume": 1474.19387,
    "converted_last": {
-    "btc": 0.00266062,
-    "eth": 0.08592417,
-    "usd": 125.74
+    "btc": 0.00265909,
+    "eth": 0.08626678,
+    "usd": 125.91
    },
    "converted_volume": {
-    "btc": 3.674488,
-    "eth": 118.667,
-    "usd": 173660
+    "btc": 3.920009,
+    "eth": 127.174,
+    "usd": 185611
    },
-   "bid_ask_spread_percentage": 0.604398,
-   "timestamp": "2026-12-10T21:31:33+00:00",
-   "last_traded_at": "2026-12-10T21:31:33+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.606583,
+   "timestamp": "2026-12-10T22:01:15+00:00",
+   "last_traded_at": "2026-12-10T22:01:15+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "nvidia-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
-   "base": "NVDAON",
-   "target": "USDT",
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
    "market": {
-    "name": "LBank",
-    "identifier": "lbank",
+    "name": "Meteora",
+    "identifier": "meteora",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
+    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
-   "last": 125.29,
-   "volume": 1227.948,
+   "last": 0.9999991180477139,
+   "volume": 1365.41221,
    "converted_last": {
-    "btc": 0.00264964,
-    "eth": 0.0855698,
-    "usd": 125.22
+    "btc": 0.00265602,
+    "eth": 0.08637891,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 3.253623,
-    "eth": 105.075,
-    "usd": 153769
+    "btc": 3.626568,
+    "eth": 117.943,
+    "usd": 172138
    },
-   "bid_ask_spread_percentage": 0.231278,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.610914,
+   "timestamp": "2026-12-10T22:02:36+00:00",
+   "last_traded_at": "2026-12-10T22:02:36+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/nvdaon_usdt",
+   "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "nvidia-xstock",
+   "coin_mcap_usd": 2746557.9094002373
+  },
+  {
+   "base": "NVDAX",
+   "target": "USDC",
+   "market": {
+    "name": "Hyperliquid",
+    "identifier": "hyperliquid-spot",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1571/small/PFP.png?1714470912"
+   },
+   "last": 126.02,
+   "volume": 1235.69,
+   "converted_last": {
+    "btc": 0.00266001,
+    "eth": 0.08629681,
+    "usd": 125.95
+   },
+   "converted_volume": {
+    "btc": 3.28695,
+    "eth": 106.636,
+    "usd": 155636
+   },
+   "bid_ask_spread_percentage": 0.055525,
+   "timestamp": "2026-12-10T22:01:56+00:00",
+   "last_traded_at": "2026-12-10T22:01:56+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.hyperliquid.xyz/trade/NVDAX/USDC",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Alandale (CL)",
+    "identifier": "alandale-cl",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22344/small/open-uri20260821-23-vnr8yy.?1787303049"
+   },
+   "last": 125.58299333758806,
+   "volume": 1007.5951509196934,
+   "converted_last": {
+    "btc": 0.00264563,
+    "eth": 0.08606618,
+    "usd": 125.61
+   },
+   "converted_volume": {
+    "btc": 2.665726,
+    "eth": 86.72,
+    "usd": 126568
+   },
+   "bid_ask_spread_percentage": 0.639236,
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "NVDAON",
@@ -1923,94 +1758,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
    },
-   "last": 125.6,
-   "volume": 1191.195,
+   "last": 125.85,
+   "volume": 970.898,
    "converted_last": {
-    "btc": 0.0026562,
-    "eth": 0.08578152,
-    "usd": 125.53
+    "btc": 0.00265642,
+    "eth": 0.08618039,
+    "usd": 125.78
    },
    "converted_volume": {
-    "btc": 3.16405,
-    "eth": 102.183,
-    "usd": 149536
+    "btc": 2.579117,
+    "eth": 83.672,
+    "usd": 122120
    },
-   "bid_ask_spread_percentage": 0.444974,
-   "timestamp": "2026-12-10T21:32:03+00:00",
-   "last_traded_at": "2026-12-10T21:32:03+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.222469,
+   "timestamp": "2026-12-10T22:03:08+00:00",
+   "last_traded_at": "2026-12-10T22:03:08+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.toobit.com/en-US/spot/NVDAON_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
-   "base": "NVDA",
-   "target": "USD",
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
    "market": {
-    "name": "Dinari",
-    "identifier": "dinari",
+    "name": "Orca",
+    "identifier": "orca",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22326/small/dinari-d-green_with_margin.png?1785210247"
+    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 125.5,
-   "volume": 927.8051238089793,
+   "last": 126.020555691,
+   "volume": 867.350095,
    "converted_last": {
-    "btc": 0.00264899,
-    "eth": 0.08580285,
-    "usd": 125.57
+    "btc": 0.00266002,
+    "eth": 0.08629719,
+    "usd": 125.95
    },
    "converted_volume": {
-    "btc": 2.457742,
-    "eth": 79.608,
-    "usd": 116500
+    "btc": 2.307172,
+    "eth": 74.85,
+    "usd": 109244
    },
-   "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-10T21:33:01+00:00",
-   "last_traded_at": "2026-12-10T21:33:01+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604406,
+   "timestamp": "2026-12-10T22:03:04+00:00",
+   "last_traded_at": "2026-12-10T22:03:04+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://dinari.com/transparency",
+   "trade_url": "https://www.orca.so/",
    "token_info_url": null,
-   "coin_id": "nvidia-dinari-tokenized-stock",
-   "coin_mcap_usd": 2215678.816779168
-  },
-  {
-   "base": "NVDAON",
-   "target": "USDT",
-   "market": {
-    "name": "KCEX",
-    "identifier": "kcex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
-   },
-   "last": 125.6,
-   "volume": 881.68,
-   "converted_last": {
-    "btc": 0.0026562,
-    "eth": 0.08578152,
-    "usd": 125.53
-   },
-   "converted_volume": {
-    "btc": 2.341917,
-    "eth": 75.632,
-    "usd": 110681
-   },
-   "bid_ask_spread_percentage": 0.278153,
-   "timestamp": "2026-12-10T21:33:00+00:00",
-   "last_traded_at": "2026-12-10T21:33:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/NVDAON_USDT",
-   "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
    "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
@@ -2024,191 +1827,190 @@
    "last": 2.690990612,
    "volume": 884.2020199943,
    "converted_last": {
-    "btc": 0.00259379,
-    "eth": 0.08415636,
-    "usd": 123.16
+    "btc": 0.00259096,
+    "eth": 0.08428758,
+    "usd": 123.02
    },
    "converted_volume": {
-    "btc": 2.293435,
-    "eth": 74.411,
-    "usd": 108895
+    "btc": 2.290931,
+    "eth": 74.527,
+    "usd": 108773
    },
    "bid_ask_spread_percentage": 0.602979,
    "timestamp": "2026-12-10T16:58:27+00:00",
    "last_traded_at": "2026-12-10T16:58:27+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "circle-internet-group-ondo-tokenized-stock",
-   "coin_mcap_usd": 31524298.13320863
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X0000000000000000000000000000000000000000",
-   "market": {
-    "name": "Uniswap V4 (BSC)",
-    "identifier": "uniswap-v4-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11850/small/uniswap.jpg?1738650855"
-   },
-   "last": 0.2846920676,
-   "volume": 713.7958214322,
-   "converted_last": {
-    "btc": 0.00265659,
-    "eth": 0.08619403,
-    "usd": 126.14
-   },
-   "converted_volume": {
-    "btc": 1.896266,
-    "eth": 61.525,
-    "usd": 90037
-   },
-   "bid_ask_spread_percentage": 0.613413,
-   "timestamp": "2026-12-10T21:30:13+00:00",
-   "last_traded_at": "2026-12-10T21:30:13+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binancecoin",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "0XB20000000000000000000078EE7CE2FE4908108C",
    "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
    "market": {
-    "name": "Uniswap V4 (Base)",
-    "identifier": "uniswap-v4-base",
+    "name": "Uniswap V3 (Base)",
+    "identifier": "uniswap-v3-base",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
+    "logo": "https://coin-images.coingecko.com/markets/images/1212/small/uniswap-v3.jpg?1706865221"
    },
-   "last": 125.7273623034,
-   "volume": 670.37230467,
+   "last": 125.9940305955,
+   "volume": 787.96250536,
    "converted_last": {
-    "btc": 0.00265889,
-    "eth": 0.08586851,
-    "usd": 125.66
+    "btc": 0.00265946,
+    "eth": 0.08627902,
+    "usd": 125.92
    },
    "converted_volume": {
-    "btc": 1.782447,
-    "eth": 57.564,
-    "usd": 84240
+    "btc": 2.095558,
+    "eth": 67.985,
+    "usd": 99224
    },
-   "bid_ask_spread_percentage": 0.606483,
-   "timestamp": "2026-12-10T21:30:52+00:00",
-   "last_traded_at": "2026-12-10T21:30:52+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605925,
+   "timestamp": "2026-12-10T22:01:17+00:00",
+   "last_traded_at": "2026-12-10T22:01:17+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 13366103.467190713
+   "coin_mcap_usd": 13386122.43697566
   },
   {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X2170ED0880AC9A755FD29B2688956BD959F933F8",
+   "base": "NVDAON",
+   "target": "USDT",
    "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
+    "name": "LBank",
+    "identifier": "lbank",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
+    "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 0.08621483689,
-   "volume": 636.804635605,
+   "last": 125.63,
+   "volume": 786.595,
    "converted_last": {
-    "btc": 0.00264388,
-    "eth": 0.08578152,
-    "usd": 125.53
+    "btc": 0.00265178,
+    "eth": 0.08602974,
+    "usd": 125.56
    },
    "converted_volume": {
-    "btc": 1.683635,
-    "eth": 54.626,
-    "usd": 79941
+    "btc": 2.085877,
+    "eth": 67.671,
+    "usd": 98765
    },
-   "bid_ask_spread_percentage": 0.611384,
-   "timestamp": "2026-12-10T21:30:10+00:00",
-   "last_traded_at": "2026-12-10T21:30:10+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.199187,
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/nvdaon_usdt",
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "NVDAON",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
+   },
+   "last": 125.93,
+   "volume": 768.48,
+   "converted_last": {
+    "btc": 0.00265811,
+    "eth": 0.08623518,
+    "usd": 125.86
+   },
+   "converted_volume": {
+    "btc": 2.042706,
+    "eth": 66.27,
+    "usd": 96721
+   },
+   "bid_ask_spread_percentage": 0.23058,
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/NVDAON_USDT",
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 31549273.73991514
+  },
+  {
+   "base": "NVDA",
+   "target": "USD",
+   "market": {
+    "name": "Dinari",
+    "identifier": "dinari",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22326/small/dinari-d-green_with_margin.png?1785210247"
+   },
+   "last": 125.85,
+   "volume": 756.7488343499792,
+   "converted_last": {
+    "btc": 0.00265911,
+    "eth": 0.08627566,
+    "usd": 125.92
+   },
+   "converted_volume": {
+    "btc": 2.012279,
+    "eth": 65.289,
+    "usd": 95289
+   },
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-10T22:03:08+00:00",
+   "last_traded_at": "2026-12-10T22:03:08+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://dinari.com/transparency",
+   "token_info_url": null,
+   "coin_id": "nvidia-dinari-tokenized-stock",
+   "coin_mcap_usd": 2220657.062412719
+  },
+  {
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
+   },
+   "last": 124.8137744361,
+   "volume": 743.562223,
+   "converted_last": {
+    "btc": 0.00263455,
+    "eth": 0.0854708,
+    "usd": 124.74
+   },
+   "converted_volume": {
+    "btc": 1.958953,
+    "eth": 63.553,
+    "usd": 92756
+   },
+   "bid_ask_spread_percentage": 0.603344,
+   "timestamp": "2026-12-10T21:56:53+00:00",
+   "last_traded_at": "2026-12-10T21:56:53+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-peg-weth",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
-   "target": "0X4200000000000000000000000000000000000006",
-   "market": {
-    "name": "Aerodrome Slipstream 3",
-    "identifier": "aerodrome-slipstream-3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
-   },
-   "last": 0.08595054222,
-   "volume": 599.97573882,
-   "converted_last": {
-    "btc": 0.00264426,
-    "eth": 0.08579383,
-    "usd": 125.55
-   },
-   "converted_volume": {
-    "btc": 1.586491,
-    "eth": 51.474,
-    "usd": 75328
-   },
-   "bid_ask_spread_percentage": 0.638245,
-   "timestamp": "2026-12-10T21:30:49+00:00",
-   "last_traded_at": "2026-12-10T21:30:49+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-coinbase-tokenized-stock",
-   "target_coin_id": "l2-standard-bridged-weth-base",
-   "coin_mcap_usd": 13366103.467190713
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
-   },
-   "last": 125.0541379876,
-   "volume": 572.0389704954,
-   "converted_last": {
-    "btc": 0.00263772,
-    "eth": 0.08539327,
-    "usd": 124.97
-   },
-   "converted_volume": {
-    "btc": 1.508878,
-    "eth": 48.848279,
-    "usd": 71486
-   },
-   "bid_ask_spread_percentage": 0.603518,
-   "timestamp": "2026-12-10T21:23:54+00:00",
-   "last_traded_at": "2026-12-10T21:23:54+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
    "base": "NVDAX",
@@ -2219,29 +2021,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 125.87,
-   "volume": 503.72,
+   "last": 126.27,
+   "volume": 493.737,
    "converted_last": {
-    "btc": 0.00266191,
-    "eth": 0.08596592,
-    "usd": 125.8
+    "btc": 0.00266529,
+    "eth": 0.086468,
+    "usd": 126.2
    },
    "converted_volume": {
-    "btc": 1.340856,
-    "eth": 43.302755,
-    "usd": 63370
+    "btc": 1.315952,
+    "eth": 42.692453,
+    "usd": 62310
    },
    "bid_ask_spread_percentage": 1.058535,
-   "timestamp": "2026-12-10T21:32:29+00:00",
-   "last_traded_at": "2026-12-10T21:32:29+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:03:06+00:00",
+   "last_traded_at": "2026-12-10T22:03:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/NVDAX_USDT",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
+   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "market": {
+    "name": "Uniswap V4 (Base)",
+    "identifier": "uniswap-v4-base",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
+   },
+   "last": 125.8973059147,
+   "volume": 443.71027528,
+   "converted_last": {
+    "btc": 0.00265742,
+    "eth": 0.08621279,
+    "usd": 125.83
+   },
+   "converted_volume": {
+    "btc": 1.179126,
+    "eth": 38.2535,
+    "usd": 55831
+   },
+   "bid_ask_spread_percentage": 0.606522,
+   "timestamp": "2026-12-10T21:57:24+00:00",
+   "last_traded_at": "2026-12-10T21:57:24+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-coinbase-tokenized-stock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 13386122.43697566
   },
   {
    "base": "NVDAX",
@@ -2252,62 +2087,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 125.96,
-   "volume": 492.64976,
+   "last": 125.97,
+   "volume": 430.3937,
    "converted_last": {
-    "btc": 0.00266381,
-    "eth": 0.08602739,
-    "usd": 125.89
+    "btc": 0.00265896,
+    "eth": 0.08626257,
+    "usd": 125.9
    },
    "converted_volume": {
-    "btc": 1.312326,
-    "eth": 42.381374,
-    "usd": 62022
+    "btc": 1.144398,
+    "eth": 37.126866,
+    "usd": 54187
    },
    "bid_ask_spread_percentage": 0.015876,
-   "timestamp": "2026-12-10T21:32:59+00:00",
-   "last_traded_at": "2026-12-10T21:32:59+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "timestamp": "2026-12-10T22:02:39+00:00",
+   "last_traded_at": "2026-12-10T22:02:39+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/NVDAXUSDT",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "Uniswap V3 (BSC)",
-    "identifier": "uniswap-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
-   },
-   "last": 125.8313349088,
-   "volume": 459.4413627235,
-   "converted_last": {
-    "btc": 0.00265411,
-    "eth": 0.08592398,
-    "usd": 125.74
-   },
-   "converted_volume": {
-    "btc": 1.219409,
-    "eth": 39.477031,
-    "usd": 57771
-   },
-   "bid_ask_spread_percentage": 0.676122,
-   "timestamp": "2026-12-10T21:30:13+00:00",
-   "last_traded_at": "2026-12-10T21:30:13+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-bstocks",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAON",
@@ -2318,161 +2120,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 125.64,
-   "volume": 444.525537326993,
+   "last": 125.92,
+   "volume": 429.98091440053906,
    "converted_last": {
-    "btc": 0.00265704,
-    "eth": 0.08580884,
-    "usd": 125.57
+    "btc": 0.0026579,
+    "eth": 0.08622833,
+    "usd": 125.85
    },
    "converted_volume": {
-    "btc": 1.181124,
-    "eth": 38.144221,
-    "usd": 55821
+    "btc": 1.142847,
+    "eth": 37.076536,
+    "usd": 54113
    },
-   "bid_ask_spread_percentage": 0.381437,
-   "timestamp": "2026-12-10T21:32:59+00:00",
-   "last_traded_at": "2026-12-10T21:32:59+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.198586,
+   "timestamp": "2026-12-10T22:03:08+00:00",
+   "last_traded_at": "2026-12-10T22:03:08+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/NVDAONUSDT",
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 31524298.13320863
-  },
-  {
-   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
-   },
-   "last": 125.91351576676558,
-   "volume": 438.2483760677214,
-   "converted_last": {
-    "btc": 0.00266283,
-    "eth": 0.08599564,
-    "usd": 125.85
-   },
-   "converted_volume": {
-    "btc": 1.16698,
-    "eth": 37.687451,
-    "usd": 55153
-   },
-   "bid_ask_spread_percentage": 0.607163,
-   "timestamp": "2026-12-10T21:31:35+00:00",
-   "last_traded_at": "2026-12-10T21:31:35+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Ramses V3 (Robinhood)",
-    "identifier": "ramses-v3-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22341/small/open-uri20260812-13654-bjphe9.?1786509787"
-   },
-   "last": 125.42459883413323,
-   "volume": 437.85038432554103,
-   "converted_last": {
-    "btc": 0.00264226,
-    "eth": 0.08572907,
-    "usd": 125.46
-   },
-   "converted_volume": {
-    "btc": 1.156916,
-    "eth": 37.536507,
-    "usd": 54932
-   },
-   "bid_ask_spread_percentage": 0.611908,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
-   "target": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
-   "market": {
-    "name": "Orca",
-    "identifier": "orca",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
-   },
-   "last": 1.000346099929697,
-   "volume": 436.086393,
-   "converted_last": {
-    "btc": 0.00264849,
-    "eth": 0.08594205,
-    "usd": 125.77
-   },
-   "converted_volume": {
-    "btc": 1.154969,
-    "eth": 37.478159,
-    "usd": 54846
-   },
-   "bid_ask_spread_percentage": 0.616952,
-   "timestamp": "2026-12-10T21:29:42+00:00",
-   "last_traded_at": "2026-12-10T21:29:42+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.orca.so/",
-   "token_info_url": null,
-   "coin_id": "nvidia-backpack-securities",
-   "target_coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 2740549.1550041437
-  },
-  {
-   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
-   "target": "0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
-   "market": {
-    "name": "Uniswap V4 (Ethereum)",
-    "identifier": "uniswap-v4-ethereum",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11846/small/uniswap.jpg?1738640275"
-   },
-   "last": 126.5418976024,
-   "volume": 413.9097999346,
-   "converted_last": {
-    "btc": 0.00267612,
-    "eth": 0.08642481,
-    "usd": 126.48
-   },
-   "converted_volume": {
-    "btc": 1.107671,
-    "eth": 35.772077,
-    "usd": 52350
-   },
-   "bid_ask_spread_percentage": 0.60698,
-   "timestamp": "2026-12-10T21:25:48+00:00",
-   "last_traded_at": "2026-12-10T21:25:48+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
@@ -2483,62 +2153,128 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
    },
-   "last": 259882.444915675,
-   "volume": 422.6143229813,
+   "last": 261700.579289118,
+   "volume": 399.4497366521,
    "converted_last": {
-    "btc": 0.00253285,
-    "eth": 0.08217922,
-    "usd": 120.26
+    "btc": 0.00255057,
+    "eth": 0.08297379,
+    "usd": 121.1
    },
    "converted_volume": {
-    "btc": 1.07042,
-    "eth": 34.730117,
-    "usd": 50825
+    "btc": 1.018826,
+    "eth": 33.143859,
+    "usd": 48374
    },
-   "bid_ask_spread_percentage": 0.607281,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.607286,
+   "timestamp": "2026-12-10T21:50:10+00:00",
+   "last_traded_at": "2026-12-10T21:50:10+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
    "target_coin_id": "just-a-jacket",
-   "coin_mcap_usd": 200843700.1842772
+   "coin_mcap_usd": 202473776.66745505
+  },
+  {
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0X0000000000000000000000000000000000000000",
+   "market": {
+    "name": "Uniswap V4 (BSC)",
+    "identifier": "uniswap-v4-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11850/small/uniswap.jpg?1738650855"
+   },
+   "last": 0.2848101837,
+   "volume": 319.448209606,
+   "converted_last": {
+    "btc": 0.00265872,
+    "eth": 0.08649182,
+    "usd": 126.24
+   },
+   "converted_volume": {
+    "btc": 0.84932189,
+    "eth": 27.629656,
+    "usd": 40326
+   },
+   "bid_ask_spread_percentage": 0.613511,
+   "timestamp": "2026-12-10T22:02:36+00:00",
+   "last_traded_at": "2026-12-10T22:02:36+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "binancecoin",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
    "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
    "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
+    "name": "Ramses V3 (Robinhood)",
+    "identifier": "ramses-v3-robinhood",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+    "logo": "https://coin-images.coingecko.com/markets/images/22341/small/open-uri20260812-13654-bjphe9.?1786509787"
    },
-   "last": 125.53786168355226,
-   "volume": 399.4509722118089,
+   "last": 125.61051336708815,
+   "volume": 316.85358031099986,
    "converted_last": {
-    "btc": 0.00264465,
-    "eth": 0.08580649,
-    "usd": 125.57
+    "btc": 0.00264621,
+    "eth": 0.08608504,
+    "usd": 125.64
    },
    "converted_volume": {
-    "btc": 1.056408,
-    "eth": 34.275485,
-    "usd": 50159
+    "btc": 0.83846157,
+    "eth": 27.276354,
+    "usd": 39810
    },
-   "bid_ask_spread_percentage": 0.603483,
-   "timestamp": "2026-12-10T21:30:14+00:00",
-   "last_traded_at": "2026-12-10T21:30:14+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.611917,
+   "timestamp": "2026-12-10T22:01:15+00:00",
+   "last_traded_at": "2026-12-10T22:01:15+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
+   "market": {
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
+   },
+   "last": 127.8521927638,
+   "volume": 309.7470885029,
+   "converted_last": {
+    "btc": 0.00269953,
+    "eth": 0.08753858,
+    "usd": 127.76
+   },
+   "converted_volume": {
+    "btc": 0.8361704,
+    "eth": 27.114821,
+    "usd": 39574
+   },
+   "bid_ask_spread_percentage": 0.603514,
+   "timestamp": "2026-12-10T21:57:57+00:00",
+   "last_traded_at": "2026-12-10T21:57:57+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -2549,194 +2285,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22341/small/open-uri20260812-13654-bjphe9.?1786509787"
    },
-   "last": 0.08588089549022696,
-   "volume": 393.96694396169227,
+   "last": 0.08610566414110823,
+   "volume": 297.8633681289627,
    "converted_last": {
-    "btc": 0.00264316,
-    "eth": 0.08576194,
-    "usd": 125.51
+    "btc": 0.00265112,
+    "eth": 0.08614859,
+    "usd": 125.73
    },
    "converted_volume": {
-    "btc": 1.041319,
-    "eth": 33.78737,
-    "usd": 49445
+    "btc": 0.78967056,
+    "eth": 25.660508,
+    "usd": 37452
    },
-   "bid_ask_spread_percentage": 0.65835,
-   "timestamp": "2026-12-10T21:32:32+00:00",
-   "last_traded_at": "2026-12-10T21:32:32+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.658987,
+   "timestamp": "2026-12-10T22:01:15+00:00",
+   "last_traded_at": "2026-12-10T22:01:15+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
   },
   {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
    "market": {
-    "name": "Uniswap V3 (Robinhood)",
-    "identifier": "uniswap-v3-robinhood",
+    "name": "Uniswap V3 (BSC)",
+    "identifier": "uniswap-bsc",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
+    "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
    },
-   "last": 124.59896937201098,
-   "volume": 379.9932833655255,
+   "last": 126.0304721419,
+   "volume": 258.2988494805,
    "converted_last": {
-    "btc": 0.00262487,
-    "eth": 0.08516475,
-    "usd": 124.63
+    "btc": 0.00266106,
+    "eth": 0.08629127,
+    "usd": 125.94
    },
    "converted_volume": {
-    "btc": 0.99743309,
-    "eth": 32.362031,
-    "usd": 47359
+    "btc": 0.68734917,
+    "eth": 22.288937,
+    "usd": 32531
    },
-   "bid_ask_spread_percentage": 0.604816,
-   "timestamp": "2026-12-10T21:32:28+00:00",
-   "last_traded_at": "2026-12-10T21:32:28+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.67666,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
-   "target": "0XBAB528425EDB1E0E36D3719BC3307D9C8CCE8888",
+   "target": "0X2170ED0880AC9A755FD29B2688956BD959F933F8",
    "market": {
     "name": "PancakeSwap V3 (BSC)",
     "identifier": "pancakeswap-v3-bsc",
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 3001.8743583731,
-   "volume": 366.7523468619,
+   "last": 0.08643633102,
+   "volume": 256.971380183,
    "converted_last": {
-    "btc": 0.00264584,
-    "eth": 0.08585611,
-    "usd": 125.64
+    "btc": 0.0026502,
+    "eth": 0.08621463,
+    "usd": 125.83
    },
    "converted_volume": {
-    "btc": 0.97036709,
-    "eth": 31.48793,
-    "usd": 46080
+    "btc": 0.68102427,
+    "eth": 22.154693,
+    "usd": 32335
    },
-   "bid_ask_spread_percentage": 0.606088,
-   "timestamp": "2026-12-10T21:31:34+00:00",
-   "last_traded_at": "2026-12-10T21:31:34+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.611484,
+   "timestamp": "2026-12-10T22:02:37+00:00",
+   "last_traded_at": "2026-12-10T22:02:37+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-bstocks",
-   "target_coin_id": "moolah",
-   "coin_mcap_usd": 200843700.1842772
-  },
-  {
-   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
-   "target": "0X0000000000000000000000000000000000000000",
-   "market": {
-    "name": "Uniswap V4 (Base)",
-    "identifier": "uniswap-v4-base",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
-   },
-   "last": 0.08587582137,
-   "volume": 359.42841587,
-   "converted_last": {
-    "btc": 0.00264298,
-    "eth": 0.08575237,
-    "usd": 125.49
-   },
-   "converted_volume": {
-    "btc": 0.94996269,
-    "eth": 30.821839,
-    "usd": 45105
-   },
-   "bid_ask_spread_percentage": 0.616177,
-   "timestamp": "2026-12-10T21:33:00+00:00",
-   "last_traded_at": "2026-12-10T21:33:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-coinbase-tokenized-stock",
-   "target_coin_id": "ethereum",
-   "coin_mcap_usd": 13366103.467190713
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
-   "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
-   },
-   "last": 0.08596803394166351,
-   "volume": 355.9984326308132,
-   "converted_last": {
-    "btc": 0.00264316,
-    "eth": 0.08576194,
-    "usd": 125.51
-   },
-   "converted_volume": {
-    "btc": 0.94096191,
-    "eth": 30.531117,
-    "usd": 44680
-   },
-   "bid_ask_spread_percentage": 0.636693,
-   "timestamp": "2026-12-10T21:32:29+00:00",
-   "last_traded_at": "2026-12-10T21:32:29+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 18683590.376491826
-  },
-  {
-   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
-   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
-   "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
-   },
-   "last": 125.55686754562898,
-   "volume": 282.05077088705923,
-   "converted_last": {
-    "btc": 0.00264505,
-    "eth": 0.08581948,
-    "usd": 125.59
-   },
-   "converted_volume": {
-    "btc": 0.74603837,
-    "eth": 24.20545,
-    "usd": 35423
-   },
-   "bid_ask_spread_percentage": 0.605193,
-   "timestamp": "2026-12-10T21:31:33+00:00",
-   "last_traded_at": "2026-12-10T21:31:33+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "nvidia-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "target_coin_id": "binance-peg-weth",
+   "coin_mcap_usd": 202473776.66745505
   },
   {
    "base": "WNVDAX",
@@ -2748,28 +2385,61 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22283/small/Nado_Logo.png?1781245882"
    },
    "last": 126.46,
-   "volume": 268.69,
+   "volume": 251.634,
    "converted_last": {
-    "btc": 0.00266198,
-    "eth": 0.08636888,
-    "usd": 126.39
+    "btc": 0.00266191,
+    "eth": 0.08647127,
+    "usd": 126.21
    },
    "converted_volume": {
-    "btc": 0.71524821,
-    "eth": 23.206454,
-    "usd": 33961
+    "btc": 0.66982757,
+    "eth": 21.759113,
+    "usd": 31757
    },
-   "bid_ask_spread_percentage": 0.22983,
-   "timestamp": "2026-12-10T21:01:16+00:00",
-   "last_traded_at": "2026-12-10T21:01:16+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": true,
+   "bid_ask_spread_percentage": 0.221519,
+   "timestamp": "2026-12-10T21:49:09+00:00",
+   "last_traded_at": "2026-12-10T21:49:09+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.nado.xyz/spot?market=wNVDAx/USDT0",
    "token_info_url": null,
    "coin_id": "wrapped-nvidia-xstock",
    "target_coin_id": "usdt0",
-   "coin_mcap_usd": 4782586.852773229
+   "coin_mcap_usd": 4798238.528596215
+  },
+  {
+   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
+   "target": "0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+   "market": {
+    "name": "Uniswap V4 (Ethereum)",
+    "identifier": "uniswap-v4-ethereum",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11846/small/uniswap.jpg?1738640275"
+   },
+   "last": 125.5765911182,
+   "volume": 238.0748600968,
+   "converted_last": {
+    "btc": 0.00265065,
+    "eth": 0.08599317,
+    "usd": 125.51
+   },
+   "converted_volume": {
+    "btc": 0.6310538,
+    "eth": 20.472811,
+    "usd": 29880
+   },
+   "bid_ask_spread_percentage": 0.607079,
+   "timestamp": "2026-12-10T21:52:23+00:00",
+   "last_traded_at": "2026-12-10T21:52:23+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "NVDA",
@@ -2780,29 +2450,161 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22298/small/logo.png?1783393553"
    },
-   "last": 125.41,
-   "volume": 267.339,
+   "last": 126.03,
+   "volume": 234.5403,
    "converted_last": {
-    "btc": 0.00264196,
-    "eth": 0.08571909,
-    "usd": 125.44
+    "btc": 0.00265505,
+    "eth": 0.08637253,
+    "usd": 126.06
    },
    "converted_volume": {
-    "btc": 0.70629786,
-    "eth": 22.916057,
-    "usd": 33536
+    "btc": 0.62271591,
+    "eth": 20.257839,
+    "usd": 29566
    },
-   "bid_ask_spread_percentage": 0.015926,
-   "timestamp": "2026-12-10T21:28:30+00:00",
-   "last_traded_at": "2026-12-10T21:28:30+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.015894,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://robinhoodchain.lighter.xyz/trade",
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
+   "target": "0X4200000000000000000000000000000000000006",
+   "market": {
+    "name": "Aerodrome Slipstream 3",
+    "identifier": "aerodrome-slipstream-3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
+   },
+   "last": 0.08616364728,
+   "volume": 229.73162332,
+   "converted_last": {
+    "btc": 0.00265103,
+    "eth": 0.0862418,
+    "usd": 125.87
+   },
+   "converted_volume": {
+    "btc": 0.60902546,
+    "eth": 19.812469,
+    "usd": 28916
+   },
+   "bid_ask_spread_percentage": 0.63798,
+   "timestamp": "2026-12-10T22:02:01+00:00",
+   "last_traded_at": "2026-12-10T22:02:01+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-coinbase-tokenized-stock",
+   "target_coin_id": "l2-standard-bridged-weth-base",
+   "coin_mcap_usd": 13386122.43697566
+  },
+  {
+   "base": "0X02FCA66C1D1AFB4E2A7884261EB00F63598A7436",
+   "target": "0XBAB528425EDB1E0E36D3719BC3307D9C8CCE8888",
+   "market": {
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
+   },
+   "last": 3023.8714166483,
+   "volume": 229.018398064,
+   "converted_last": {
+    "btc": 0.00265473,
+    "eth": 0.0862832,
+    "usd": 125.93
+   },
+   "converted_volume": {
+    "btc": 0.60798289,
+    "eth": 19.76044,
+    "usd": 28840
+   },
+   "bid_ask_spread_percentage": 0.606099,
+   "timestamp": "2026-12-10T22:00:10+00:00",
+   "last_traded_at": "2026-12-10T22:00:10+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-bstocks",
+   "target_coin_id": "moolah",
+   "coin_mcap_usd": 202473776.66745505
+  },
+  {
+   "base": "NVDAX",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/56/small/main-icon.png?1706864277"
+   },
+   "last": 125.98,
+   "volume": 220.0688,
+   "converted_last": {
+    "btc": 0.00265917,
+    "eth": 0.08626942,
+    "usd": 125.91
+   },
+   "converted_volume": {
+    "btc": 0.58519989,
+    "eth": 18.985207,
+    "usd": 27709
+   },
+   "bid_ask_spread_percentage": 0.103289,
+   "timestamp": "2026-12-10T22:03:06+00:00",
+   "last_traded_at": "2026-12-10T22:03:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/NVDAX-USDT",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
+   "target": "0X0000000000000000000000000000000000000000",
+   "market": {
+    "name": "Uniswap V4 (Base)",
+    "identifier": "uniswap-v4-base",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
+   },
+   "last": 0.0859276841,
+   "volume": 211.12483243,
+   "converted_last": {
+    "btc": 0.00264445,
+    "eth": 0.08602778,
+    "usd": 125.56
+   },
+   "converted_volume": {
+    "btc": 0.55830931,
+    "eth": 18.1626,
+    "usd": 26508
+   },
+   "bid_ask_spread_percentage": 0.616253,
+   "timestamp": "2026-12-10T22:03:07+00:00",
+   "last_traded_at": "2026-12-10T22:03:07+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-coinbase-tokenized-stock",
+   "target_coin_id": "ethereum",
+   "coin_mcap_usd": 13386122.43697566
   },
   {
    "base": "NVDAX",
@@ -2813,29 +2615,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 125.37,
-   "volume": 210.207,
+   "last": 126.14,
+   "volume": 186.475,
    "converted_last": {
-    "btc": 0.00265133,
-    "eth": 0.08562444,
-    "usd": 125.3
+    "btc": 0.00266255,
+    "eth": 0.08637898,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 0.55732895,
-    "eth": 17.998856,
-    "usd": 26340
+    "btc": 0.49649811,
+    "eth": 16.107521,
+    "usd": 23509
    },
-   "bid_ask_spread_percentage": 0.318091,
-   "timestamp": "2026-12-10T21:32:58+00:00",
-   "last_traded_at": "2026-12-10T21:32:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.364761,
+   "timestamp": "2026-12-10T22:03:05+00:00",
+   "last_traded_at": "2026-12-10T22:03:05+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/nvdax_usdt",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
   },
   {
    "base": "NVDAX",
@@ -2846,94 +2648,193 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1296/small/1024.png?1706865289"
    },
-   "last": 2314009.0,
-   "volume": 186.7931,
+   "last": 2322884.0,
+   "volume": 185.5213,
    "converted_last": {
-    "btc": 0.00265502,
-    "eth": 0.08599817,
-    "usd": 125.85
+    "btc": 0.00266913,
+    "eth": 0.08660074,
+    "usd": 126.39
    },
    "converted_volume": {
-    "btc": 0.49593854,
-    "eth": 16.063865,
-    "usd": 23508
+    "btc": 0.49518047,
+    "eth": 16.066281,
+    "usd": 23449
    },
-   "bid_ask_spread_percentage": 0.346046,
-   "timestamp": "2026-12-10T21:32:59+00:00",
-   "last_traded_at": "2026-12-10T21:32:59+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.36622,
+   "timestamp": "2026-12-10T22:03:06+00:00",
+   "last_traded_at": "2026-12-10T22:03:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bittime.com/en/trade/nvdax-idr",
    "token_info_url": null,
    "coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 123094165.38977833
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Uniswap V3 (Robinhood)",
+    "identifier": "uniswap-v3-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
+   },
+   "last": 124.59896937201098,
+   "volume": 184.8643131060936,
+   "converted_last": {
+    "btc": 0.0026249,
+    "eth": 0.0853918,
+    "usd": 124.63
+   },
+   "converted_volume": {
+    "btc": 0.4852506,
+    "eth": 15.785896,
+    "usd": 23040
+   },
+   "bid_ask_spread_percentage": 0.604816,
+   "timestamp": "2026-12-10T21:57:55+00:00",
+   "last_traded_at": "2026-12-10T21:57:55+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X0BD7D308F8E1639FAB988DF18A8011F41EACAD73",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 0.08617425548692004,
+   "volume": 183.17146196089243,
+   "converted_last": {
+    "btc": 0.00265112,
+    "eth": 0.08614859,
+    "usd": 125.73
+   },
+   "converted_volume": {
+    "btc": 0.48560893,
+    "eth": 15.779962,
+    "usd": 23031
+   },
+   "bid_ask_spread_percentage": 0.637378,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
+   "coin_mcap_usd": 18775313.926654734
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 125.65689802874991,
+   "volume": 164.98415705846375,
+   "converted_last": {
+    "btc": 0.00264719,
+    "eth": 0.08611683,
+    "usd": 125.69
+   },
+   "converted_volume": {
+    "btc": 0.43674418,
+    "eth": 14.207913,
+    "usd": 20736
+   },
+   "bid_ask_spread_percentage": 0.605182,
+   "timestamp": "2026-12-10T22:02:38+00:00",
+   "last_traded_at": "2026-12-10T22:02:38+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
    "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
    "market": {
-    "name": "Manifest",
-    "identifier": "manifest",
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11767/small/logo.png?1748314424"
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 123.69459599999999,
-   "volume": 185.34899981,
+   "last": 125.99384313320677,
+   "volume": 164.34606445778311,
    "converted_last": {
-    "btc": 0.0026159,
-    "eth": 0.08448018,
-    "usd": 123.63
+    "btc": 0.00265946,
+    "eth": 0.0862789,
+    "usd": 125.92
    },
    "converted_volume": {
-    "btc": 0.48485489,
-    "eth": 15.658317,
-    "usd": 22915
+    "btc": 0.4370718,
+    "eth": 14.179597,
+    "usd": 20695
    },
-   "bid_ask_spread_percentage": 2.955666,
-   "timestamp": "2026-12-10T21:05:58+00:00",
-   "last_traded_at": "2026-12-10T21:05:58+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://app.manifest.trade/market/5oJtKpdv7Gh9yz9zXtHWz192gsZLoFxwQQYbm6Br6eTQ",
-   "token_info_url": null,
-   "coin_id": "nvidia-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 123094165.38977833
-  },
-  {
-   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
-   "target": "0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
-   "market": {
-    "name": "CommunityV3",
-    "identifier": "communityv3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22396/small/open-uri20261029-68-9b8a1j.?1793245253"
-   },
-   "last": 125.0909259871,
-   "volume": 166.38899436,
-   "converted_last": {
-    "btc": 0.00264543,
-    "eth": 0.08543384,
-    "usd": 125.03
-   },
-   "converted_volume": {
-    "btc": 0.44017078,
-    "eth": 14.21525,
-    "usd": 20803
-   },
-   "bid_ask_spread_percentage": 0.603099,
-   "timestamp": "2026-12-10T21:23:51+00:00",
-   "last_traded_at": "2026-12-10T21:23:51+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.60716,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-ondo-tokenized-stock",
+   "coin_id": "nvidia-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
+   "target": "0X5FC5360D0400A0FD4F2AF552ADD042D716F1D168",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 125.78518346200093,
+   "volume": 154.61540898424488,
+   "converted_last": {
+    "btc": 0.00264989,
+    "eth": 0.08620475,
+    "usd": 125.82
+   },
+   "converted_volume": {
+    "btc": 0.40971401,
+    "eth": 13.328582,
+    "usd": 19453.1
+   },
+   "bid_ask_spread_percentage": 0.603479,
+   "timestamp": "2026-12-10T22:01:57+00:00",
+   "last_traded_at": "2026-12-10T22:01:57+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -2948,12 +2849,12 @@
    "volume": 130.46474834291055,
    "converted_last": {
     "btc": 0.00263895,
-    "eth": 0.09069089,
+    "eth": 0.09093431,
     "usd": 132.72
    },
    "converted_volume": {
     "btc": 0.34429038,
-    "eth": 11.831964,
+    "eth": 11.863722,
     "usd": 17315.13
    },
    "bid_ask_spread_percentage": 0.705726,
@@ -2966,7 +2867,7 @@
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
@@ -2980,59 +2881,59 @@
    "last": 9.5928353344,
    "volume": 130.4379346344,
    "converted_last": {
-    "btc": 0.00268162,
-    "eth": 0.08700599,
-    "usd": 127.33
+    "btc": 0.00268263,
+    "eth": 0.08726976,
+    "usd": 127.37
    },
    "converted_volume": {
-    "btc": 0.34978492,
-    "eth": 11.348882,
-    "usd": 16608.18
+    "btc": 0.34991661,
+    "eth": 11.383288,
+    "usd": 16613.94
    },
    "bid_ask_spread_percentage": 0.609237,
    "timestamp": "2026-12-10T20:56:11+00:00",
    "last_traded_at": "2026-12-10T20:56:11+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "hims-hers-health-ondo-tokenized-stock",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
-   "base": "EQNVDA",
-   "target": "USDC",
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
    "market": {
-    "name": "Hyperliquid",
-    "identifier": "hyperliquid-spot",
+    "name": "Orca",
+    "identifier": "orca",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1571/small/PFP.png?1714470912"
+    "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 124.69,
-   "volume": 126.93,
+   "last": 1.000346099929697,
+   "volume": 121.833523,
    "converted_last": {
-    "btc": 0.00263695,
-    "eth": 0.08516001,
-    "usd": 124.62
+    "btc": 0.00265695,
+    "eth": 0.08640888,
+    "usd": 126.11
    },
    "converted_volume": {
-    "btc": 0.33470848,
-    "eth": 10.809361,
-    "usd": 15818.63
+    "btc": 0.3237051,
+    "eth": 10.527498,
+    "usd": 15364.91
    },
-   "bid_ask_spread_percentage": 0.167304,
-   "timestamp": "2026-12-10T21:26:48+00:00",
-   "last_traded_at": "2026-12-10T21:26:48+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.616952,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://app.hyperliquid.xyz/trade/EQNVDA/USDC",
+   "trade_url": "https://www.orca.so/",
    "token_info_url": null,
-   "coin_id": "nvidia-eqx-tokenized-stock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2493273.094982965
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "nvidia-xstock",
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -3047,12 +2948,12 @@
    "volume": 114.4846200253868,
    "converted_last": {
     "btc": 0.00306558,
-    "eth": 0.090315,
+    "eth": 0.09055741,
     "usd": 132.17
    },
    "converted_volume": {
     "btc": 0.35096168,
-    "eth": 10.339678,
+    "eth": 10.367431,
     "usd": 15131.29
    },
    "bid_ask_spread_percentage": -200.832002,
@@ -3065,40 +2966,73 @@
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
   },
   {
-   "base": "0XA23AFE6BD466BDB806A83AFDDA76F644FC4347CF",
-   "target": "0XB88339CB7199B77E23DB6E890353E22632BA630F",
+   "base": "XSC9QVGR1EFVDFGLRVSMKZV3QI45LTBJEUKSPMX9QEH",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
    "market": {
-    "name": "Nest",
-    "identifier": "nest",
+    "name": "Manifest",
+    "identifier": "manifest",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22159/small/open-uri20251125-23-9tle7t.?1764055060"
+    "logo": "https://coin-images.coingecko.com/markets/images/11767/small/logo.png?1748314424"
    },
-   "last": 124.7807763494,
-   "volume": 116.50952865,
+   "last": 125.6533578,
+   "volume": 115.49836191,
    "converted_last": {
-    "btc": 0.00263887,
-    "eth": 0.08522201,
-    "usd": 124.72
+    "btc": 0.00265227,
+    "eth": 0.08604574,
+    "usd": 125.58
    },
    "converted_volume": {
-    "btc": 0.30745385,
-    "eth": 9.929177,
-    "usd": 14530.55
+    "btc": 0.30633321,
+    "eth": 9.938142,
+    "usd": 14504.74
    },
-   "bid_ask_spread_percentage": 0.614393,
-   "timestamp": "2026-12-10T21:23:22+00:00",
-   "last_traded_at": "2026-12-10T21:23:22+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 2.955666,
+   "timestamp": "2026-12-10T22:01:12+00:00",
+   "last_traded_at": "2026-12-10T22:01:12+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
+   "trade_url": "https://app.manifest.trade/market/5oJtKpdv7Gh9yz9zXtHWz192gsZLoFxwQQYbm6Br6eTQ",
+   "token_info_url": null,
+   "coin_id": "nvidia-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 123657414.6917197
+  },
+  {
+   "base": "EQNVDA",
+   "target": "USDC",
+   "market": {
+    "name": "Hyperliquid",
+    "identifier": "hyperliquid-spot",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1571/small/PFP.png?1714470912"
+   },
+   "last": 124.69,
+   "volume": 96.67,
+   "converted_last": {
+    "btc": 0.00263194,
+    "eth": 0.08538604,
+    "usd": 124.62
+   },
+   "converted_volume": {
+    "btc": 0.25442952,
+    "eth": 8.254269,
+    "usd": 12047.13
+   },
+   "bid_ask_spread_percentage": 0.151069,
+   "timestamp": "2026-12-10T22:01:56+00:00",
+   "last_traded_at": "2026-12-10T22:01:56+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.hyperliquid.xyz/trade/EQNVDA/USDC",
    "token_info_url": null,
    "coin_id": "nvidia-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2493273.094982965
+   "coin_mcap_usd": 2490479.782078375
   },
   {
    "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
@@ -3109,62 +3043,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 1.0000996077100759,
-   "volume": 99.659734,
+   "last": 0.9999705062560894,
+   "volume": 78.681399,
    "converted_last": {
-    "btc": 0.00264783,
-    "eth": 0.08592088,
-    "usd": 125.74
+    "btc": 0.00265595,
+    "eth": 0.08637643,
+    "usd": 126.07
    },
    "converted_volume": {
-    "btc": 0.26388236,
-    "eth": 8.562852,
-    "usd": 12531.05
+    "btc": 0.20897374,
+    "eth": 6.796219,
+    "usd": 9919.1
    },
-   "bid_ask_spread_percentage": 0.804262,
-   "timestamp": "2026-12-10T21:24:43+00:00",
-   "last_traded_at": "2026-12-10T21:24:43+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.790526,
+   "timestamp": "2026-12-10T22:02:00+00:00",
+   "last_traded_at": "2026-12-10T22:02:00+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "nvidia-backpack-securities",
    "target_coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_mcap_usd": 2746557.9094002373
   },
   {
-   "base": "0XB20000000000000000000078EE7CE2FE4908108C",
-   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "base": "0XA23AFE6BD466BDB806A83AFDDA76F644FC4347CF",
+   "target": "0XB88339CB7199B77E23DB6E890353E22632BA630F",
    "market": {
-    "name": "Aerodrome Slipstream 3",
-    "identifier": "aerodrome-slipstream-3",
+    "name": "Nest",
+    "identifier": "nest",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
+    "logo": "https://coin-images.coingecko.com/markets/images/22159/small/open-uri20251125-23-9tle7t.?1764055060"
    },
-   "last": 125.4974521438,
-   "volume": 91.94190022,
+   "last": 124.4680851064,
+   "volume": 78.03151998,
    "converted_last": {
-    "btc": 0.00265403,
-    "eth": 0.08571148,
-    "usd": 125.43
+    "btc": 0.00262725,
+    "eth": 0.08523408,
+    "usd": 124.4
    },
    "converted_volume": {
-    "btc": 0.2440165,
-    "eth": 7.880477,
-    "usd": 11532.45
+    "btc": 0.20500867,
+    "eth": 6.650945,
+    "usd": 9707.07
    },
-   "bid_ask_spread_percentage": 0.603623,
-   "timestamp": "2026-12-10T21:29:42+00:00",
-   "last_traded_at": "2026-12-10T21:29:42+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "bid_ask_spread_percentage": 0.614417,
+   "timestamp": "2026-12-10T22:01:15+00:00",
+   "last_traded_at": "2026-12-10T22:01:15+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "nvidia-coinbase-tokenized-stock",
+   "coin_id": "nvidia-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 13366103.467190713
+   "coin_mcap_usd": 2490479.782078375
   },
   {
    "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
@@ -3179,12 +3113,12 @@
    "volume": 65.7016450594,
    "converted_last": {
     "btc": 0.00281861,
-    "eth": 0.09397083,
+    "eth": 0.09422306,
     "usd": 137.52
    },
    "converted_volume": {
     "btc": 0.18518737,
-    "eth": 6.174038,
+    "eth": 6.19061,
     "usd": 9035.21
    },
    "bid_ask_spread_percentage": 0.607473,
@@ -3197,7 +3131,7 @@
    "token_info_url": null,
    "coin_id": "nvidia-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 31524298.13320863
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "0XD0601CE157DB5BDC3162BBAC2A2C8AF5320D9EEC",
@@ -3212,12 +3146,12 @@
    "volume": 61.709513225919075,
    "converted_last": {
     "btc": 0.00291607,
-    "eth": 0.09578558,
+    "eth": 0.09604268,
     "usd": 140.17
    },
    "converted_volume": {
     "btc": 0.17994952,
-    "eth": 5.910881,
+    "eth": 5.926747,
     "usd": 8650.1
    },
    "bid_ask_spread_percentage": null,
@@ -3230,7 +3164,7 @@
    "token_info_url": null,
    "coin_id": "nvidia-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 18683590.376491826
+   "coin_mcap_usd": 18775313.926654734
   },
   {
    "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
@@ -3244,26 +3178,59 @@
    "last": 0.9997458290851323,
    "volume": 63.127107,
    "converted_last": {
-    "btc": 0.0026469,
-    "eth": 0.08589048,
-    "usd": 125.69
+    "btc": 0.00265535,
+    "eth": 0.08635703,
+    "usd": 126.04
    },
    "converted_volume": {
-    "btc": 0.16709093,
-    "eth": 5.422018,
-    "usd": 7934.69
+    "btc": 0.16762467,
+    "eth": 5.451469,
+    "usd": 7956.43
    },
    "bid_ask_spread_percentage": 0.672378,
    "timestamp": "2026-12-10T20:22:30+00:00",
    "last_traded_at": "2026-12-10T20:22:30+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "nvidia-backpack-securities",
    "target_coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_mcap_usd": 2746557.9094002373
+  },
+  {
+   "base": "0X2D1F7226BD1F780AF6B9A49DCC0AE00E8DF4BDEE",
+   "target": "0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+   "market": {
+    "name": "CommunityV3",
+    "identifier": "communityv3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22396/small/open-uri20261029-68-9b8a1j.?1793245253"
+   },
+   "last": 125.0909259871,
+   "volume": 62.2850893642,
+   "converted_last": {
+    "btc": 0.0026404,
+    "eth": 0.08566059,
+    "usd": 125.02
+   },
+   "converted_volume": {
+    "btc": 0.16445764,
+    "eth": 5.335377,
+    "usd": 7787.0
+   },
+   "bid_ask_spread_percentage": 0.603099,
+   "timestamp": "2026-12-10T21:45:06+00:00",
+   "last_traded_at": "2026-12-10T21:45:06+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-ondo-tokenized-stock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 31549273.73991514
   },
   {
    "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
@@ -3277,26 +3244,59 @@
    "last": 0.997432719813972,
    "volume": 55.526689,
    "converted_last": {
-    "btc": 0.00264077,
-    "eth": 0.08569176,
-    "usd": 125.4
+    "btc": 0.00264921,
+    "eth": 0.08615722,
+    "usd": 125.75
    },
    "converted_volume": {
-    "btc": 0.14663336,
-    "eth": 4.75818,
-    "usd": 6963.21
+    "btc": 0.14710175,
+    "eth": 4.784025,
+    "usd": 6982.3
    },
    "bid_ask_spread_percentage": 0.71334,
    "timestamp": "2026-12-10T14:42:00+00:00",
    "last_traded_at": "2026-12-10T14:42:00+00:00",
-   "last_fetch_at": "2026-12-10T21:32:50+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "nvidia-backpack-securities",
    "target_coin_id": "nvidia-xstock",
-   "coin_mcap_usd": 2740549.1550041437
+   "coin_mcap_usd": 2746557.9094002373
+  },
+  {
+   "base": "NVDAVUIB7HWD3M5WA1JUHNOVPAPG6BH1QNZTBKFXNJV",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
+   },
+   "last": 2.1231262698,
+   "volume": 48.583596,
+   "converted_last": {
+    "btc": 0.00265655,
+    "eth": 0.08637643,
+    "usd": 126.07
+   },
+   "converted_volume": {
+    "btc": 0.1290649,
+    "eth": 4.196478,
+    "usd": 6124.77
+   },
+   "bid_ask_spread_percentage": 0.648952,
+   "timestamp": "2026-12-10T21:39:15+00:00",
+   "last_traded_at": "2026-12-10T21:39:15+00:00",
+   "last_fetch_at": "2026-12-10T22:02:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "nvidia-backpack-securities",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 2746557.9094002373
   }
  ]
 }
