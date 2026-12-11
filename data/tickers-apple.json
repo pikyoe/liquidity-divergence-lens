@@ -10,62 +10,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 340.9224813418,
-   "volume": 13269.22151602,
+   "last": 341.1330935973,
+   "volume": 13153.23356942,
    "converted_last": {
-    "btc": 0.00727489,
-    "eth": 0.23573985,
-    "usd": 340.69
+    "btc": 0.00719753,
+    "eth": 0.23331519,
+    "usd": 340.9
    },
    "converted_volume": {
-    "btc": 96.532,
-    "eth": 3128,
-    "usd": 4520657
+    "btc": 94.671,
+    "eth": 3069,
+    "usd": 4483883
    },
-   "bid_ask_spread_percentage": 0.603548,
-   "timestamp": "2026-12-11T00:31:18+00:00",
-   "last_traded_at": "2026-12-11T00:31:18+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603631,
+   "timestamp": "2026-12-11T01:02:21+00:00",
+   "last_traded_at": "2026-12-11T01:02:21+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
-  },
-  {
-   "base": "AAPLX",
-   "target": "USDT",
-   "market": {
-    "name": "BigONE",
-    "identifier": "bigone",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/100/small/qcFFufEY_400x400.jpg?1706864287"
-   },
-   "last": 341.77,
-   "volume": 4141.91,
-   "converted_last": {
-    "btc": 0.00729297,
-    "eth": 0.23632589,
-    "usd": 341.53
-   },
-   "converted_volume": {
-    "btc": 30.206828,
-    "eth": 978.841,
-    "usd": 1414605
-   },
-   "bid_ask_spread_percentage": 0.535725,
-   "timestamp": "2026-12-11T00:30:40+00:00",
-   "last_traded_at": "2026-12-11T00:30:40+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://big.one/trade/AAPLX-USDT",
-   "token_info_url": null,
-   "coin_id": "apple-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "AAPLX",
@@ -76,29 +43,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1645/small/blofin_logo.jpeg?1718852326"
    },
-   "last": 341.83,
-   "volume": 4108.834,
+   "last": 342.09,
+   "volume": 4104.694,
    "converted_last": {
-    "btc": 0.00729425,
-    "eth": 0.23636737,
-    "usd": 341.59
+    "btc": 0.00721771,
+    "eth": 0.23396966,
+    "usd": 341.85
    },
    "converted_volume": {
-    "btc": 29.970867,
-    "eth": 971.194,
-    "usd": 1403554
+    "btc": 29.62651,
+    "eth": 960.374,
+    "usd": 1403198
    },
-   "bid_ask_spread_percentage": 0.384694,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.343673,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://blofin.com/spot/AAPLX-USDT",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
+  },
+  {
+   "base": "AAPLX",
+   "target": "USDT",
+   "market": {
+    "name": "BigONE",
+    "identifier": "bigone",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/100/small/qcFFufEY_400x400.jpg?1706864287"
+   },
+   "last": 341.96,
+   "volume": 3861.55,
+   "converted_last": {
+    "btc": 0.00721497,
+    "eth": 0.23388075,
+    "usd": 341.72
+   },
+   "converted_volume": {
+    "btc": 27.860975,
+    "eth": 903.142,
+    "usd": 1319577
+   },
+   "bid_ask_spread_percentage": 0.526668,
+   "timestamp": "2026-12-11T01:02:24+00:00",
+   "last_traded_at": "2026-12-11T01:02:24+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://big.one/trade/AAPLX-USDT",
+   "token_info_url": null,
+   "coin_id": "apple-xstock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "AAPLX",
@@ -109,28 +109,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/29/small/kraken.jpg?1706864265"
    },
-   "last": 340.44552,
-   "volume": 3794.945761,
+   "last": 341.04325,
+   "volume": 3798.188567,
    "converted_last": {
-    "btc": 0.00728334,
-    "eth": 0.23573501,
-    "usd": 340.68
+    "btc": 0.0072077,
+    "eth": 0.23357851,
+    "usd": 341.28
    },
    "converted_volume": {
-    "btc": 27.63989,
-    "eth": 894.602,
-    "usd": 1292864
+    "btc": 27.376194,
+    "eth": 887.175,
+    "usd": 1296248
    },
-   "bid_ask_spread_percentage": 0.020551,
-   "timestamp": "2026-12-11T00:32:53+00:00",
-   "last_traded_at": "2026-12-11T00:32:53+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.035178,
+   "timestamp": "2026-12-11T00:57:32+00:00",
+   "last_traded_at": "2026-12-11T00:57:32+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.kraken.com/app/trade/aaplx-usd",
    "token_info_url": null,
    "coin_id": "apple-xstock",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -141,29 +141,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 0.23518651229965545,
-   "volume": 1567.7596932834747,
+   "last": 0.2330349342471818,
+   "volume": 1588.08166055992,
    "converted_last": {
-    "btc": 0.00721154,
-    "eth": 0.23585134,
-    "usd": 340.85
+    "btc": 0.00724393,
+    "eth": 0.23364504,
+    "usd": 341.38
    },
    "converted_volume": {
-    "btc": 11.305962,
-    "eth": 369.758,
-    "usd": 534369
+    "btc": 11.503956,
+    "eth": 371.047,
+    "usd": 542136
    },
-   "bid_ask_spread_percentage": 0.609489,
-   "timestamp": "2026-12-11T00:32:56+00:00",
-   "last_traded_at": "2026-12-11T00:32:56+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.608407,
+   "timestamp": "2026-12-11T01:01:11+00:00",
+   "last_traded_at": "2026-12-11T01:01:11+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "AAPLON",
@@ -174,29 +174,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
    },
-   "last": 340.92,
-   "volume": 1303.72,
+   "last": 341.31,
+   "volume": 1316.46,
    "converted_last": {
-    "btc": 0.00727483,
-    "eth": 0.23573813,
-    "usd": 340.68
+    "btc": 0.00720126,
+    "eth": 0.23343618,
+    "usd": 341.07
    },
    "converted_volume": {
-    "btc": 9.484345,
-    "eth": 307.337,
-    "usd": 444158
+    "btc": 9.480168,
+    "eth": 307.309,
+    "usd": 449008
    },
-   "bid_ask_spread_percentage": 0.237133,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.266175,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kcex.com/exchange/AAPLON_USDT",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "RAAPL",
@@ -207,29 +207,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
    },
-   "last": 340.47,
-   "volume": 1216.4907049079213,
+   "last": 340.89,
+   "volume": 1224.359774120684,
    "converted_last": {
-    "btc": 0.00726523,
-    "eth": 0.23542697,
-    "usd": 340.24
+    "btc": 0.0071924,
+    "eth": 0.23314893,
+    "usd": 340.65
    },
    "converted_volume": {
-    "btc": 8.838085,
-    "eth": 286.395,
-    "usd": 413893
+    "btc": 8.80608,
+    "eth": 285.458,
+    "usd": 417082
    },
    "bid_ask_spread_percentage": 0.797512,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T01:02:50+00:00",
+   "last_traded_at": "2026-12-11T01:02:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitget.com/en/spot/RAAPLUSDT_SPBL",
    "token_info_url": null,
    "coin_id": "apple-reality-protocol",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 494869.0600909633
+   "coin_mcap_usd": 495464.5502149912
   },
   {
    "base": "AAPLB",
@@ -240,29 +240,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 340.76,
-   "volume": 1009.046,
+   "last": 341.36,
+   "volume": 1072.941,
    "converted_last": {
-    "btc": 0.00727142,
-    "eth": 0.23562749,
-    "usd": 340.53
+    "btc": 0.00720231,
+    "eth": 0.23347038,
+    "usd": 341.12
    },
    "converted_volume": {
-    "btc": 7.337196,
-    "eth": 237.759,
-    "usd": 343605
+    "btc": 7.727656,
+    "eth": 250.5,
+    "usd": 366004
    },
-   "bid_ask_spread_percentage": 0.015867,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.011713,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/AAPLB_USDT",
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPL",
@@ -273,29 +273,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
    },
-   "last": 340.93,
-   "volume": 895.234111,
+   "last": 341.26,
+   "volume": 898.741043,
    "converted_last": {
-    "btc": 0.00727505,
-    "eth": 0.23574504,
-    "usd": 340.69
+    "btc": 0.0072002,
+    "eth": 0.23340199,
+    "usd": 341.02
    },
    "converted_volume": {
-    "btc": 6.512869,
-    "eth": 211.047,
-    "usd": 305002
+    "btc": 6.471118,
+    "eth": 209.768,
+    "usd": 306491
    },
-   "bid_ask_spread_percentage": 0.354298,
-   "timestamp": "2026-12-11T00:32:51+00:00",
-   "last_traded_at": "2026-12-11T00:32:51+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.344979,
+   "timestamp": "2026-12-11T01:02:51+00:00",
+   "last_traded_at": "2026-12-11T01:02:51+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://poloniex.com/trade/AAPL_USDT/?type=spot",
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -306,29 +306,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 340.73763892454247,
-   "volume": 770.2569116877921,
+   "last": 340.9014104354542,
+   "volume": 760.8714577194893,
    "converted_last": {
-    "btc": 0.00725322,
-    "eth": 0.23579825,
-    "usd": 340.77
+    "btc": 0.00723493,
+    "eth": 0.23335478,
+    "usd": 340.95
    },
    "converted_volume": {
-    "btc": 5.586841,
-    "eth": 181.625,
-    "usd": 262482
+    "btc": 5.504854,
+    "eth": 177.553,
+    "usd": 259422
    },
-   "bid_ask_spread_percentage": 0.605917,
-   "timestamp": "2026-12-11T00:28:14+00:00",
-   "last_traded_at": "2026-12-11T00:28:14+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605975,
+   "timestamp": "2026-12-11T01:02:21+00:00",
+   "last_traded_at": "2026-12-11T01:02:21+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "AAPLON",
@@ -339,29 +339,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 340.84,
-   "volume": 596.93,
+   "last": 341.57,
+   "volume": 603.217,
    "converted_last": {
-    "btc": 0.00727313,
-    "eth": 0.23568281,
-    "usd": 340.6
+    "btc": 0.00720674,
+    "eth": 0.23361401,
+    "usd": 341.33
    },
    "converted_volume": {
-    "btc": 4.341547,
-    "eth": 140.686,
-    "usd": 203317
+    "btc": 4.34723,
+    "eth": 140.92,
+    "usd": 205898
    },
-   "bid_ask_spread_percentage": 0.205068,
-   "timestamp": "2026-12-11T00:32:52+00:00",
-   "last_traded_at": "2026-12-11T00:32:52+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.20192,
+   "timestamp": "2026-12-11T00:57:30+00:00",
+   "last_traded_at": "2026-12-11T00:57:30+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/AAPLON_USDT",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -372,29 +372,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22398/small/data.?1793343542"
    },
-   "last": 341.2907112043,
-   "volume": 516.6676921754,
+   "last": 341.992520378,
+   "volume": 511.0884179983,
    "converted_last": {
-    "btc": 0.00729498,
-    "eth": 0.23594892,
-    "usd": 340.99
+    "btc": 0.00722132,
+    "eth": 0.23385733,
+    "usd": 341.69
    },
    "converted_volume": {
-    "btc": 3.769081,
-    "eth": 121.907,
-    "usd": 176178
+    "btc": 3.690735,
+    "eth": 119.522,
+    "usd": 174633
    },
-   "bid_ask_spread_percentage": 0.613717,
-   "timestamp": "2026-12-11T00:32:56+00:00",
-   "last_traded_at": "2026-12-11T00:32:56+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.613033,
+   "timestamp": "2026-12-11T00:59:16+00:00",
+   "last_traded_at": "2026-12-11T00:59:16+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPLON",
@@ -405,29 +405,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 342.35,
-   "volume": 429.457,
+   "last": 342.83,
+   "volume": 426.923,
    "converted_last": {
-    "btc": 0.00730535,
-    "eth": 0.23672694,
-    "usd": 342.11
+    "btc": 0.00723333,
+    "eth": 0.23447578,
+    "usd": 342.59
    },
    "converted_volume": {
-    "btc": 3.137333,
-    "eth": 101.664,
-    "usd": 146923
+    "btc": 3.088074,
+    "eth": 100.103,
+    "usd": 146260
    },
-   "bid_ask_spread_percentage": 0.178102,
-   "timestamp": "2026-12-11T00:32:54+00:00",
-   "last_traded_at": "2026-12-11T00:32:54+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 1.372356,
+   "timestamp": "2026-12-11T01:02:53+00:00",
+   "last_traded_at": "2026-12-11T01:02:53+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/AAPLON_USDT",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -438,29 +438,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 340.9170874368305,
-   "volume": 396.06652217643995,
+   "last": 340.8646147909679,
+   "volume": 377.55576501877107,
    "converted_last": {
-    "btc": 0.00727477,
-    "eth": 0.23573612,
-    "usd": 340.68
+    "btc": 0.00719186,
+    "eth": 0.23313157,
+    "usd": 340.63
    },
    "converted_volume": {
-    "btc": 2.881293,
-    "eth": 93.367,
-    "usd": 134933
+    "btc": 2.715328,
+    "eth": 88.02,
+    "usd": 128606
    },
-   "bid_ask_spread_percentage": 0.604323,
-   "timestamp": "2026-12-11T00:09:46+00:00",
-   "last_traded_at": "2026-12-11T00:09:46+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.60432,
+   "timestamp": "2026-12-11T01:00:32+00:00",
+   "last_traded_at": "2026-12-11T01:00:32+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0X943BF64D566C32A2BCD41AC92FB63C111CC9DE8F",
@@ -471,29 +471,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
    },
-   "last": 0.4840132612,
-   "volume": 377.5180123642,
+   "last": 0.4834770081,
+   "volume": 368.2968987625,
    "converted_last": {
-    "btc": 0.00723539,
-    "eth": 0.23663127,
-    "usd": 341.98
+    "btc": 0.00727249,
+    "eth": 0.23456601,
+    "usd": 342.72
    },
    "converted_volume": {
-    "btc": 2.731489,
-    "eth": 89.333,
-    "usd": 129102
+    "btc": 2.678434,
+    "eth": 86.39,
+    "usd": 126224
    },
    "bid_ask_spread_percentage": 0.603351,
-   "timestamp": "2026-12-11T00:27:41+00:00",
-   "last_traded_at": "2026-12-11T00:27:41+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T01:02:21+00:00",
+   "last_traded_at": "2026-12-11T01:02:21+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-apple-xstock",
    "target_coin_id": "wrapped-sp500-xstock",
-   "coin_mcap_usd": 641864.80986672
+   "coin_mcap_usd": 643444.3643738443
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -505,61 +505,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
    "last": 340.6783577965464,
-   "volume": 329.1754079001321,
+   "volume": 317.69631599623233,
    "converted_last": {
-    "btc": 0.00725196,
-    "eth": 0.23575723,
-    "usd": 340.71
+    "btc": 0.0072302,
+    "eth": 0.23320209,
+    "usd": 340.73
    },
    "converted_volume": {
-    "btc": 2.387166,
-    "eth": 77.605,
-    "usd": 112154
+    "btc": 2.297008,
+    "eth": 74.087,
+    "usd": 108249
    },
    "bid_ask_spread_percentage": 0.604329,
-   "timestamp": "2026-12-11T00:22:58+00:00",
-   "last_traded_at": "2026-12-11T00:22:58+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T00:57:01+00:00",
+   "last_traded_at": "2026-12-11T00:57:01+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
-  },
-  {
-   "base": "AAPLON",
-   "target": "USDT",
-   "market": {
-    "name": "CoinW",
-    "identifier": "coinw",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
-   },
-   "last": 341.77,
-   "volume": 283.466,
-   "converted_last": {
-    "btc": 0.00729297,
-    "eth": 0.23632589,
-    "usd": 341.53
-   },
-   "converted_volume": {
-    "btc": 2.067309,
-    "eth": 66.99,
-    "usd": 96813
-   },
-   "bid_ask_spread_percentage": 0.608116,
-   "timestamp": "2026-12-11T00:32:14+00:00",
-   "last_traded_at": "2026-12-11T00:32:14+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.coinw.com/front/market",
-   "token_info_url": null,
-   "coin_id": "apple-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -570,95 +537,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 341.0695557732269,
-   "volume": 282.8448605993857,
+   "last": 341.2374666471744,
+   "volume": 316.99701079080506,
    "converted_last": {
-    "btc": 0.00727802,
-    "eth": 0.23584154,
-    "usd": 340.83
+    "btc": 0.00719973,
+    "eth": 0.23338658,
+    "usd": 341.0
    },
    "converted_volume": {
-    "btc": 2.058552,
-    "eth": 66.707,
-    "usd": 96403
+    "btc": 2.282292,
+    "eth": 73.983,
+    "usd": 108096
    },
-   "bid_ask_spread_percentage": 0.604419,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604363,
+   "timestamp": "2026-12-11T01:02:25+00:00",
+   "last_traded_at": "2026-12-11T01:02:25+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 12231715.790326634
-  },
-  {
-   "base": "0X943BF64D566C32A2BCD41AC92FB63C111CC9DE8F",
-   "target": "0XB6CECEAB302E2E4948951EE7843FC24E92933061",
-   "market": {
-    "name": "Uniswap V3 (x Layer)",
-    "identifier": "uniswap-v3-x-layer",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
-   },
-   "last": 341.9598811448,
-   "volume": 276.5723000202,
-   "converted_last": {
-    "btc": 0.00729702,
-    "eth": 0.23645718,
-    "usd": 341.72
-   },
-   "converted_volume": {
-    "btc": 2.018154,
-    "eth": 65.398,
-    "usd": 94511
-   },
-   "bid_ask_spread_percentage": 0.60459,
-   "timestamp": "2026-12-11T00:25:47+00:00",
-   "last_traded_at": "2026-12-11T00:25:47+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "wrapped-apple-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 641864.80986672
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "AAPLON",
    "target": "USDT",
    "market": {
-    "name": "WEEX",
-    "identifier": "weex",
+    "name": "CoinW",
+    "identifier": "coinw",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1398/small/weex.png?1730946490"
+    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
    },
-   "last": 342.17,
-   "volume": 274.863886,
+   "last": 341.87,
+   "volume": 287.478,
    "converted_last": {
-    "btc": 0.00730151,
-    "eth": 0.23660248,
-    "usd": 341.93
+    "btc": 0.00721307,
+    "eth": 0.23381919,
+    "usd": 341.63
    },
    "converted_volume": {
-    "btc": 2.00692,
-    "eth": 65.033,
-    "usd": 93985
+    "btc": 2.0736,
+    "eth": 67.218,
+    "usd": 98212
    },
-   "bid_ask_spread_percentage": 0.382091,
-   "timestamp": "2026-12-11T00:32:53+00:00",
-   "last_traded_at": "2026-12-11T00:32:53+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.662677,
+   "timestamp": "2026-12-11T01:01:41+00:00",
+   "last_traded_at": "2026-12-11T01:01:41+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/trade/aaplon_usdt",
+   "trade_url": "https://www.coinw.com/front/market",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "AAPLB",
@@ -669,29 +603,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 341.23,
-   "volume": 269.811,
+   "last": 341.67,
+   "volume": 283.455,
    "converted_last": {
-    "btc": 0.00728145,
-    "eth": 0.23595249,
-    "usd": 340.99
+    "btc": 0.00720885,
+    "eth": 0.2336824,
+    "usd": 341.43
    },
    "converted_volume": {
-    "btc": 1.964615,
-    "eth": 63.663,
-    "usd": 92004
+    "btc": 2.043385,
+    "eth": 66.238,
+    "usd": 96781
    },
-   "bid_ask_spread_percentage": 0.020507,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.040942,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/aaplb_usdt",
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
+  },
+  {
+   "base": "0X943BF64D566C32A2BCD41AC92FB63C111CC9DE8F",
+   "target": "0XB6CECEAB302E2E4948951EE7843FC24E92933061",
+   "market": {
+    "name": "Uniswap V3 (x Layer)",
+    "identifier": "uniswap-v3-x-layer",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
+   },
+   "last": 342.551540182,
+   "volume": 274.3190959319,
+   "converted_last": {
+    "btc": 0.00722745,
+    "eth": 0.23428533,
+    "usd": 342.31
+   },
+   "converted_volume": {
+    "btc": 1.982628,
+    "eth": 64.269,
+    "usd": 93903
+   },
+   "bid_ask_spread_percentage": 0.604579,
+   "timestamp": "2026-12-11T01:00:28+00:00",
+   "last_traded_at": "2026-12-11T01:00:28+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "wrapped-apple-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 643444.3643738443
+  },
+  {
+   "base": "AAPLON",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1398/small/weex.png?1730946490"
+   },
+   "last": 342.01,
+   "volume": 273.38237,
+   "converted_last": {
+    "btc": 0.00721603,
+    "eth": 0.23391494,
+    "usd": 341.77
+   },
+   "converted_volume": {
+    "btc": 1.972735,
+    "eth": 63.948,
+    "usd": 93434
+   },
+   "bid_ask_spread_percentage": 0.562764,
+   "timestamp": "2026-12-11T01:02:54+00:00",
+   "last_traded_at": "2026-12-11T01:02:54+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/trade/aaplon_usdt",
+   "token_info_url": null,
+   "coin_id": "apple-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -702,29 +702,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 341.2320421419,
-   "volume": 249.7648477181,
+   "last": 341.1957704947,
+   "volume": 242.7760904272,
    "converted_last": {
-    "btc": 0.00729373,
-    "eth": 0.23590836,
-    "usd": 340.93
+    "btc": 0.0072045,
+    "eth": 0.23331251,
+    "usd": 340.89
    },
    "converted_volume": {
-    "btc": 1.821717,
-    "eth": 58.922,
-    "usd": 85153
+    "btc": 1.74908,
+    "eth": 56.643,
+    "usd": 82760
    },
-   "bid_ask_spread_percentage": 0.605035,
-   "timestamp": "2026-12-11T00:31:46+00:00",
-   "last_traded_at": "2026-12-11T00:31:46+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605014,
+   "timestamp": "2026-12-11T01:00:31+00:00",
+   "last_traded_at": "2026-12-11T01:00:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPLON",
@@ -735,29 +735,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
    },
-   "last": 341.36,
-   "volume": 220.917,
+   "last": 341.27,
+   "volume": 221.617,
    "converted_last": {
-    "btc": 0.00728422,
-    "eth": 0.23604238,
-    "usd": 341.12
+    "btc": 0.00720041,
+    "eth": 0.23340883,
+    "usd": 341.03
    },
    "converted_volume": {
-    "btc": 1.609208,
-    "eth": 52.146,
-    "usd": 75360
+    "btc": 1.595734,
+    "eth": 51.727,
+    "usd": 75579
    },
-   "bid_ask_spread_percentage": 0.275321,
-   "timestamp": "2026-12-11T00:32:51+00:00",
-   "last_traded_at": "2026-12-11T00:32:51+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.441043,
+   "timestamp": "2026-12-11T01:02:21+00:00",
+   "last_traded_at": "2026-12-11T01:02:21+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.toobit.com/en-US/spot/AAPLON_USDT",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -768,29 +768,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22400/small/data.?1793344038"
    },
-   "last": 341.0364977715137,
-   "volume": 214.0562603701581,
+   "last": 341.3040499403792,
+   "volume": 212.9085256358656,
    "converted_last": {
-    "btc": 0.00725958,
-    "eth": 0.23600507,
-    "usd": 341.07
+    "btc": 0.00724348,
+    "eth": 0.23363039,
+    "usd": 341.36
    },
    "converted_volume": {
-    "btc": 1.553958,
-    "eth": 50.518,
-    "usd": 73008
+    "btc": 1.542198,
+    "eth": 49.741902,
+    "usd": 72678
    },
-   "bid_ask_spread_percentage": 0.604951,
-   "timestamp": "2026-12-11T00:22:57+00:00",
-   "last_traded_at": "2026-12-11T00:22:57+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604926,
+   "timestamp": "2026-12-11T00:55:45+00:00",
+   "last_traded_at": "2026-12-11T00:55:45+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "AAPLON",
@@ -801,29 +801,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 341.33,
-   "volume": 161.39715752297272,
+   "last": 341.54,
+   "volume": 161.73553700592083,
    "converted_last": {
-    "btc": 0.00728358,
-    "eth": 0.23602164,
-    "usd": 341.09
+    "btc": 0.00720611,
+    "eth": 0.23359349,
+    "usd": 341.3
    },
    "converted_volume": {
-    "btc": 1.175549,
-    "eth": 38.093221,
-    "usd": 55052
+    "btc": 1.165484,
+    "eth": 37.780369,
+    "usd": 55201
    },
-   "bid_ask_spread_percentage": 0.219748,
-   "timestamp": "2026-12-11T00:32:54+00:00",
-   "last_traded_at": "2026-12-11T00:32:54+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.277867,
+   "timestamp": "2026-12-11T01:02:51+00:00",
+   "last_traded_at": "2026-12-11T01:02:51+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/AAPLONUSDT",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "AAPLX",
@@ -834,29 +834,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 342.18,
-   "volume": 160.859,
+   "last": 342.38,
+   "volume": 160.526,
    "converted_last": {
-    "btc": 0.00730172,
-    "eth": 0.23660939,
-    "usd": 341.94
+    "btc": 0.00722383,
+    "eth": 0.234168,
+    "usd": 342.14
    },
    "converted_volume": {
-    "btc": 1.174547,
-    "eth": 38.06075,
-    "usd": 55005
+    "btc": 1.159613,
+    "eth": 37.590053,
+    "usd": 54923
    },
-   "bid_ask_spread_percentage": 0.148805,
-   "timestamp": "2026-12-11T00:32:54+00:00",
-   "last_traded_at": "2026-12-11T00:32:54+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.14579,
+   "timestamp": "2026-12-11T01:02:53+00:00",
+   "last_traded_at": "2026-12-11T01:02:53+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/AAPLX_USDT",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -867,29 +867,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22341/small/open-uri20260812-13654-bjphe9.?1786509787"
    },
-   "last": 340.78122972987063,
-   "volume": 148.831215665142,
+   "last": 341.4295202660134,
+   "volume": 147.94662196937955,
    "converted_last": {
-    "btc": 0.00725415,
-    "eth": 0.23582842,
-    "usd": 340.82
+    "btc": 0.00724614,
+    "eth": 0.23371628,
+    "usd": 341.48
    },
    "converted_volume": {
-    "btc": 1.079643,
-    "eth": 35.09863,
-    "usd": 50724
+    "btc": 1.072042,
+    "eth": 34.577534,
+    "usd": 50521
    },
-   "bid_ask_spread_percentage": 0.616813,
-   "timestamp": "2026-12-11T00:27:44+00:00",
-   "last_traded_at": "2026-12-11T00:27:44+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.616896,
+   "timestamp": "2026-12-11T00:55:47+00:00",
+   "last_traded_at": "2026-12-11T00:55:47+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -900,29 +900,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
    },
-   "last": 341.3345803648,
-   "volume": 140.7919920625,
+   "last": 341.6063757895,
+   "volume": 138.8727268134,
    "converted_last": {
-    "btc": 0.00729592,
-    "eth": 0.23597925,
-    "usd": 341.03
+    "btc": 0.00721317,
+    "eth": 0.23359328,
+    "usd": 341.3
    },
    "converted_volume": {
-    "btc": 1.027207,
-    "eth": 33.223989,
-    "usd": 48015
+    "btc": 1.001713,
+    "eth": 32.439736,
+    "usd": 47398
    },
-   "bid_ask_spread_percentage": 0.627239,
-   "timestamp": "2026-12-11T00:25:17+00:00",
-   "last_traded_at": "2026-12-11T00:25:17+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.627555,
+   "timestamp": "2026-12-11T01:02:25+00:00",
+   "last_traded_at": "2026-12-11T01:02:25+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPLEDT8RPZPGXYHVFZKMBOFVFSQW9GPEMCOUDPDLNB8",
@@ -934,28 +934,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
    "last": 342.0649450626,
-   "volume": 125.941996,
+   "volume": 123.602601,
    "converted_last": {
-    "btc": 0.00729926,
-    "eth": 0.23652983,
+    "btc": 0.00721719,
+    "eth": 0.23395252,
     "usd": 341.83
    },
    "converted_volume": {
-    "btc": 0.91928394,
-    "eth": 29.789039,
-    "usd": 43051
+    "btc": 0.89206297,
+    "eth": 28.91714,
+    "usd": 42251
    },
    "bid_ask_spread_percentage": 0.604744,
-   "timestamp": "2026-12-11T00:26:37+00:00",
-   "last_traded_at": "2026-12-11T00:26:37+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T00:57:03+00:00",
+   "last_traded_at": "2026-12-11T00:57:03+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 122640.35144947664
+   "coin_mcap_usd": 122639.62581240118
   },
   {
    "base": "AAPLX",
@@ -966,29 +966,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
    },
-   "last": 342.3,
-   "volume": 111.678,
+   "last": 342.44,
+   "volume": 107.481,
    "converted_last": {
-    "btc": 0.00730428,
-    "eth": 0.23669237,
-    "usd": 342.06
+    "btc": 0.0072251,
+    "eth": 0.23420904,
+    "usd": 342.2
    },
    "converted_volume": {
-    "btc": 0.81572741,
-    "eth": 26.43333,
-    "usd": 38201
+    "btc": 0.7765609,
+    "eth": 25.173022,
+    "usd": 36780
    },
-   "bid_ask_spread_percentage": 0.137118,
-   "timestamp": "2026-12-11T00:31:45+00:00",
-   "last_traded_at": "2026-12-11T00:31:45+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.131199,
+   "timestamp": "2026-12-11T01:02:22+00:00",
+   "last_traded_at": "2026-12-11T01:02:22+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bybit.com/trade/spot/AAPLX/USDT",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -999,29 +999,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22321/small/data.?1784712509"
    },
-   "last": 340.8085169352815,
-   "volume": 108.24029638651847,
+   "last": 340.94577213752933,
+   "volume": 107.12466612396263,
    "converted_last": {
-    "btc": 0.00725473,
-    "eth": 0.2358473,
-    "usd": 340.84
+    "btc": 0.00723587,
+    "eth": 0.23338514,
+    "usd": 341.0
    },
    "converted_volume": {
-    "btc": 0.78525375,
-    "eth": 25.528182,
-    "usd": 36893
+    "btc": 0.7751406,
+    "eth": 25.001306,
+    "usd": 36529
    },
-   "bid_ask_spread_percentage": 0.613444,
-   "timestamp": "2026-12-11T00:28:51+00:00",
-   "last_traded_at": "2026-12-11T00:28:51+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.613556,
+   "timestamp": "2026-12-11T01:02:22+00:00",
+   "last_traded_at": "2026-12-11T01:02:22+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "AAPLX",
@@ -1036,12 +1036,12 @@
    "volume": 75.16333,
    "converted_last": {
     "btc": 0.00732436,
-    "eth": 0.24103887,
+    "eth": 0.23841384,
     "usd": 348.35
    },
    "converted_volume": {
     "btc": 0.5505235,
-    "eth": 18.117284,
+    "eth": 17.919978,
     "usd": 26183
    },
    "bid_ask_spread_percentage": 0.060236,
@@ -1054,7 +1054,7 @@
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "AAPLX",
@@ -1065,28 +1065,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1296/small/1024.png?1706865289"
    },
-   "last": 6281788.0,
-   "volume": 68.5073,
+   "last": 6286672.0,
+   "volume": 68.5457,
    "converted_last": {
-    "btc": 0.00731134,
-    "eth": 0.23664134,
-    "usd": 341.99
+    "btc": 0.00722894,
+    "eth": 0.23426683,
+    "usd": 342.29
    },
    "converted_volume": {
-    "btc": 0.50088047,
-    "eth": 16.211659,
-    "usd": 23429
+    "btc": 0.49551259,
+    "eth": 16.057984,
+    "usd": 23462
    },
-   "bid_ask_spread_percentage": 0.364563,
-   "timestamp": "2026-12-11T00:32:58+00:00",
-   "last_traded_at": "2026-12-11T00:32:58+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.304999,
+   "timestamp": "2026-12-11T01:02:54+00:00",
+   "last_traded_at": "2026-12-11T01:02:54+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bittime.com/en/trade/aaplx-idr",
    "token_info_url": null,
    "coin_id": "apple-xstock",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -1101,12 +1101,12 @@
    "volume": 52.2264262964,
    "converted_last": {
     "btc": 0.00687773,
-    "eth": 0.23974537,
+    "eth": 0.23713442,
     "usd": 346.48
    },
    "converted_volume": {
     "btc": 0.35919918,
-    "eth": 12.521044,
+    "eth": 12.384683,
     "usd": 18095.21
    },
    "bid_ask_spread_percentage": 0.717736,
@@ -1119,7 +1119,40 @@
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
+  },
+  {
+   "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
+   "target": "0X4200000000000000000000000000000000000006",
+   "market": {
+    "name": "Aero Slipstream (Base)",
+    "identifier": "aero-slipstream-base",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
+   },
+   "last": 0.2333794088,
+   "volume": 51.21197523,
+   "converted_last": {
+    "btc": 0.00724471,
+    "eth": 0.23367026,
+    "usd": 341.41
+   },
+   "converted_volume": {
+    "btc": 0.3710161,
+    "eth": 11.966715,
+    "usd": 17484.52
+   },
+   "bid_ask_spread_percentage": 0.656264,
+   "timestamp": "2026-12-11T01:02:21+00:00",
+   "last_traded_at": "2026-12-11T01:02:21+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "apple-coinbase-tokenized-stock",
+   "target_coin_id": "l2-standard-bridged-weth-base",
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -1133,59 +1166,26 @@
    "last": 350.7140454368477,
    "volume": 48.658817890665816,
    "converted_last": {
-    "btc": 0.00746558,
-    "eth": 0.24270215,
-    "usd": 350.75
+    "btc": 0.00744319,
+    "eth": 0.24007175,
+    "usd": 350.77
    },
    "converted_volume": {
-    "btc": 0.36326648,
-    "eth": 11.8096,
-    "usd": 17067.04
+    "btc": 0.36217662,
+    "eth": 11.681608,
+    "usd": 17067.95
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-10T19:46:19+00:00",
    "last_traded_at": "2026-12-10T19:46:19+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
-  },
-  {
-   "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
-   "target": "0X4200000000000000000000000000000000000006",
-   "market": {
-    "name": "Aero Slipstream (Base)",
-    "identifier": "aero-slipstream-base",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
-   },
-   "last": 0.2351473401,
-   "volume": 50.01265358,
-   "converted_last": {
-    "btc": 0.00724044,
-    "eth": 0.23538282,
-    "usd": 340.17
-   },
-   "converted_volume": {
-    "btc": 0.36211357,
-    "eth": 11.772119,
-    "usd": 17012.88
-   },
-   "bid_ask_spread_percentage": 0.663567,
-   "timestamp": "2026-12-11T00:31:18+00:00",
-   "last_traded_at": "2026-12-11T00:31:18+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "apple-coinbase-tokenized-stock",
-   "target_coin_id": "l2-standard-bridged-weth-base",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -1196,29 +1196,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 341.3166016945,
-   "volume": 49.0373272422,
+   "last": 341.9881522186,
+   "volume": 48.6491854149,
    "converted_last": {
-    "btc": 0.00729553,
-    "eth": 0.23596682,
-    "usd": 341.02
+    "btc": 0.00722123,
+    "eth": 0.23385435,
+    "usd": 341.68
    },
    "converted_volume": {
-    "btc": 0.35775353,
-    "eth": 11.571182,
-    "usd": 16722.49
+    "btc": 0.35130701,
+    "eth": 11.376823,
+    "usd": 16622.63
    },
-   "bid_ask_spread_percentage": 0.685665,
-   "timestamp": "2026-12-11T00:31:46+00:00",
-   "last_traded_at": "2026-12-11T00:31:46+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.686486,
+   "timestamp": "2026-12-11T01:01:15+00:00",
+   "last_traded_at": "2026-12-11T01:01:15+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPLON",
@@ -1229,29 +1229,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 342.07,
-   "volume": 47.874,
+   "last": 342.93,
+   "volume": 47.562,
    "converted_last": {
-    "btc": 0.00729937,
-    "eth": 0.23653333,
-    "usd": 341.83
+    "btc": 0.00723544,
+    "eth": 0.23454417,
+    "usd": 342.69
    },
    "converted_volume": {
-    "btc": 0.34945015,
-    "eth": 11.323797,
-    "usd": 16364.97
+    "btc": 0.34413189,
+    "eth": 11.15539,
+    "usd": 16299.09
    },
-   "bid_ask_spread_percentage": 0.183936,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.360937,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/aaplon_usdt",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -1262,29 +1262,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 340.774968734918,
-   "volume": 46.54514368246507,
+   "last": 342.75655893173086,
+   "volume": 45.1144761440228,
    "converted_last": {
-    "btc": 0.00725401,
-    "eth": 0.23582409,
-    "usd": 340.81
+    "btc": 0.0072743,
+    "eth": 0.23462467,
+    "usd": 342.81
    },
    "converted_volume": {
-    "btc": 0.33763905,
-    "eth": 10.976466,
-    "usd": 15863.01
+    "btc": 0.32817643,
+    "eth": 10.584969,
+    "usd": 15465.65
    },
-   "bid_ask_spread_percentage": 0.61177,
-   "timestamp": "2026-12-11T00:18:03+00:00",
-   "last_traded_at": "2026-12-11T00:18:03+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.611792,
+   "timestamp": "2026-12-11T00:57:03+00:00",
+   "last_traded_at": "2026-12-11T00:57:03+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "AAPLX",
@@ -1295,29 +1295,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 340.83,
-   "volume": 43.057,
+   "last": 341.41,
+   "volume": 43.069,
    "converted_last": {
-    "btc": 0.00727291,
-    "eth": 0.2356759,
-    "usd": 340.59
+    "btc": 0.00720337,
+    "eth": 0.23350458,
+    "usd": 341.17
    },
    "converted_volume": {
-    "btc": 0.31314978,
-    "eth": 10.147497,
-    "usd": 14665.0
+    "btc": 0.31024183,
+    "eth": 10.056809,
+    "usd": 14693.96
    },
-   "bid_ask_spread_percentage": 0.082107,
-   "timestamp": "2026-12-11T00:32:52+00:00",
-   "last_traded_at": "2026-12-11T00:32:52+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.099514,
+   "timestamp": "2026-12-11T00:59:57+00:00",
+   "last_traded_at": "2026-12-11T00:59:57+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/AAPLX_USDT",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -1328,29 +1328,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1212/small/uniswap-v3.jpg?1706865221"
    },
-   "last": 340.9315588006,
-   "volume": 42.75051664,
+   "last": 340.8774169331,
+   "volume": 40.25166205,
    "converted_last": {
-    "btc": 0.00727508,
-    "eth": 0.23574612,
-    "usd": 340.7
+    "btc": 0.00719213,
+    "eth": 0.23314032,
+    "usd": 340.64
    },
    "converted_volume": {
-    "btc": 0.3110134,
-    "eth": 10.078269,
-    "usd": 14564.95
+    "btc": 0.28949521,
+    "eth": 9.384285,
+    "usd": 13711.34
    },
-   "bid_ask_spread_percentage": 0.616186,
-   "timestamp": "2026-12-11T00:32:19+00:00",
-   "last_traded_at": "2026-12-11T00:32:19+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.615963,
+   "timestamp": "2026-12-11T01:00:31+00:00",
+   "last_traded_at": "2026-12-11T01:00:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "AAPLX",
@@ -1361,29 +1361,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 342.08,
-   "volume": 34.868,
+   "last": 342.28,
+   "volume": 34.826,
    "converted_last": {
-    "btc": 0.00729959,
-    "eth": 0.23654024,
-    "usd": 341.84
+    "btc": 0.00722172,
+    "eth": 0.23409961,
+    "usd": 342.04
    },
    "converted_volume": {
-    "btc": 0.25452196,
-    "eth": 8.247685,
-    "usd": 11919.42
+    "btc": 0.25150374,
+    "eth": 8.152753,
+    "usd": 11911.95
    },
-   "bid_ask_spread_percentage": 0.239339,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.253585,
+   "timestamp": "2026-12-11T01:02:25+00:00",
+   "last_traded_at": "2026-12-11T01:02:25+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/aaplx_usdt",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -1397,26 +1397,26 @@
    "last": 341.48522278408086,
    "volume": 31.148920535657698,
    "converted_last": {
-    "btc": 0.00726913,
-    "eth": 0.2363156,
-    "usd": 341.52
+    "btc": 0.00724732,
+    "eth": 0.23375441,
+    "usd": 341.54
    },
    "converted_volume": {
-    "btc": 0.2264256,
-    "eth": 7.360976,
-    "usd": 10637.96
+    "btc": 0.22574628,
+    "eth": 7.281198,
+    "usd": 10638.53
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-11T00:04:54+00:00",
    "last_traded_at": "2026-12-11T00:04:54+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.arcus.xyz/trade/spot",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -1427,29 +1427,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 340.8817357229295,
-   "volume": 26.405234795575307,
+   "last": 341.23858489706606,
+   "volume": 26.355725413928287,
    "converted_last": {
-    "btc": 0.00725629,
-    "eth": 0.23589797,
-    "usd": 340.92
+    "btc": 0.00724209,
+    "eth": 0.23358558,
+    "usd": 341.29
    },
    "converted_volume": {
-    "btc": 0.19160391,
-    "eth": 6.228941,
-    "usd": 9001.97
+    "btc": 0.1908705,
+    "eth": 6.156317,
+    "usd": 8994.97
    },
-   "bid_ask_spread_percentage": 0.650624,
-   "timestamp": "2026-12-11T00:28:52+00:00",
-   "last_traded_at": "2026-12-11T00:28:52+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.651335,
+   "timestamp": "2026-12-11T01:00:31+00:00",
+   "last_traded_at": "2026-12-11T01:00:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -1460,29 +1460,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
    },
-   "last": 341.0328537003,
-   "volume": 24.7108825,
+   "last": 341.1899920353,
+   "volume": 25.14601844,
    "converted_last": {
-    "btc": 0.00727724,
-    "eth": 0.23581617,
-    "usd": 340.8
+    "btc": 0.00719873,
+    "eth": 0.23335411,
+    "usd": 340.95
    },
    "converted_volume": {
-    "btc": 0.17982704,
-    "eth": 5.827226,
-    "usd": 8421.41
+    "btc": 0.18101929,
+    "eth": 5.867927,
+    "usd": 8573.6
    },
-   "bid_ask_spread_percentage": 0.620695,
-   "timestamp": "2026-12-11T00:29:18+00:00",
-   "last_traded_at": "2026-12-11T00:29:18+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.620899,
+   "timestamp": "2026-12-11T01:02:22+00:00",
+   "last_traded_at": "2026-12-11T01:02:22+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "0XABA5E0C80E9F58E391214689FB342049C0D31892",
@@ -1493,29 +1493,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/702/small/uniswap-v3.png?1706864655"
    },
-   "last": 341.804842083,
-   "volume": 19.3227360451,
+   "last": 341.7442572015,
+   "volume": 18.8799937223,
    "converted_last": {
-    "btc": 0.00729371,
-    "eth": 0.23634998,
-    "usd": 341.57
+    "btc": 0.00721042,
+    "eth": 0.23373319,
+    "usd": 341.51
    },
    "converted_volume": {
-    "btc": 0.14093451,
-    "eth": 4.566928,
-    "usd": 6600.05
+    "btc": 0.13613268,
+    "eth": 4.412881,
+    "usd": 6447.64
    },
-   "bid_ask_spread_percentage": 0.60469,
-   "timestamp": "2026-12-10T23:43:50+00:00",
-   "last_traded_at": "2026-12-10T23:43:50+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604691,
+   "timestamp": "2026-12-11T01:02:24+00:00",
+   "last_traded_at": "2026-12-11T01:02:24+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-reality-protocol",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 494869.0600909633
+   "coin_mcap_usd": 495464.5502149912
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -1530,12 +1530,12 @@
    "volume": 15.344317919901343,
    "converted_last": {
     "btc": 0.00738435,
-    "eth": 0.23967774,
+    "eth": 0.23706753,
     "usd": 346.38
    },
    "converted_volume": {
     "btc": 0.11330779,
-    "eth": 3.677691,
+    "eth": 3.63764,
     "usd": 5314.94
    },
    "bid_ask_spread_percentage": 1.954256,
@@ -1548,7 +1548,7 @@
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "WAAPLX",
@@ -1562,26 +1562,26 @@
    "last": 343.02,
    "volume": 14.145,
    "converted_last": {
-    "btc": 0.00729604,
-    "eth": 0.23719023,
+    "btc": 0.00727372,
+    "eth": 0.23460573,
     "usd": 342.78
    },
    "converted_volume": {
-    "btc": 0.10320242,
-    "eth": 3.355056,
-    "usd": 4848.67
+    "btc": 0.10288673,
+    "eth": 3.318498,
+    "usd": 4848.64
    },
-   "bid_ask_spread_percentage": 0.151807,
+   "bid_ask_spread_percentage": 0.166166,
    "timestamp": "2026-12-10T23:05:13+00:00",
    "last_traded_at": "2026-12-10T23:05:13+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.nado.xyz/spot?market=wAAPLx/USDT0",
    "token_info_url": null,
    "coin_id": "wrapped-apple-xstock",
    "target_coin_id": "usdt0",
-   "coin_mcap_usd": 641864.80986672
+   "coin_mcap_usd": 643444.3643738443
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -1593,28 +1593,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
    },
    "last": 341.0550273998,
-   "volume": 12.70307514,
+   "volume": 12.40678759,
    "converted_last": {
-    "btc": 0.00727771,
-    "eth": 0.2358315,
+    "btc": 0.00719588,
+    "eth": 0.2332618,
     "usd": 340.82
    },
    "converted_volume": {
-    "btc": 0.09244935,
-    "eth": 2.995785,
-    "usd": 4329.46
+    "btc": 0.08927773,
+    "eth": 2.89403,
+    "usd": 4228.45
    },
-   "bid_ask_spread_percentage": 0.614769,
-   "timestamp": "2026-12-11T00:32:55+00:00",
-   "last_traded_at": "2026-12-11T00:32:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.614742,
+   "timestamp": "2026-12-11T00:59:58+00:00",
+   "last_traded_at": "2026-12-11T00:59:58+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "AAPLON",
@@ -1625,29 +1625,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
    },
-   "last": 341.820737582,
-   "volume": 12.163722738,
+   "last": 341.998317918,
+   "volume": 12.166625318,
    "converted_last": {
-    "btc": 0.00723503,
-    "eth": 0.23520692,
-    "usd": 339.92
+    "btc": 0.00721602,
+    "eth": 0.23274463,
+    "usd": 340.06
    },
    "converted_volume": {
-    "btc": 0.08800488,
-    "eth": 2.860992,
-    "usd": 4134.66
+    "btc": 0.08779456,
+    "eth": 2.831717,
+    "usd": 4137.41
    },
-   "bid_ask_spread_percentage": 0.057159,
-   "timestamp": "2026-12-11T00:32:51+00:00",
-   "last_traded_at": "2026-12-11T00:32:51+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.051549,
+   "timestamp": "2026-12-11T01:02:20+00:00",
+   "last_traded_at": "2026-12-11T01:02:20+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.gm.ondo.finance/",
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "ondo-u-s-dollar-token",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
+  },
+  {
+   "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Hadron",
+    "identifier": "hadron",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22377/small/data.?1791429350"
+   },
+   "last": 342.9649681329,
+   "volume": 11.60849585,
+   "converted_last": {
+    "btc": 0.00723618,
+    "eth": 0.23456809,
+    "usd": 342.73
+   },
+   "converted_volume": {
+    "btc": 0.08400111,
+    "eth": 2.722983,
+    "usd": 3978.54
+   },
+   "bid_ask_spread_percentage": 0.633328,
+   "timestamp": "2026-12-11T00:53:31+00:00",
+   "last_traded_at": "2026-12-11T00:53:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "apple-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -1659,28 +1692,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
    },
    "last": 341.1717021099712,
-   "volume": 10.620494373788057,
+   "volume": 10.393854248461443,
    "converted_last": {
-    "btc": 0.0072802,
-    "eth": 0.23591218,
-    "usd": 340.94
+    "btc": 0.00719834,
+    "eth": 0.2333416,
+    "usd": 340.93
    },
    "converted_volume": {
-    "btc": 0.07731936,
-    "eth": 2.505504,
-    "usd": 3620.91
+    "btc": 0.07481849,
+    "eth": 2.425319,
+    "usd": 3543.62
    },
    "bid_ask_spread_percentage": 0.633158,
-   "timestamp": "2026-12-11T00:06:48+00:00",
-   "last_traded_at": "2026-12-11T00:06:48+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T01:02:53+00:00",
+   "last_traded_at": "2026-12-11T01:02:53+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "AAPLX",
@@ -1691,29 +1724,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
-   "last": 340.83,
-   "volume": 9.65,
+   "last": 341.41,
+   "volume": 9.7,
    "converted_last": {
-    "btc": 0.00727291,
-    "eth": 0.2356759,
-    "usd": 340.59
+    "btc": 0.00720337,
+    "eth": 0.23350458,
+    "usd": 341.17
    },
    "converted_volume": {
-    "btc": 0.0701836,
-    "eth": 2.274272,
-    "usd": 3286.74
+    "btc": 0.06987266,
+    "eth": 2.264994,
+    "usd": 3309.37
    },
-   "bid_ask_spread_percentage": 0.082107,
-   "timestamp": "2026-12-11T00:32:52+00:00",
-   "last_traded_at": "2026-12-11T00:32:52+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.090771,
+   "timestamp": "2026-12-11T01:00:00+00:00",
+   "last_traded_at": "2026-12-11T01:00:00+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xt.com/trade/aaplx_usdt",
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -1724,62 +1757,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 0.7718407725,
-   "volume": 9.3795025733,
+   "last": 0.768294745,
+   "volume": 9.3567803395,
    "converted_last": {
-    "btc": 0.00726688,
-    "eth": 0.23504004,
-    "usd": 339.68
+    "btc": 0.00721736,
+    "eth": 0.23372901,
+    "usd": 341.5
    },
    "converted_volume": {
-    "btc": 0.06815973,
-    "eth": 2.204559,
-    "usd": 3185.99
+    "btc": 0.06753126,
+    "eth": 2.186951,
+    "usd": 3195.35
    },
-   "bid_ask_spread_percentage": 0.788591,
-   "timestamp": "2026-12-11T00:31:46+00:00",
-   "last_traded_at": "2026-12-11T00:31:46+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.779548,
+   "timestamp": "2026-12-11T01:00:31+00:00",
+   "last_traded_at": "2026-12-11T01:00:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "wbnb",
-   "coin_mcap_usd": 7163437.993718682
-  },
-  {
-   "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Hadron",
-    "identifier": "hadron",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22377/small/data.?1791429350"
-   },
-   "last": 342.2361497957,
-   "volume": 7.18948925,
-   "converted_last": {
-    "btc": 0.00730292,
-    "eth": 0.23664822,
-    "usd": 342.0
-   },
-   "converted_volume": {
-    "btc": 0.05250425,
-    "eth": 1.70138,
-    "usd": 2458.81
-   },
-   "bid_ask_spread_percentage": 0.626974,
-   "timestamp": "2026-12-11T00:11:04+00:00",
-   "last_traded_at": "2026-12-11T00:11:04+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "apple-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -1790,29 +1790,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 342.8796549669,
-   "volume": 6.29176116,
+   "last": 342.5377985245,
+   "volume": 6.36244101,
    "converted_last": {
-    "btc": 0.00729558,
-    "eth": 0.23717527,
-    "usd": 342.76
+    "btc": 0.00726688,
+    "eth": 0.23438512,
+    "usd": 342.46
    },
    "converted_volume": {
-    "btc": 0.04590202,
-    "eth": 1.49225,
-    "usd": 2156.58
+    "btc": 0.04623508,
+    "eth": 1.491262,
+    "usd": 2178.88
    },
-   "bid_ask_spread_percentage": 0.75516,
-   "timestamp": "2026-12-11T00:04:18+00:00",
-   "last_traded_at": "2026-12-11T00:04:18+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.752423,
+   "timestamp": "2026-12-11T01:01:15+00:00",
+   "last_traded_at": "2026-12-11T01:01:15+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "frax-usd",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -1823,62 +1823,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
    },
-   "last": 340.9851467776,
-   "volume": 4.5883432,
+   "last": 340.8971772476,
+   "volume": 4.95468352,
    "converted_last": {
-    "btc": 0.00727622,
-    "eth": 0.23578318,
-    "usd": 340.75
+    "btc": 0.00719255,
+    "eth": 0.23315384,
+    "usd": 340.66
    },
    "converted_volume": {
-    "btc": 0.03338581,
-    "eth": 1.081854,
-    "usd": 1563.48
+    "btc": 0.0356368,
+    "eth": 1.155203,
+    "usd": 1687.86
    },
-   "bid_ask_spread_percentage": 0.626728,
-   "timestamp": "2026-12-11T00:30:40+00:00",
-   "last_traded_at": "2026-12-11T00:30:40+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.626187,
+   "timestamp": "2026-12-11T00:36:06+00:00",
+   "last_traded_at": "2026-12-11T00:36:06+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
-  },
-  {
-   "base": "AAPL",
-   "target": "USDG",
-   "market": {
-    "name": "Robinhood Chain Lighter (Spot)",
-    "identifier": "robinhood-chain-lighter-spot",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22298/small/logo.png?1783393553"
-   },
-   "last": 348.87,
-   "volume": 3.4481,
-   "converted_last": {
-    "btc": 0.00742633,
-    "eth": 0.24142603,
-    "usd": 348.9
-   },
-   "converted_volume": {
-    "btc": 0.02560673,
-    "eth": 0.8324611,
-    "usd": 1203.06
-   },
-   "bid_ask_spread_percentage": 0.011739,
-   "timestamp": "2026-12-10T22:00:12+00:00",
-   "last_traded_at": "2026-12-10T22:00:12+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": true,
-   "is_stale": false,
-   "trade_url": "https://robinhoodchain.lighter.xyz/trade",
-   "token_info_url": null,
-   "coin_id": "apple-robinhood-tokenized-stock",
-   "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "0X390A684EF9CADE28A7AD0DFA61AB1EB3842618C4",
@@ -1893,12 +1860,12 @@
    "volume": 1.9054555542,
    "converted_last": {
     "btc": 0.00733426,
-    "eth": 0.23950913,
+    "eth": 0.23690076,
     "usd": 346.13
    },
    "converted_volume": {
     "btc": 0.0139751,
-    "eth": 0.456374,
+    "eth": 0.45140387,
     "usd": 659.54
    },
    "bid_ask_spread_percentage": 12.75457,
@@ -1911,7 +1878,7 @@
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "binance-peg-weth",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -1922,29 +1889,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
    },
-   "last": 0.7727775216,
-   "volume": 1.5950187871,
+   "last": 0.7687365116,
+   "volume": 1.5512164482,
    "converted_last": {
-    "btc": 0.0072757,
-    "eth": 0.23532529,
-    "usd": 340.09
+    "btc": 0.00722151,
+    "eth": 0.2338634,
+    "usd": 341.7
    },
    "converted_volume": {
-    "btc": 0.01160488,
-    "eth": 0.37534826,
-    "usd": 542.45
+    "btc": 0.01120213,
+    "eth": 0.36277276,
+    "usd": 530.05
    },
-   "bid_ask_spread_percentage": 0.631129,
-   "timestamp": "2026-12-11T00:31:49+00:00",
-   "last_traded_at": "2026-12-11T00:31:49+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.630948,
+   "timestamp": "2026-12-11T00:59:17+00:00",
+   "last_traded_at": "2026-12-11T00:59:17+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "wbnb",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -1956,28 +1923,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
    "last": 5.830403819003471,
-   "volume": 1.2734935014533437,
+   "volume": 1.1970024560203951,
    "converted_last": {
-    "btc": 0.00727072,
-    "eth": 0.23636737,
-    "usd": 341.59
+    "btc": 0.007254,
+    "eth": 0.23396966,
+    "usd": 341.85
    },
    "converted_volume": {
-    "btc": 0.00925922,
-    "eth": 0.30101231,
-    "usd": 435.02
+    "btc": 0.00868305,
+    "eth": 0.28006226,
+    "usd": 409.2
    },
    "bid_ask_spread_percentage": 32.826088,
-   "timestamp": "2026-12-10T23:50:19+00:00",
-   "last_traded_at": "2026-12-10T23:50:19+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T00:42:45+00:00",
+   "last_traded_at": "2026-12-11T00:42:45+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "AAPL",
@@ -1988,28 +1955,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22326/small/dinari-d-green_with_margin.png?1785210247"
    },
-   "last": 340.4741,
+   "last": 341.2,
    "volume": 1.097644159,
    "converted_last": {
-    "btc": 0.00728395,
-    "eth": 0.2357548,
-    "usd": 340.71
+    "btc": 0.00721101,
+    "eth": 0.23368586,
+    "usd": 341.44
    },
    "converted_volume": {
-    "btc": 0.00799519,
-    "eth": 0.25877488,
-    "usd": 373.98
+    "btc": 0.00791512,
+    "eth": 0.25650392,
+    "usd": 374.78
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-11T00:32:56+00:00",
-   "last_traded_at": "2026-12-11T00:32:56+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T01:00:33+00:00",
+   "last_traded_at": "2026-12-11T01:00:33+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://dinari.com/transparency",
    "token_info_url": null,
    "coin_id": "apple-dinari-tokenized-stock",
-   "coin_mcap_usd": 223537.74218465865
+   "coin_mcap_usd": 224015.65615694263
   },
   {
    "base": "0X14C3ABF95CB9C93A8B82C1CDCB76D72CB87B2D4C",
@@ -2023,26 +1990,26 @@
    "last": 2.4607325482,
    "volume": 1.0656505234,
    "converted_last": {
-    "btc": 0.00715223,
-    "eth": 0.23251523,
-    "usd": 336.03
+    "btc": 0.00714653,
+    "eth": 0.23050339,
+    "usd": 336.79
    },
    "converted_volume": {
-    "btc": 0.00762178,
-    "eth": 0.24777998,
-    "usd": 358.09
+    "btc": 0.0076157,
+    "eth": 0.24563606,
+    "usd": 358.9
    },
    "bid_ask_spread_percentage": 0.689478,
    "timestamp": "2026-12-10T22:50:53+00:00",
    "last_traded_at": "2026-12-10T22:50:53+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "spacex-ondo-tokenized-stock",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2056,26 +2023,26 @@
    "last": 341.4737839010114,
    "volume": 0.9891452929162441,
    "converted_last": {
-    "btc": 0.00726889,
-    "eth": 0.23630768,
-    "usd": 341.51
+    "btc": 0.00724708,
+    "eth": 0.23374658,
+    "usd": 341.53
    },
    "converted_volume": {
-    "btc": 0.00718999,
-    "eth": 0.23374263,
-    "usd": 337.8
+    "btc": 0.00716842,
+    "eth": 0.23120933,
+    "usd": 337.82
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-10T23:50:21+00:00",
    "last_traded_at": "2026-12-10T23:50:21+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X14C3ABF95CB9C93A8B82C1CDCB76D72CB87B2D4C",
@@ -2086,29 +2053,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/665/small/uniswap-v3.png?1706864608"
    },
-   "last": 341.5885940693,
-   "volume": 0.874685111,
+   "last": 348.1083188,
+   "volume": 0.8893559612,
    "converted_last": {
-    "btc": 0.0072891,
-    "eth": 0.23620045,
-    "usd": 341.35
+    "btc": 0.00734469,
+    "eth": 0.23808584,
+    "usd": 347.87
    },
    "converted_volume": {
-    "btc": 0.00637567,
-    "eth": 0.20660101,
-    "usd": 298.58
+    "btc": 0.00653205,
+    "eth": 0.21174306,
+    "usd": 309.38
    },
-   "bid_ask_spread_percentage": 0.677126,
-   "timestamp": "2026-12-10T23:00:58+00:00",
-   "last_traded_at": "2026-12-10T23:00:58+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.677251,
+   "timestamp": "2026-12-11T00:42:17+00:00",
+   "last_traded_at": "2026-12-11T00:42:17+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
+  },
+  {
+   "base": "AAPL",
+   "target": "USDG",
+   "market": {
+    "name": "Robinhood Chain Lighter (Spot)",
+    "identifier": "robinhood-chain-lighter-spot",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22298/small/logo.png?1783393553"
+   },
+   "last": 348.87,
+   "volume": 0.8599,
+   "converted_last": {
+    "btc": 0.00740405,
+    "eth": 0.23880946,
+    "usd": 348.92
+   },
+   "converted_volume": {
+    "btc": 0.00636674,
+    "eth": 0.20535225,
+    "usd": 300.04
+   },
+   "bid_ask_spread_percentage": 0.020513,
+   "timestamp": "2026-12-11T01:00:31+00:00",
+   "last_traded_at": "2026-12-11T01:00:31+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://robinhoodchain.lighter.xyz/trade",
+   "token_info_url": null,
+   "coin_id": "apple-robinhood-tokenized-stock",
+   "target_coin_id": "global-dollar",
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X15D82780780CA72570818F91587B752562D655BC",
@@ -2119,29 +2119,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22159/small/open-uri20251125-23-9tle7t.?1764055060"
    },
-   "last": 341.4893617021,
-   "volume": 0.83544076,
+   "last": 341.4718019257,
+   "volume": 0.80548334,
    "converted_last": {
-    "btc": 0.00728698,
-    "eth": 0.23613183,
-    "usd": 341.25
+    "btc": 0.00720467,
+    "eth": 0.23354685,
+    "usd": 341.23
    },
    "converted_volume": {
-    "btc": 0.00608784,
-    "eth": 0.19727416,
-    "usd": 285.1
+    "btc": 0.00580324,
+    "eth": 0.18811809,
+    "usd": 274.86
    },
-   "bid_ask_spread_percentage": 0.980337,
-   "timestamp": "2026-12-10T23:49:55+00:00",
-   "last_traded_at": "2026-12-10T23:49:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.980866,
+   "timestamp": "2026-12-11T00:57:02+00:00",
+   "last_traded_at": "2026-12-11T00:57:02+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 5118380.802991236
+   "coin_mcap_usd": 5118213.256626904
   },
   {
    "base": "EQAAPL",
@@ -2155,26 +2155,26 @@
    "last": 341.43,
    "volume": 0.76,
    "converted_last": {
-    "btc": 0.00728572,
-    "eth": 0.23609078,
+    "btc": 0.00720379,
+    "eth": 0.23351826,
     "usd": 341.19
    },
    "converted_volume": {
-    "btc": 0.00553714,
-    "eth": 0.179429,
+    "btc": 0.00547488,
+    "eth": 0.17747388,
     "usd": 259.31
    },
-   "bid_ask_spread_percentage": 0.272448,
-   "timestamp": "2026-12-10T22:48:55+00:00",
-   "last_traded_at": "2026-12-10T22:48:55+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.22245,
+   "timestamp": "2026-12-11T01:02:52+00:00",
+   "last_traded_at": "2026-12-11T01:02:52+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.hyperliquid.xyz/trade/EQAAPL/USDC",
    "token_info_url": null,
    "coin_id": "apple-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 5118380.802991236
+   "coin_mcap_usd": 5118213.256626904
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -2188,26 +2188,26 @@
    "last": 5.912272769477749,
    "volume": 0.7196351209527002,
    "converted_last": {
-    "btc": 0.00727072,
-    "eth": 0.23636737,
-    "usd": 341.59
+    "btc": 0.007254,
+    "eth": 0.23396966,
+    "usd": 341.85
    },
    "converted_volume": {
-    "btc": 0.00523227,
-    "eth": 0.17009826,
-    "usd": 245.82
+    "btc": 0.00522023,
+    "eth": 0.16837278,
+    "usd": 246.01
    },
    "bid_ask_spread_percentage": 2.414161,
    "timestamp": "2026-12-10T23:44:35+00:00",
    "last_traded_at": "2026-12-10T23:44:35+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -2218,29 +2218,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/21995/small/pancakeswap.jpg?1751540605"
    },
-   "last": 5.89922490142204,
-   "volume": 0.6392380282078503,
+   "last": 5.832982541527204,
+   "volume": 0.6478737866255682,
    "converted_last": {
-    "btc": 0.00727072,
-    "eth": 0.23636737,
-    "usd": 341.59
+    "btc": 0.007254,
+    "eth": 0.23396966,
+    "usd": 341.85
    },
    "converted_volume": {
-    "btc": 0.00464772,
-    "eth": 0.15109501,
-    "usd": 218.36
+    "btc": 0.00469967,
+    "eth": 0.15158281,
+    "usd": 221.48
    },
-   "bid_ask_spread_percentage": 1.976217,
-   "timestamp": "2026-12-11T00:21:49+00:00",
-   "last_traded_at": "2026-12-11T00:21:49+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 1.894237,
+   "timestamp": "2026-12-11T00:59:12+00:00",
+   "last_traded_at": "2026-12-11T00:59:12+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2254,26 +2254,26 @@
    "last": 0.23378325816299053,
    "volume": 0.5367244955358722,
    "converted_last": {
-    "btc": 0.00721154,
-    "eth": 0.23585134,
-    "usd": 340.85
+    "btc": 0.00724393,
+    "eth": 0.23364504,
+    "usd": 341.38
    },
    "converted_volume": {
-    "btc": 0.00387061,
-    "eth": 0.12658719,
-    "usd": 182.94
+    "btc": 0.003888,
+    "eth": 0.12540302,
+    "usd": 183.23
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-10T22:20:06+00:00",
    "last_traded_at": "2026-12-10T22:20:06+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2287,26 +2287,26 @@
    "last": 341.37640883723867,
    "volume": 0.4072368569668516,
    "converted_last": {
-    "btc": 0.00726682,
-    "eth": 0.2362403,
-    "usd": 341.41
+    "btc": 0.00724501,
+    "eth": 0.23367992,
+    "usd": 341.43
    },
    "converted_volume": {
-    "btc": 0.00295931,
-    "eth": 0.09620576,
+    "btc": 0.00295044,
+    "eth": 0.09516308,
     "usd": 139.04
    },
    "bid_ask_spread_percentage": 1.033799,
    "timestamp": "2026-12-10T23:16:06+00:00",
    "last_traded_at": "2026-12-10T23:16:06+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -2318,28 +2318,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
    },
    "last": 341.2111361906,
-   "volume": 0.37788402,
+   "volume": 0.36167489,
    "converted_last": {
-    "btc": 0.00728105,
-    "eth": 0.23593944,
-    "usd": 340.98
+    "btc": 0.00719917,
+    "eth": 0.23336857,
+    "usd": 340.97
    },
    "converted_volume": {
-    "btc": 0.00275139,
-    "eth": 0.08915775,
-    "usd": 128.85
+    "btc": 0.00260376,
+    "eth": 0.08440355,
+    "usd": 123.32
    },
    "bid_ask_spread_percentage": 1.093589,
-   "timestamp": "2026-12-11T00:09:13+00:00",
-   "last_traded_at": "2026-12-11T00:09:13+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T00:59:58+00:00",
+   "last_traded_at": "2026-12-11T00:59:58+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2353,26 +2353,26 @@
    "last": 0.5320701062,
    "volume": 0.3074128015,
    "converted_last": {
-    "btc": 0.00725326,
-    "eth": 0.23579971,
-    "usd": 340.77
+    "btc": 0.00725466,
+    "eth": 0.23399091,
+    "usd": 341.88
    },
    "converted_volume": {
-    "btc": 0.00222975,
-    "eth": 0.07248785,
-    "usd": 104.76
+    "btc": 0.00223017,
+    "eth": 0.0719318,
+    "usd": 105.1
    },
    "bid_ask_spread_percentage": 0.992383,
    "timestamp": "2026-12-11T00:25:17+00:00",
    "last_traded_at": "2026-12-11T00:25:17+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "meta-platforms-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0X943BF64D566C32A2BCD41AC92FB63C111CC9DE8F",
@@ -2384,28 +2384,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
    },
    "last": 342.5415003599,
-   "volume": 0.2877087669,
+   "volume": 0.2842648335,
    "converted_last": {
-    "btc": 0.00729162,
-    "eth": 0.23704657,
-    "usd": 342.58
+    "btc": 0.00726974,
+    "eth": 0.23447746,
+    "usd": 342.59
    },
    "converted_volume": {
-    "btc": 0.00209786,
-    "eth": 0.06820038,
-    "usd": 98.56
+    "btc": 0.00206653,
+    "eth": 0.06665369,
+    "usd": 97.39
    },
    "bid_ask_spread_percentage": 0.648233,
-   "timestamp": "2026-12-11T00:01:54+00:00",
-   "last_traded_at": "2026-12-11T00:01:54+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "timestamp": "2026-12-11T00:56:59+00:00",
+   "last_traded_at": "2026-12-11T00:56:59+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-apple-xstock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 641864.80986672
+   "coin_mcap_usd": 643444.3643738443
   },
   {
    "base": "0X390A684EF9CADE28A7AD0DFA61AB1EB3842618C4",
@@ -2416,29 +2416,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
    },
-   "last": 7498.1694262396,
-   "volume": 0.2398760057,
+   "last": 7493.3941959056,
+   "volume": 0.2433722925,
    "converted_last": {
-    "btc": 0.00729451,
-    "eth": 0.23714067,
-    "usd": 342.71
+    "btc": 0.00726757,
+    "eth": 0.23440732,
+    "usd": 342.49
    },
    "converted_volume": {
-    "btc": 0.00174978,
-    "eth": 0.05688436,
-    "usd": 82.21
+    "btc": 0.00176872,
+    "eth": 0.05704825,
+    "usd": 83.35
    },
-   "bid_ask_spread_percentage": 0.663992,
-   "timestamp": "2026-12-10T17:10:40+00:00",
-   "last_traded_at": "2026-12-10T17:10:40+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "bid_ask_spread_percentage": 0.664896,
+   "timestamp": "2026-12-11T00:42:46+00:00",
+   "last_traded_at": "2026-12-11T00:42:46+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "asx-capital",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2452,26 +2452,26 @@
    "last": 0.8443166131,
    "volume": 0.2150557869,
    "converted_last": {
-    "btc": 0.00725456,
-    "eth": 0.23584195,
-    "usd": 340.83
+    "btc": 0.00727086,
+    "eth": 0.23451368,
+    "usd": 342.65
    },
    "converted_volume": {
-    "btc": 0.00156014,
-    "eth": 0.05071918,
-    "usd": 73.3
+    "btc": 0.00156364,
+    "eth": 0.05043352,
+    "usd": 73.69
    },
    "bid_ask_spread_percentage": 1.206765,
    "timestamp": "2026-12-11T00:15:52+00:00",
    "last_traded_at": "2026-12-11T00:15:52+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "advanced-micro-devices-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2486,12 +2486,12 @@
    "volume": 0.20652972457067922,
    "converted_last": {
     "btc": 0.00701182,
-    "eth": 0.24425531,
+    "eth": 0.24159525,
     "usd": 352.99
    },
    "converted_volume": {
     "btc": 0.00144815,
-    "eth": 0.05044598,
+    "eth": 0.0498966,
     "usd": 72.9
    },
    "bid_ask_spread_percentage": null,
@@ -2504,7 +2504,7 @@
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2518,26 +2518,26 @@
    "last": 344.85468420361383,
    "volume": 0.20126093936684916,
    "converted_last": {
-    "btc": 0.00734086,
-    "eth": 0.23864734,
-    "usd": 344.89
+    "btc": 0.00731883,
+    "eth": 0.23606088,
+    "usd": 344.91
    },
    "converted_volume": {
-    "btc": 0.00147743,
-    "eth": 0.04803039,
-    "usd": 69.41
+    "btc": 0.001473,
+    "eth": 0.04750984,
+    "usd": 69.42
    },
    "bid_ask_spread_percentage": 0.991131,
    "timestamp": "2026-12-10T17:11:42+00:00",
    "last_traded_at": "2026-12-10T17:11:42+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2552,12 +2552,12 @@
    "volume": 0.1223401721,
    "converted_last": {
     "btc": 0.00762222,
-    "eth": 0.24109541,
+    "eth": 0.23846977,
     "usd": 348.43
    },
    "converted_volume": {
     "btc": 0.0009325,
-    "eth": 0.02949565,
+    "eth": 0.02917443,
     "usd": 42.63
    },
    "bid_ask_spread_percentage": 1.830852,
@@ -2570,7 +2570,7 @@
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "alibaba-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "AAPLEDT8RPZPGXYHVFZKMBOFVFSQW9GPEMCOUDPDLNB8",
@@ -2585,12 +2585,12 @@
    "volume": 0.105554,
    "converted_last": {
     "btc": 0.00776598,
-    "eth": 0.24058769,
+    "eth": 0.23796757,
     "usd": 347.69
    },
    "converted_volume": {
     "btc": 0.00081973,
-    "eth": 0.02539499,
+    "eth": 0.02511843,
     "usd": 36.7
    },
    "bid_ask_spread_percentage": 0.781964,
@@ -2603,7 +2603,7 @@
    "token_info_url": null,
    "coin_id": "apple-backpack-securities",
    "target_coin_id": "apple-xstock",
-   "coin_mcap_usd": 122640.35144947664
+   "coin_mcap_usd": 122639.62581240118
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2618,12 +2618,12 @@
    "volume": 0.06838318644,
    "converted_last": {
     "btc": 0.00769363,
-    "eth": 0.24032135,
+    "eth": 0.23770414,
     "usd": 347.31
    },
    "converted_volume": {
     "btc": 0.00052612,
-    "eth": 0.01643394,
+    "eth": 0.01625497,
     "usd": 23.75
    },
    "bid_ask_spread_percentage": 1.279523,
@@ -2636,7 +2636,7 @@
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "meta-platforms-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2650,26 +2650,26 @@
    "last": 0.48484479442339773,
    "volume": 0.04158466647140317,
    "converted_last": {
-    "btc": 0.00719627,
-    "eth": 0.23535195,
-    "usd": 340.13
+    "btc": 0.00723233,
+    "eth": 0.23327075,
+    "usd": 340.83
    },
    "converted_volume": {
-    "btc": 0.00029925,
-    "eth": 0.00978703,
-    "usd": 14.14
+    "btc": 0.00030075,
+    "eth": 0.00970049,
+    "usd": 14.17
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-10T21:21:22+00:00",
    "last_traded_at": "2026-12-10T21:21:22+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2684,12 +2684,12 @@
    "volume": 0.02134477634,
    "converted_last": {
     "btc": 0.0067986,
-    "eth": 0.23529241,
+    "eth": 0.23272996,
     "usd": 340.04
    },
    "converted_volume": {
     "btc": 0.00014511,
-    "eth": 0.00502226,
+    "eth": 0.00496757,
     "usd": 7.26
    },
    "bid_ask_spread_percentage": 1.030158,
@@ -2702,7 +2702,7 @@
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "meta-platforms-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "0XAF3D76F1834A1D425780943C99EA8A608F8A93F9",
@@ -2716,26 +2716,26 @@
    "last": 342.8039603765374,
    "volume": 0.016723435731906367,
    "converted_last": {
-    "btc": 0.0072972,
-    "eth": 0.23722819,
-    "usd": 342.84
+    "btc": 0.00727531,
+    "eth": 0.23465712,
+    "usd": 342.86
    },
    "converted_volume": {
-    "btc": 0.00012203,
-    "eth": 0.00396727,
+    "btc": 0.00012167,
+    "eth": 0.00392427,
     "usd": 5.73
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-10T20:25:53+00:00",
    "last_traded_at": "2026-12-10T20:25:53+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "apple-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 3298580.638956544
+   "coin_mcap_usd": 3302759.2543772804
   },
   {
    "base": "0X431A3BEE82E2CA41E49895CBECE5BB0F76A89B7A",
@@ -2750,12 +2750,12 @@
    "volume": 0.01289099386,
    "converted_last": {
     "btc": 0.00718704,
-    "eth": 0.24646977,
+    "eth": 0.24378559,
     "usd": 356.19
    },
    "converted_volume": {
     "btc": 9.265e-05,
-    "eth": 0.00317724,
+    "eth": 0.00314264,
     "usd": 4.59
    },
    "bid_ask_spread_percentage": 1.097823,
@@ -2768,7 +2768,7 @@
    "token_info_url": null,
    "coin_id": "apple-bstocks-tokenized-stock",
    "target_coin_id": "alibaba-bstocks-tokenized-stock",
-   "coin_mcap_usd": 7163437.993718682
+   "coin_mcap_usd": 7134012.211775881
   },
   {
    "base": "XSBEHLATCF6HDFPFZ5XEMDQW8NFAVCSP5BDUDRLJZJP",
@@ -2782,26 +2782,26 @@
    "last": 0.48802235937804234,
    "volume": 0.011394136208104847,
    "converted_last": {
-    "btc": 0.00724515,
-    "eth": 0.23697196,
-    "usd": 342.47
+    "btc": 0.00728006,
+    "eth": 0.23481033,
+    "usd": 343.08
    },
    "converted_volume": {
-    "btc": 8.255e-05,
-    "eth": 0.00270009,
-    "usd": 3.9
+    "btc": 8.295e-05,
+    "eth": 0.00267546,
+    "usd": 3.91
    },
    "bid_ask_spread_percentage": 4.979329,
    "timestamp": "2026-12-11T00:21:25+00:00",
    "last_traded_at": "2026-12-11T00:21:25+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-xstock",
    "target_coin_id": "sp500-xstock",
-   "coin_mcap_usd": 12231715.790326634
+   "coin_mcap_usd": 12243569.775844494
   },
   {
    "base": "0X390A684EF9CADE28A7AD0DFA61AB1EB3842618C4",
@@ -2815,26 +2815,26 @@
    "last": 339.7665996248,
    "volume": 0.008783315449,
    "converted_last": {
-    "btc": 0.0072624,
-    "eth": 0.23489524,
-    "usd": 339.47
+    "btc": 0.00717432,
+    "eth": 0.23233523,
+    "usd": 339.46
    },
    "converted_volume": {
-    "btc": 6.379e-05,
-    "eth": 0.00206316,
+    "btc": 6.301e-05,
+    "eth": 0.00204067,
     "usd": 2.98
    },
    "bid_ask_spread_percentage": 0.712837,
    "timestamp": "2026-12-10T19:14:15+00:00",
    "last_traded_at": "2026-12-10T19:14:15+00:00",
-   "last_fetch_at": "2026-12-11T00:32:50+00:00",
+   "last_fetch_at": "2026-12-11T01:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "apple-ondo-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 7059647.154330264
+   "coin_mcap_usd": 7067085.181239484
   },
   {
    "base": "0XB200000000000000000000C2E324D24D7EECD1FB",
@@ -2849,12 +2849,12 @@
    "volume": 0.00395082,
    "converted_last": {
     "btc": 0.00680791,
-    "eth": 0.196814,
+    "eth": 0.1946706,
     "usd": 284.43
    },
    "converted_volume": {
     "btc": 2.69e-05,
-    "eth": 0.00077758,
+    "eth": 0.00076911,
     "usd": 1.12
    },
    "bid_ask_spread_percentage": -200.760986,
@@ -2867,7 +2867,7 @@
    "token_info_url": null,
    "coin_id": "apple-coinbase-tokenized-stock",
    "target_coin_id": "ethereum",
-   "coin_mcap_usd": 2187877.8689426286
+   "coin_mcap_usd": 2189232.3946660194
   }
  ]
 }
