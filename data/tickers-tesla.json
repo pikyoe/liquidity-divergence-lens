@@ -2,39 +2,6 @@
  "name": "Tesla",
  "tickers": [
   {
-   "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
-   "target": "0XBB4CDB9CBD36B01BD1CBAEBF2DE08D9173BC095C",
-   "market": {
-    "name": "PancakeSwap (v2)",
-    "identifier": "pancakeswap_new",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
-   },
-   "last": 0.7890068067,
-   "volume": 15781.1675189694,
-   "converted_last": {
-    "btc": 0.00743481,
-    "eth": 0.23971176,
-    "usd": 347.54
-   },
-   "converted_volume": {
-    "btc": 117.33,
-    "eth": 3783,
-    "usd": 5484538
-   },
-   "bid_ask_spread_percentage": 0.625509,
-   "timestamp": "2026-12-11T12:32:58+00:00",
-   "last_traded_at": "2026-12-11T12:32:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "tesla-bstocks-tokenized-stock",
-   "target_coin_id": "wbnb",
-   "coin_mcap_usd": 17539286.64407392
-  },
-  {
    "base": "0XB2000000000000000000001E800A7F5189430CD0",
    "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
    "market": {
@@ -43,29 +10,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 347.3446574791,
-   "volume": 14993.34118671,
+   "last": 346.2272378723,
+   "volume": 14965.1129375,
    "converted_last": {
-    "btc": 0.00741177,
-    "eth": 0.23945191,
-    "usd": 347.16
+    "btc": 0.0074059,
+    "eth": 0.23920314,
+    "usd": 346.03
    },
    "converted_volume": {
-    "btc": 111.127,
-    "eth": 3590,
-    "usd": 5205091
+    "btc": 110.83,
+    "eth": 3580,
+    "usd": 5178400
    },
-   "bid_ask_spread_percentage": 0.603847,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603798,
+   "timestamp": "2026-12-11T13:02:09+00:00",
+   "last_traded_at": "2026-12-11T13:02:09+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-coinbase-tokenized-stocks",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2313215.888164015
+   "coin_mcap_usd": 2305701.746709108
+  },
+  {
+   "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
+   "target": "0XBB4CDB9CBD36B01BD1CBAEBF2DE08D9173BC095C",
+   "market": {
+    "name": "PancakeSwap (v2)",
+    "identifier": "pancakeswap_new",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
+   },
+   "last": 0.7842433293,
+   "volume": 14327.2769308072,
+   "converted_last": {
+    "btc": 0.0073962,
+    "eth": 0.23805685,
+    "usd": 344.37
+   },
+   "converted_volume": {
+    "btc": 105.967,
+    "eth": 3411,
+    "usd": 4933931
+   },
+   "bid_ask_spread_percentage": 0.625569,
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "tesla-bstocks-tokenized-stock",
+   "target_coin_id": "wbnb",
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAB",
@@ -76,29 +76,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 347.6,
-   "volume": 9661.89,
+   "last": 346.55,
+   "volume": 9731.61,
    "converted_last": {
-    "btc": 0.00741721,
-    "eth": 0.23962794,
-    "usd": 347.42
+    "btc": 0.00741281,
+    "eth": 0.23942613,
+    "usd": 346.35
    },
    "converted_volume": {
-    "btc": 71.664,
-    "eth": 2315,
-    "usd": 3356689
+    "btc": 72.139,
+    "eth": 2330,
+    "usd": 3370582
    },
-   "bid_ask_spread_percentage": 0.015754,
-   "timestamp": "2026-12-11T12:32:56+00:00",
-   "last_traded_at": "2026-12-11T12:32:56+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.012885,
+   "timestamp": "2026-12-11T13:02:48+00:00",
+   "last_traded_at": "2026-12-11T13:02:48+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/TSLAB_USDT",
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAX",
@@ -109,29 +109,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22028/small/coin-up-new-logo.jpg?1763621924"
    },
-   "last": 347.57,
-   "volume": 7882.852,
+   "last": 346.62,
+   "volume": 7866.176,
    "converted_last": {
-    "btc": 0.00741657,
-    "eth": 0.23960726,
-    "usd": 347.39
+    "btc": 0.00741431,
+    "eth": 0.23947449,
+    "usd": 346.42
    },
    "converted_volume": {
-    "btc": 58.464,
-    "eth": 1889,
-    "usd": 2738388
+    "btc": 58.322,
+    "eth": 1884,
+    "usd": 2725032
    },
-   "bid_ask_spread_percentage": 1.561743,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 1.350888,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.coinup.io/en_US/trade/TSLAX_USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "RTSLA",
@@ -142,29 +142,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
    },
-   "last": 347.2,
-   "volume": 5765.889237615207,
+   "last": 346.4,
+   "volume": 5845.544916281756,
    "converted_last": {
-    "btc": 0.00740868,
-    "eth": 0.23935219,
-    "usd": 347.02
+    "btc": 0.0074096,
+    "eth": 0.23932249,
+    "usd": 346.2
    },
    "converted_volume": {
-    "btc": 42.717624,
-    "eth": 1380,
-    "usd": 2000853
+    "btc": 43.313148,
+    "eth": 1399,
+    "usd": 2023752
    },
    "bid_ask_spread_percentage": 1.281064,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitget.com/en/spot/RTSLAUSDT_SPBL",
    "token_info_url": null,
    "coin_id": "tesla-rstock-2",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 3148354.231445881
+   "coin_mcap_usd": 3141534.436822644
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -175,29 +175,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 347.1606578947,
-   "volume": 5554.15602294,
+   "last": 346.4665250355,
+   "volume": 5577.36695338,
    "converted_last": {
-    "btc": 0.00740784,
-    "eth": 0.23932506,
-    "usd": 346.98
+    "btc": 0.00741102,
+    "eth": 0.23936846,
+    "usd": 346.27
    },
    "converted_volume": {
-    "btc": 41.144298,
-    "eth": 1329,
-    "usd": 1927160
+    "btc": 41.333993,
+    "eth": 1335,
+    "usd": 1931278
    },
    "bid_ask_spread_percentage": 0.60286,
-   "timestamp": "2026-12-11T12:31:39+00:00",
-   "last_traded_at": "2026-12-11T12:31:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:00:45+00:00",
+   "last_traded_at": "2026-12-11T13:00:45+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAX",
@@ -208,28 +208,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/29/small/kraken.jpg?1706864265"
    },
-   "last": 347.45,
-   "volume": 4419.79893,
+   "last": 346.33,
+   "volume": 4419.589859,
    "converted_last": {
-    "btc": 0.00743295,
-    "eth": 0.2397792,
-    "usd": 347.63
+    "btc": 0.00743822,
+    "eth": 0.23954495,
+    "usd": 346.53
    },
    "converted_volume": {
-    "btc": 32.852155,
-    "eth": 1060,
-    "usd": 1536475
+    "btc": 32.873901,
+    "eth": 1059,
+    "usd": 1531503
    },
-   "bid_ask_spread_percentage": 0.018638,
-   "timestamp": "2026-12-11T12:27:39+00:00",
-   "last_traded_at": "2026-12-11T12:27:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.011544,
+   "timestamp": "2026-12-11T13:01:26+00:00",
+   "last_traded_at": "2026-12-11T13:01:26+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.kraken.com/app/trade/tslax-usd",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -240,29 +240,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 347.2268985412,
-   "volume": 4189.8716526064,
+   "last": 346.399944307,
+   "volume": 4239.9421047207,
    "converted_last": {
-    "btc": 0.0074229,
-    "eth": 0.23932757,
-    "usd": 346.98
+    "btc": 0.00743408,
+    "eth": 0.23927596,
+    "usd": 346.14
    },
    "converted_volume": {
-    "btc": 31.100979,
-    "eth": 1003,
-    "usd": 1453801
+    "btc": 31.52005,
+    "eth": 1015,
+    "usd": 1467600
    },
-   "bid_ask_spread_percentage": 0.602907,
-   "timestamp": "2026-12-11T12:32:53+00:00",
-   "last_traded_at": "2026-12-11T12:32:53+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.602904,
+   "timestamp": "2026-12-11T13:02:05+00:00",
+   "last_traded_at": "2026-12-11T13:02:05+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAB",
@@ -273,29 +273,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 347.58,
-   "volume": 3145.037,
+   "last": 346.56,
+   "volume": 3156.157,
    "converted_last": {
-    "btc": 0.00741679,
-    "eth": 0.23961415,
-    "usd": 347.4
+    "btc": 0.00741302,
+    "eth": 0.23943304,
+    "usd": 346.36
    },
    "converted_volume": {
-    "btc": 23.326072,
-    "eth": 753.595,
-    "usd": 1092571
+    "btc": 23.396662,
+    "eth": 755.688,
+    "usd": 1093179
    },
-   "bid_ask_spread_percentage": 0.011508,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.014401,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/tslab_usdt",
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAX",
@@ -306,29 +306,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/100/small/qcFFufEY_400x400.jpg?1706864287"
    },
-   "last": 347.0,
-   "volume": 2677.37,
+   "last": 346.74,
+   "volume": 2689.14,
    "converted_last": {
-    "btc": 0.00740441,
-    "eth": 0.23921431,
-    "usd": 346.82
+    "btc": 0.00741687,
+    "eth": 0.23955739,
+    "usd": 346.54
    },
    "converted_volume": {
-    "btc": 19.824349,
-    "eth": 640.465,
-    "usd": 928554
+    "btc": 19.945008,
+    "eth": 644.203,
+    "usd": 931905
    },
-   "bid_ask_spread_percentage": 0.459229,
-   "timestamp": "2026-12-11T12:31:34+00:00",
-   "last_traded_at": "2026-12-11T12:31:34+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.420434,
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://big.one/trade/TSLAX-USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0XC3FDBE3A68EE5DE461D30415A8165CF9AEFE1171",
@@ -339,29 +339,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22157/small/open-uri20251124-2328-7jr04q.?1763999816"
    },
-   "last": 347.533853789,
-   "volume": 2396.6930542331,
+   "last": 346.5201317614,
+   "volume": 2396.8143788985,
    "converted_last": {
-    "btc": 0.0074158,
-    "eth": 0.23958234,
-    "usd": 347.35
+    "btc": 0.00741217,
+    "eth": 0.23940549,
+    "usd": 346.32
    },
    "converted_volume": {
-    "btc": 17.773404,
-    "eth": 574.205,
-    "usd": 832490
+    "btc": 17.765594,
+    "eth": 573.811,
+    "usd": 830075
    },
-   "bid_ask_spread_percentage": 0.602939,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.60294,
+   "timestamp": "2026-12-11T13:01:25+00:00",
+   "last_traded_at": "2026-12-11T13:01:25+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1997902.63482592
+   "coin_mcap_usd": 1985257.0565931753
   },
   {
    "base": "TSLAON",
@@ -372,29 +372,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
    },
-   "last": 347.36,
-   "volume": 2032.18,
+   "last": 346.51,
+   "volume": 1947.3,
    "converted_last": {
-    "btc": 0.00741209,
-    "eth": 0.23946249,
-    "usd": 347.18
+    "btc": 0.00741195,
+    "eth": 0.23939849,
+    "usd": 346.31
    },
    "converted_volume": {
-    "btc": 15.062708,
-    "eth": 486.631,
-    "usd": 705523
+    "btc": 14.433295,
+    "eth": 466.181,
+    "usd": 674377
    },
    "bid_ask_spread_percentage": 0.112088,
-   "timestamp": "2026-12-11T12:32:58+00:00",
-   "last_traded_at": "2026-12-11T12:32:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kcex.com/exchange/TSLAON_USDT",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -405,29 +405,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 347.6316845946,
-   "volume": 1771.31353048,
+   "last": 346.6168711104,
+   "volume": 1771.13101951,
    "converted_last": {
-    "btc": 0.00741789,
-    "eth": 0.23964978,
-    "usd": 347.45
+    "btc": 0.00741424,
+    "eth": 0.23947233,
+    "usd": 346.42
    },
    "converted_volume": {
-    "btc": 13.13941,
-    "eth": 424.495,
-    "usd": 615438
+    "btc": 13.131588,
+    "eth": 424.137,
+    "usd": 613557
    },
-   "bid_ask_spread_percentage": 0.606043,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.606041,
+   "timestamp": "2026-12-11T13:01:24+00:00",
+   "last_traded_at": "2026-12-11T13:01:24+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -438,29 +438,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22398/small/data.?1793343542"
    },
-   "last": 347.291289273,
-   "volume": 1765.6279456312,
+   "last": 346.8237428058,
+   "volume": 1766.6312976686,
    "converted_last": {
-    "btc": 0.00742427,
-    "eth": 0.23937195,
-    "usd": 347.04
+    "btc": 0.00744317,
+    "eth": 0.2395687,
+    "usd": 346.56
    },
    "converted_volume": {
-    "btc": 13.108502,
-    "eth": 422.642,
-    "usd": 612751
+    "btc": 13.149338,
+    "eth": 423.23,
+    "usd": 612244
    },
-   "bid_ask_spread_percentage": 0.606334,
-   "timestamp": "2026-12-11T12:32:56+00:00",
-   "last_traded_at": "2026-12-11T12:32:56+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.60662,
+   "timestamp": "2026-12-11T13:00:03+00:00",
+   "last_traded_at": "2026-12-11T13:00:03+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAX",
@@ -471,29 +471,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1272/small/Subtract.png?1706865272"
    },
-   "last": 347.63,
-   "volume": 1708.429,
+   "last": 346.83,
+   "volume": 1688.603,
    "converted_last": {
-    "btc": 0.00741785,
-    "eth": 0.23964862,
-    "usd": 347.45
+    "btc": 0.0074188,
+    "eth": 0.23961957,
+    "usd": 346.63
    },
    "converted_volume": {
-    "btc": 12.672878,
-    "eth": 409.423,
-    "usd": 593586
+    "btc": 12.527404,
+    "eth": 404.622,
+    "usd": 585327
    },
-   "bid_ask_spread_percentage": 0.018629,
-   "timestamp": "2026-12-11T12:32:16+00:00",
-   "last_traded_at": "2026-12-11T12:32:16+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.011539,
+   "timestamp": "2026-12-11T13:00:45+00:00",
+   "last_traded_at": "2026-12-11T13:00:45+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orangex.com/spot/TSLAX-USDT-SPOT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -504,29 +504,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 347.0749085943,
-   "volume": 1441.8629,
+   "last": 346.3459975015,
+   "volume": 1454.652113,
    "converted_last": {
-    "btc": 0.00740601,
-    "eth": 0.23926595,
-    "usd": 346.89
+    "btc": 0.00740844,
+    "eth": 0.23928518,
+    "usd": 346.15
    },
    "converted_volume": {
-    "btc": 10.678451,
-    "eth": 344.989,
-    "usd": 500169
+    "btc": 10.77671,
+    "eth": 348.077,
+    "usd": 503528
    },
-   "bid_ask_spread_percentage": 0.603009,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603007,
+   "timestamp": "2026-12-11T12:48:29+00:00",
+   "last_traded_at": "2026-12-11T12:48:29+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "TSLAX",
@@ -537,29 +537,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
    },
-   "last": 347.68,
-   "volume": 1348.07,
+   "last": 346.63,
+   "volume": 1350.84,
    "converted_last": {
-    "btc": 0.00741892,
-    "eth": 0.23968309,
-    "usd": 347.5
+    "btc": 0.00741452,
+    "eth": 0.2394814,
+    "usd": 346.43
    },
    "converted_volume": {
-    "btc": 10.001226,
-    "eth": 323.11,
-    "usd": 468448
+    "btc": 10.01583,
+    "eth": 323.501,
+    "usd": 467977
    },
-   "bid_ask_spread_percentage": 0.106264,
-   "timestamp": "2026-12-11T12:32:54+00:00",
-   "last_traded_at": "2026-12-11T12:32:54+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.069246,
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.biconomy.com/exchange?coin=TSLAX_USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -570,62 +570,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 0.49253043163379406,
-   "volume": 1312.3498333638,
+   "last": 0.49211976662492424,
+   "volume": 1307.7299693628,
    "converted_last": {
-    "btc": 0.0074124,
-    "eth": 0.23962695,
-    "usd": 347.41
+    "btc": 0.00741934,
+    "eth": 0.23950376,
+    "usd": 346.47
    },
    "converted_volume": {
-    "btc": 9.727668,
-    "eth": 314.474,
-    "usd": 455929
+    "btc": 9.702495,
+    "eth": 313.206,
+    "usd": 453084
    },
-   "bid_ask_spread_percentage": 0.604248,
-   "timestamp": "2026-12-11T12:32:15+00:00",
-   "last_traded_at": "2026-12-11T12:32:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604164,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
-  },
-  {
-   "base": "TSLAON",
-   "target": "USDON",
-   "market": {
-    "name": "Ondo Stocks",
-    "identifier": "ondo_global_markets",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
-   },
-   "last": 347.34,
-   "volume": 1211.731855459,
-   "converted_last": {
-    "btc": 0.00737494,
-    "eth": 0.23841595,
-    "usd": 345.66
-   },
-   "converted_volume": {
-    "btc": 8.936456,
-    "eth": 288.896,
-    "usd": 418845
-   },
-   "bid_ask_spread_percentage": 0.045565,
-   "timestamp": "2026-12-11T12:32:54+00:00",
-   "last_traded_at": "2026-12-11T12:32:54+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://app.gm.ondo.finance/",
-   "token_info_url": null,
-   "coin_id": "tesla-ondo-tokenized-stock",
-   "target_coin_id": "ondo-u-s-dollar-token",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -636,29 +603,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22400/small/data.?1793344038"
    },
-   "last": 346.9970861082,
-   "volume": 1205.3283379102,
+   "last": 346.9378443387,
+   "volume": 1201.4995270509,
    "converted_last": {
-    "btc": 0.0074049,
-    "eth": 0.23938439,
-    "usd": 347.06
+    "btc": 0.00743088,
+    "eth": 0.23987611,
+    "usd": 347.0
    },
    "converted_volume": {
-    "btc": 8.925338,
-    "eth": 288.537,
-    "usd": 418324
+    "btc": 8.928194,
+    "eth": 288.211,
+    "usd": 416926
    },
-   "bid_ask_spread_percentage": 0.605306,
-   "timestamp": "2026-12-11T12:31:39+00:00",
-   "last_traded_at": "2026-12-11T12:31:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.605351,
+   "timestamp": "2026-12-11T13:00:01+00:00",
+   "last_traded_at": "2026-12-11T13:00:01+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
+  },
+  {
+   "base": "TSLAON",
+   "target": "USDON",
+   "market": {
+    "name": "Ondo Stocks",
+    "identifier": "ondo_global_markets",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
+   },
+   "last": 346.246667,
+   "volume": 1207.845056585,
+   "converted_last": {
+    "btc": 0.00737791,
+    "eth": 0.23816644,
+    "usd": 344.53
+   },
+   "converted_volume": {
+    "btc": 8.911377,
+    "eth": 287.668,
+    "usd": 416141
+   },
+   "bid_ask_spread_percentage": 0.082328,
+   "timestamp": "2026-12-11T13:02:06+00:00",
+   "last_traded_at": "2026-12-11T13:02:06+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.gm.ondo.finance/",
+   "token_info_url": null,
+   "coin_id": "tesla-ondo-tokenized-stock",
+   "target_coin_id": "ondo-u-s-dollar-token",
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -669,29 +669,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22305/small/Image%28CreamonGreen%29.png?1783585462"
    },
-   "last": 347.4562780458945,
-   "volume": 1077.2192316698217,
+   "last": 346.2784369743465,
+   "volume": 1099.025417596551,
    "converted_last": {
-    "btc": 0.0074147,
-    "eth": 0.23970118,
-    "usd": 347.52
+    "btc": 0.00741675,
+    "eth": 0.23942019,
+    "usd": 346.35
    },
    "converted_volume": {
-    "btc": 7.987258,
-    "eth": 258.211,
-    "usd": 374357
+    "btc": 8.1512,
+    "eth": 263.129,
+    "usd": 380642
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T12:59:25+00:00",
+   "last_traded_at": "2026-12-11T12:59:25+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.arcus.xyz/trade/spot",
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAX",
@@ -702,29 +702,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
    },
-   "last": 347.77,
-   "volume": 1038.779,
+   "last": 346.57,
+   "volume": 1041.944,
    "converted_last": {
-    "btc": 0.00742084,
-    "eth": 0.23974513,
-    "usd": 347.59
+    "btc": 0.00741324,
+    "eth": 0.23943994,
+    "usd": 346.37
    },
    "converted_volume": {
-    "btc": 7.708615,
-    "eth": 249.042,
-    "usd": 361064
+    "btc": 7.724177,
+    "eth": 249.483,
+    "usd": 360902
    },
-   "bid_ask_spread_percentage": 0.152408,
-   "timestamp": "2026-12-11T12:31:38+00:00",
-   "last_traded_at": "2026-12-11T12:31:38+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.080775,
+   "timestamp": "2026-12-11T13:00:44+00:00",
+   "last_traded_at": "2026-12-11T13:00:44+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bybit.com/trade/spot/TSLAX/USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLA",
@@ -735,29 +735,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
    },
-   "last": 347.85,
-   "volume": 1029.54267,
+   "last": 346.79,
+   "volume": 1031.35098,
    "converted_last": {
-    "btc": 0.00742255,
-    "eth": 0.23980028,
-    "usd": 347.67
+    "btc": 0.00741794,
+    "eth": 0.23959194,
+    "usd": 346.59
    },
    "converted_volume": {
-    "btc": 7.641831,
-    "eth": 246.885,
-    "usd": 357936
+    "btc": 7.650502,
+    "eth": 247.103,
+    "usd": 357460
    },
-   "bid_ask_spread_percentage": 0.341934,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.331383,
+   "timestamp": "2026-12-11T13:02:45+00:00",
+   "last_traded_at": "2026-12-11T13:02:45+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://poloniex.com/trade/TSLA_USDT/?type=spot",
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAON",
@@ -768,29 +768,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 347.36,
-   "volume": 1003.628,
+   "last": 346.6,
+   "volume": 961.191,
    "converted_last": {
-    "btc": 0.00741209,
-    "eth": 0.23946249,
-    "usd": 347.18
+    "btc": 0.00741388,
+    "eth": 0.23946067,
+    "usd": 346.4
    },
    "converted_volume": {
-    "btc": 7.438984,
-    "eth": 240.331,
-    "usd": 348435
+    "btc": 7.126153,
+    "eth": 230.167,
+    "usd": 332960
    },
-   "bid_ask_spread_percentage": 0.092086,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.08658,
+   "timestamp": "2026-12-11T13:00:45+00:00",
+   "last_traded_at": "2026-12-11T13:00:45+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/TSLAON_USDT",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -801,29 +801,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 347.0683710448,
-   "volume": 673.2347674464,
+   "last": 346.1018752564,
+   "volume": 684.647472269,
    "converted_last": {
-    "btc": 0.00740642,
-    "eth": 0.23943357,
-    "usd": 347.13
+    "btc": 0.00741297,
+    "eth": 0.23929811,
+    "usd": 346.17
    },
    "converted_volume": {
-    "btc": 4.986261,
-    "eth": 161.195,
-    "usd": 233702
+    "btc": 5.075272,
+    "eth": 163.835,
+    "usd": 237004
    },
-   "bid_ask_spread_percentage": 0.603452,
-   "timestamp": "2026-12-11T12:12:09+00:00",
-   "last_traded_at": "2026-12-11T12:12:09+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603444,
+   "timestamp": "2026-12-11T13:02:09+00:00",
+   "last_traded_at": "2026-12-11T13:02:09+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -837,26 +837,26 @@
    "last": 0.9996007213,
    "volume": 626.920926,
    "converted_last": {
-    "btc": 0.00742992,
-    "eth": 0.23951848,
-    "usd": 347.26
+    "btc": 0.00743993,
+    "eth": 0.2394065,
+    "usd": 346.33
    },
    "converted_volume": {
-    "btc": 4.657974,
-    "eth": 150.159,
-    "usd": 217702
+    "btc": 4.664249,
+    "eth": 150.089,
+    "usd": 217119
    },
    "bid_ask_spread_percentage": 0.60739,
    "timestamp": "2026-12-11T12:18:58+00:00",
    "last_traded_at": "2026-12-11T12:18:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "tesla-xstock",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "TSLAX",
@@ -867,29 +867,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 347.48,
-   "volume": 551.539,
+   "last": 346.65,
+   "volume": 554.241,
    "converted_last": {
-    "btc": 0.00741465,
-    "eth": 0.23954521,
-    "usd": 347.3
+    "btc": 0.00741495,
+    "eth": 0.23949522,
+    "usd": 346.45
    },
    "converted_volume": {
-    "btc": 4.089471,
-    "eth": 132.119,
-    "usd": 191547
+    "btc": 4.109668,
+    "eth": 132.738,
+    "usd": 192019
    },
-   "bid_ask_spread_percentage": 0.066147,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.031735,
+   "timestamp": "2026-12-11T13:02:48+00:00",
+   "last_traded_at": "2026-12-11T13:02:48+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/TSLAX_USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAX",
@@ -900,95 +900,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1645/small/blofin_logo.jpeg?1718852326"
    },
-   "last": 348.08,
-   "volume": 533.692,
+   "last": 346.93,
+   "volume": 528.596,
    "converted_last": {
-    "btc": 0.00742746,
-    "eth": 0.23995884,
-    "usd": 347.9
+    "btc": 0.00742094,
+    "eth": 0.23968866,
+    "usd": 346.73
    },
    "converted_volume": {
-    "btc": 3.963974,
-    "eth": 128.064,
-    "usd": 185669
+    "btc": 3.922677,
+    "eth": 126.698,
+    "usd": 183282
    },
-   "bid_ask_spread_percentage": 0.149434,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.106656,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://blofin.com/spot/TSLAX-USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
-  },
-  {
-   "base": "TSLAX",
-   "target": "USDT",
-   "market": {
-    "name": "Pionex",
-    "identifier": "pionex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1026/small/pionex.png?1706865056"
-   },
-   "last": 347.59,
-   "volume": 436.8856,
-   "converted_last": {
-    "btc": 0.007417,
-    "eth": 0.23962104,
-    "usd": 347.41
-   },
-   "converted_volume": {
-    "btc": 3.240381,
-    "eth": 104.687,
-    "usd": 151776
-   },
-   "bid_ask_spread_percentage": 0.012878,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.pionex.com/en/trade/TSLAX_USDT/Bot",
-   "token_info_url": null,
-   "coin_id": "tesla-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
-  },
-  {
-   "base": "TSLAON",
-   "target": "USDT",
-   "market": {
-    "name": "MEXC",
-    "identifier": "mxc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
-   },
-   "last": 347.69,
-   "volume": 430.532,
-   "converted_last": {
-    "btc": 0.00741914,
-    "eth": 0.23968998,
-    "usd": 347.51
-   },
-   "converted_volume": {
-    "btc": 3.194175,
-    "eth": 103.194,
-    "usd": 149612
-   },
-   "bid_ask_spread_percentage": 0.940618,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/TSLAON_USDT",
-   "token_info_url": null,
-   "coin_id": "tesla-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -999,29 +933,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22394/small/open-uri20261023-53-rpr9vh.?1792722117"
    },
-   "last": 347.0650738098,
-   "volume": 429.9309696183,
+   "last": 346.1032877183,
+   "volume": 447.224328944,
    "converted_last": {
-    "btc": 0.00740635,
-    "eth": 0.2394313,
-    "usd": 347.13
+    "btc": 0.007413,
+    "eth": 0.23929909,
+    "usd": 346.17
    },
    "converted_volume": {
-    "btc": 3.18422,
-    "eth": 102.939,
-    "usd": 149242
+    "btc": 3.315275,
+    "eth": 107.02,
+    "usd": 154816
    },
-   "bid_ask_spread_percentage": 0.626697,
-   "timestamp": "2026-12-11T12:32:12+00:00",
-   "last_traded_at": "2026-12-11T12:32:12+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.608179,
+   "timestamp": "2026-12-11T13:02:48+00:00",
+   "last_traded_at": "2026-12-11T13:02:48+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
+  },
+  {
+   "base": "TSLAX",
+   "target": "USDT",
+   "market": {
+    "name": "Pionex",
+    "identifier": "pionex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1026/small/pionex.png?1706865056"
+   },
+   "last": 346.5,
+   "volume": 437.2302,
+   "converted_last": {
+    "btc": 0.00741174,
+    "eth": 0.23939158,
+    "usd": 346.3
+   },
+   "converted_volume": {
+    "btc": 3.240636,
+    "eth": 104.669,
+    "usd": 151415
+   },
+   "bid_ask_spread_percentage": 0.012887,
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.pionex.com/en/trade/TSLAX_USDT/Bot",
+   "token_info_url": null,
+   "coin_id": "tesla-xstock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 56233713.79423935
+  },
+  {
+   "base": "TSLAON",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
+   },
+   "last": 346.65,
+   "volume": 430.778,
+   "converted_last": {
+    "btc": 0.00741495,
+    "eth": 0.23949522,
+    "usd": 346.45
+   },
+   "converted_volume": {
+    "btc": 3.194196,
+    "eth": 103.169,
+    "usd": 149245
+   },
+   "bid_ask_spread_percentage": 0.754109,
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/TSLAON_USDT",
+   "token_info_url": null,
+   "coin_id": "tesla-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "TSLAON",
@@ -1032,29 +1032,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
    },
-   "last": 348.11,
-   "volume": 398.859,
+   "last": 347.15,
+   "volume": 383.567,
    "converted_last": {
-    "btc": 0.0074281,
-    "eth": 0.23997952,
-    "usd": 347.93
+    "btc": 0.00742564,
+    "eth": 0.23984066,
+    "usd": 346.95
    },
    "converted_volume": {
-    "btc": 2.962763,
-    "eth": 95.718,
-    "usd": 138773
+    "btc": 2.848231,
+    "eth": 91.995,
+    "usd": 133080
    },
-   "bid_ask_spread_percentage": 0.468256,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.472432,
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.coinw.com/front/market",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
@@ -1068,26 +1068,26 @@
    "last": 348.7291189896,
    "volume": 334.4656901648,
    "converted_last": {
-    "btc": 0.00744131,
-    "eth": 0.24040633,
-    "usd": 348.54
+    "btc": 0.00745942,
+    "eth": 0.24093165,
+    "usd": 348.53
    },
    "converted_volume": {
-    "btc": 2.488862,
-    "eth": 80.408,
-    "usd": 116576
+    "btc": 2.49492,
+    "eth": 80.583,
+    "usd": 116572
    },
    "bid_ask_spread_percentage": 0.603237,
    "timestamp": "2026-12-11T12:02:35+00:00",
    "last_traded_at": "2026-12-11T12:02:35+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1098,29 +1098,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 349.1262553928,
-   "volume": 297.4985759344,
+   "last": 346.1594678834,
+   "volume": 300.9065680074,
    "converted_last": {
-    "btc": 0.00745034,
-    "eth": 0.24085325,
-    "usd": 349.19
+    "btc": 0.0074142,
+    "eth": 0.23933793,
+    "usd": 346.23
    },
    "converted_volume": {
-    "btc": 2.216465,
-    "eth": 71.653,
-    "usd": 103884
+    "btc": 2.230983,
+    "eth": 72.018,
+    "usd": 104182
    },
-   "bid_ask_spread_percentage": 0.603952,
-   "timestamp": "2026-12-11T12:14:49+00:00",
-   "last_traded_at": "2026-12-11T12:14:49+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603949,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAON",
@@ -1131,29 +1131,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
    },
-   "last": 347.48,
-   "volume": 286.278,
+   "last": 346.51,
+   "volume": 282.806,
    "converted_last": {
-    "btc": 0.00741465,
-    "eth": 0.23954521,
-    "usd": 347.3
+    "btc": 0.00741195,
+    "eth": 0.23939849,
+    "usd": 346.31
    },
    "converted_volume": {
-    "btc": 2.122652,
-    "eth": 68.577,
-    "usd": 99423
+    "btc": 2.096145,
+    "eth": 67.703,
+    "usd": 97940
    },
-   "bid_ask_spread_percentage": 0.195498,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.178922,
+   "timestamp": "2026-12-11T13:02:07+00:00",
+   "last_traded_at": "2026-12-11T13:02:07+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.toobit.com/en-US/spot/TSLAON_USDT",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1167,26 +1167,26 @@
    "last": 348.0381617640397,
    "volume": 257.32197442400263,
    "converted_last": {
-    "btc": 0.00742712,
-    "eth": 0.24010261,
-    "usd": 348.1
+    "btc": 0.00745444,
+    "eth": 0.24063688,
+    "usd": 348.11
    },
    "converted_volume": {
-    "btc": 1.911161,
-    "eth": 61.784,
+    "btc": 1.918192,
+    "eth": 61.921,
     "usd": 89575
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-11T12:32:15+00:00",
-   "last_traded_at": "2026-12-11T12:32:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T12:31:23+00:00",
+   "last_traded_at": "2026-12-11T12:31:23+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -1197,29 +1197,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 347.2677222222,
-   "volume": 240.66422466,
+   "last": 346.5031787754,
+   "volume": 242.13117662,
    "converted_last": {
-    "btc": 0.00741012,
-    "eth": 0.23939887,
-    "usd": 347.08
+    "btc": 0.00741181,
+    "eth": 0.23939378,
+    "usd": 346.31
    },
    "converted_volume": {
-    "btc": 1.783352,
-    "eth": 57.615,
-    "usd": 83531
+    "btc": 1.794629,
+    "eth": 57.965,
+    "usd": 83852
    },
-   "bid_ask_spread_percentage": 0.603465,
-   "timestamp": "2026-12-11T12:31:39+00:00",
-   "last_traded_at": "2026-12-11T12:31:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.603471,
+   "timestamp": "2026-12-11T12:49:07+00:00",
+   "last_traded_at": "2026-12-11T12:49:07+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAB",
@@ -1230,29 +1230,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 347.7,
-   "volume": 222.06731,
+   "last": 346.63,
+   "volume": 222.27147,
    "converted_last": {
-    "btc": 0.00741935,
-    "eth": 0.23969688,
-    "usd": 347.52
+    "btc": 0.00741452,
+    "eth": 0.2394814,
+    "usd": 346.43
    },
    "converted_volume": {
-    "btc": 1.647595,
-    "eth": 53.229,
-    "usd": 77172
+    "btc": 1.648036,
+    "eth": 53.23,
+    "usd": 77002
    },
-   "bid_ask_spread_percentage": 0.025886,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.025976,
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/TSLABUSDT",
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -1263,29 +1263,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
-   "last": 6.0575676864,
-   "volume": 216.50904852,
+   "last": 6.0574553589,
+   "volume": 217.2803556,
    "converted_last": {
-    "btc": 0.00743289,
-    "eth": 0.23961415,
-    "usd": 347.4
+    "btc": 0.0074429,
+    "eth": 0.23950212,
+    "usd": 346.46
    },
    "converted_volume": {
-    "btc": 1.609288,
-    "eth": 51.879,
-    "usd": 75214
+    "btc": 1.617197,
+    "eth": 52.039,
+    "usd": 75280
    },
-   "bid_ask_spread_percentage": 0.649583,
-   "timestamp": "2026-12-11T12:18:58+00:00",
-   "last_traded_at": "2026-12-11T12:18:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.64975,
+   "timestamp": "2026-12-11T12:54:40+00:00",
+   "last_traded_at": "2026-12-11T12:54:40+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1296,29 +1296,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 347.01028811,
-   "volume": 194.0501687408,
+   "last": 346.267884928,
+   "volume": 195.149484939,
    "converted_last": {
-    "btc": 0.00740518,
-    "eth": 0.2393935,
-    "usd": 347.08
+    "btc": 0.00741653,
+    "eth": 0.23941289,
+    "usd": 346.33
    },
    "converted_volume": {
-    "btc": 1.436977,
-    "eth": 46.454349,
-    "usd": 67350
+    "btc": 1.447331,
+    "eth": 46.721303,
+    "usd": 67587
    },
-   "bid_ask_spread_percentage": 0.607531,
-   "timestamp": "2026-12-11T12:32:15+00:00",
-   "last_traded_at": "2026-12-11T12:32:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.607471,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -1329,29 +1329,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1092/small/uniswap.jpeg?1706865113"
    },
-   "last": 347.823733962,
-   "volume": 175.2823393314,
+   "last": 346.8986166408,
+   "volume": 174.1751665068,
    "converted_last": {
-    "btc": 0.00743565,
-    "eth": 0.23973894,
-    "usd": 347.58
+    "btc": 0.00744478,
+    "eth": 0.23962042,
+    "usd": 346.64
    },
    "converted_volume": {
-    "btc": 1.303339,
-    "eth": 42.022003,
-    "usd": 60924
+    "btc": 1.296695,
+    "eth": 41.735927,
+    "usd": 60375
    },
-   "bid_ask_spread_percentage": 0.610886,
-   "timestamp": "2026-12-11T12:31:39+00:00",
-   "last_traded_at": "2026-12-11T12:31:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.610874,
+   "timestamp": "2026-12-11T13:02:05+00:00",
+   "last_traded_at": "2026-12-11T13:02:05+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAX",
@@ -1362,29 +1362,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 347.75,
-   "volume": 168.426,
+   "last": 346.52,
+   "volume": 167.217,
    "converted_last": {
-    "btc": 0.00742042,
-    "eth": 0.23973134,
-    "usd": 347.57
+    "btc": 0.00741217,
+    "eth": 0.2394054,
+    "usd": 346.32
    },
    "converted_volume": {
-    "btc": 1.249791,
-    "eth": 40.376991,
-    "usd": 58539
+    "btc": 1.23944,
+    "eth": 40.032653,
+    "usd": 57911
    },
    "bid_ask_spread_percentage": 0.066073,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/TSLAX_USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1395,29 +1395,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 0.49252086973470915,
-   "volume": 164.9980444593,
+   "last": 0.4921945624030312,
+   "volume": 164.4852522861,
    "converted_last": {
-    "btc": 0.00741226,
-    "eth": 0.2396223,
-    "usd": 347.41
+    "btc": 0.00742047,
+    "eth": 0.23954016,
+    "usd": 346.52
    },
    "converted_volume": {
-    "btc": 1.223009,
-    "eth": 39.537211,
-    "usd": 57322
+    "btc": 1.220558,
+    "eth": 39.400824,
+    "usd": 56997
    },
-   "bid_ask_spread_percentage": 0.638041,
-   "timestamp": "2026-12-11T12:32:15+00:00",
-   "last_traded_at": "2026-12-11T12:32:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.637584,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAON",
@@ -1428,29 +1428,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 347.32,
-   "volume": 158.62549764098745,
+   "last": 346.46,
+   "volume": 158.64227564411019,
    "converted_last": {
-    "btc": 0.00741124,
-    "eth": 0.23943491,
-    "usd": 347.14
+    "btc": 0.00741088,
+    "eth": 0.23936395,
+    "usd": 346.26
    },
    "converted_volume": {
-    "btc": 1.175612,
-    "eth": 37.980482,
-    "usd": 55065
+    "btc": 1.175679,
+    "eth": 37.973241,
+    "usd": 54932
    },
-   "bid_ask_spread_percentage": 0.103582,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.101004,
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/TSLAONUSDT",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
+  },
+  {
+   "base": "TSLAX",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
+   },
+   "last": 346.78,
+   "volume": 148.50896,
+   "converted_last": {
+    "btc": 0.00741773,
+    "eth": 0.23958503,
+    "usd": 346.58
+   },
+   "converted_volume": {
+    "btc": 1.101599,
+    "eth": 35.580524,
+    "usd": 51471
+   },
+   "bid_ask_spread_percentage": 0.109605,
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en-us/spot/TSLAXUSDT",
+   "token_info_url": null,
+   "coin_id": "tesla-xstock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -1461,62 +1494,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 6.0511881853,
-   "volume": 147.8945002,
+   "last": 6.0461944148,
+   "volume": 148.20449259,
    "converted_last": {
-    "btc": 0.00743289,
-    "eth": 0.23961415,
-    "usd": 347.4
+    "btc": 0.0074429,
+    "eth": 0.23950212,
+    "usd": 346.46
    },
    "converted_volume": {
-    "btc": 1.099284,
-    "eth": 35.437615,
-    "usd": 51378
+    "btc": 1.103072,
+    "eth": 35.495291,
+    "usd": 51348
    },
-   "bid_ask_spread_percentage": 0.647616,
-   "timestamp": "2026-12-11T12:21:45+00:00",
-   "last_traded_at": "2026-12-11T12:21:45+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.647242,
+   "timestamp": "2026-12-11T13:00:03+00:00",
+   "last_traded_at": "2026-12-11T13:00:03+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 56369785.213938996
-  },
-  {
-   "base": "TSLAX",
-   "target": "USDT",
-   "market": {
-    "name": "BingX",
-    "identifier": "bingx",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
-   },
-   "last": 347.62,
-   "volume": 147.42944,
-   "converted_last": {
-    "btc": 0.00741764,
-    "eth": 0.23964173,
-    "usd": 347.44
-   },
-   "converted_volume": {
-    "btc": 1.093579,
-    "eth": 35.330245,
-    "usd": 51222
-   },
-   "bid_ask_spread_percentage": 0.100635,
-   "timestamp": "2026-12-11T12:32:55+00:00",
-   "last_traded_at": "2026-12-11T12:32:55+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://bingx.com/en-us/spot/TSLAXUSDT",
-   "token_info_url": null,
-   "coin_id": "tesla-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -1527,29 +1527,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
    },
-   "last": 347.3670200415,
-   "volume": 127.84497267,
+   "last": 346.6015162284,
+   "volume": 128.78560038,
    "converted_last": {
-    "btc": 0.00741224,
-    "eth": 0.23946733,
-    "usd": 347.18
+    "btc": 0.00741391,
+    "eth": 0.23946172,
+    "usd": 346.41
    },
    "converted_volume": {
-    "btc": 0.94761802,
-    "eth": 30.614694,
-    "usd": 44386
+    "btc": 0.95480488,
+    "eth": 30.839221,
+    "usd": 44612
    },
-   "bid_ask_spread_percentage": 0.60466,
-   "timestamp": "2026-12-11T12:31:39+00:00",
-   "last_traded_at": "2026-12-11T12:31:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.604662,
+   "timestamp": "2026-12-11T12:48:28+00:00",
+   "last_traded_at": "2026-12-11T12:48:28+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAON",
@@ -1560,29 +1560,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 346.73,
-   "volume": 102.68,
+   "last": 345.77,
+   "volume": 97.71,
    "converted_last": {
-    "btc": 0.00739865,
-    "eth": 0.23902818,
-    "usd": 346.55
+    "btc": 0.00739612,
+    "eth": 0.23888724,
+    "usd": 345.57
    },
    "converted_volume": {
-    "btc": 0.7596934,
-    "eth": 24.543413,
-    "usd": 35583
+    "btc": 0.72267526,
+    "eth": 23.341672,
+    "usd": 33766
    },
-   "bid_ask_spread_percentage": 0.824239,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.785024,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/tslaon_usdt",
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "TSLAX",
@@ -1593,29 +1593,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
-   "last": 347.48,
-   "volume": 89.0584,
+   "last": 346.61,
+   "volume": 89.854,
    "converted_last": {
-    "btc": 0.00741465,
-    "eth": 0.23954521,
-    "usd": 347.3
+    "btc": 0.00741409,
+    "eth": 0.23946758,
+    "usd": 346.41
    },
    "converted_volume": {
-    "btc": 0.66033722,
-    "eth": 21.333513,
-    "usd": 30930
+    "btc": 0.66618579,
+    "eth": 21.51712,
+    "usd": 31127
    },
-   "bid_ask_spread_percentage": 0.063262,
-   "timestamp": "2026-12-11T12:32:58+00:00",
-   "last_traded_at": "2026-12-11T12:32:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.057693,
+   "timestamp": "2026-12-11T13:02:47+00:00",
+   "last_traded_at": "2026-12-11T13:02:47+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xt.com/trade/tslax_usdt",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -1626,29 +1626,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 349.2340635416,
-   "volume": 79.417414913,
+   "last": 349.5579212263,
+   "volume": 79.7353445235,
    "converted_last": {
-    "btc": 0.0074658,
-    "eth": 0.24071102,
-    "usd": 348.99
+    "btc": 0.00750185,
+    "eth": 0.24145734,
+    "usd": 349.29
    },
    "converted_volume": {
-    "btc": 0.59291485,
-    "eth": 19.116647,
-    "usd": 27716
+    "btc": 0.59816249,
+    "eth": 19.252684,
+    "usd": 27851
    },
-   "bid_ask_spread_percentage": 0.613665,
-   "timestamp": "2026-12-11T12:08:35+00:00",
-   "last_traded_at": "2026-12-11T12:08:35+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
+   "bid_ask_spread_percentage": 0.613782,
+   "timestamp": "2026-12-11T13:00:01+00:00",
+   "last_traded_at": "2026-12-11T13:00:01+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -1659,29 +1659,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 347.1101656144,
-   "volume": 77.960461,
+   "last": 346.3836433338,
+   "volume": 78.781137,
    "converted_last": {
-    "btc": 0.00740676,
-    "eth": 0.23929026,
-    "usd": 346.93
+    "btc": 0.00740925,
+    "eth": 0.23931119,
+    "usd": 346.19
    },
    "converted_volume": {
-    "btc": 0.5774346,
-    "eth": 18.655179,
-    "usd": 27046
+    "btc": 0.58370913,
+    "eth": 18.853208,
+    "usd": 27273
    },
-   "bid_ask_spread_percentage": 0.607751,
-   "timestamp": "2026-12-11T12:32:56+00:00",
-   "last_traded_at": "2026-12-11T12:32:56+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.607717,
+   "timestamp": "2026-12-11T12:49:07+00:00",
+   "last_traded_at": "2026-12-11T12:49:07+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "TSLAX",
@@ -1692,28 +1692,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1296/small/1024.png?1706865289"
    },
-   "last": 6404450.0,
-   "volume": 71.2235,
+   "last": 6383105.0,
+   "volume": 71.2732,
    "converted_last": {
-    "btc": 0.00745031,
-    "eth": 0.2403391,
-    "usd": 348.45
+    "btc": 0.00745486,
+    "eth": 0.24008059,
+    "usd": 347.3
    },
    "converted_volume": {
-    "btc": 0.5306371,
-    "eth": 17.117792,
-    "usd": 24818
+    "btc": 0.53133149,
+    "eth": 17.111312,
+    "usd": 24753
    },
-   "bid_ask_spread_percentage": 0.244306,
-   "timestamp": "2026-12-11T12:33:00+00:00",
-   "last_traded_at": "2026-12-11T12:33:00+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.37198,
+   "timestamp": "2026-12-11T13:02:52+00:00",
+   "last_traded_at": "2026-12-11T13:02:52+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bittime.com/en/trade/tslax-idr",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAX",
@@ -1724,29 +1724,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1296/small/1024.png?1706865289"
    },
-   "last": 347.54,
-   "volume": 71.1273,
+   "last": 346.73,
+   "volume": 71.1252,
    "converted_last": {
-    "btc": 0.00741593,
-    "eth": 0.23958658,
-    "usd": 347.36
+    "btc": 0.00741666,
+    "eth": 0.23955049,
+    "usd": 346.53
    },
    "converted_volume": {
-    "btc": 0.52747538,
-    "eth": 17.041146,
-    "usd": 24706
+    "btc": 0.52751132,
+    "eth": 17.038076,
+    "usd": 24647
    },
-   "bid_ask_spread_percentage": 0.341797,
-   "timestamp": "2026-12-11T12:33:00+00:00",
-   "last_traded_at": "2026-12-11T12:33:00+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.376816,
+   "timestamp": "2026-12-11T13:02:52+00:00",
+   "last_traded_at": "2026-12-11T13:02:52+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bittime.com/en/trade/tslax-usdt",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1757,29 +1757,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 0.2397414934,
-   "volume": 58.5514835936,
+   "last": 0.2398124477,
+   "volume": 57.8597121284,
    "converted_last": {
-    "btc": 0.0074428,
-    "eth": 0.23989628,
-    "usd": 347.8
+    "btc": 0.00744101,
+    "eth": 0.2394866,
+    "usd": 346.44
    },
    "converted_volume": {
-    "btc": 0.43578698,
-    "eth": 14.046283,
-    "usd": 20364
+    "btc": 0.43053455,
+    "eth": 13.856626,
+    "usd": 20045
    },
-   "bid_ask_spread_percentage": 0.609823,
-   "timestamp": "2026-12-11T12:29:02+00:00",
-   "last_traded_at": "2026-12-11T12:29:02+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.609851,
+   "timestamp": "2026-12-11T13:00:02+00:00",
+   "last_traded_at": "2026-12-11T13:00:02+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "robinhood-wrapped-eth-robinhood-chain",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -1790,29 +1790,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22398/small/data.?1793343542"
    },
-   "last": 348.9613927265,
-   "volume": 52.7165253022,
+   "last": 347.3544758698,
+   "volume": 52.7555821368,
    "converted_last": {
-    "btc": 0.00745997,
-    "eth": 0.24052308,
-    "usd": 348.71
+    "btc": 0.00745456,
+    "eth": 0.23993531,
+    "usd": 347.09
    },
    "converted_volume": {
-    "btc": 0.39326395,
-    "eth": 12.679541,
-    "usd": 18382.95
+    "btc": 0.39326969,
+    "eth": 12.657927,
+    "usd": 18310.97
    },
-   "bid_ask_spread_percentage": 0.654453,
-   "timestamp": "2026-12-11T12:13:27+00:00",
-   "last_traded_at": "2026-12-11T12:13:27+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.654704,
+   "timestamp": "2026-12-11T12:38:03+00:00",
+   "last_traded_at": "2026-12-11T12:38:03+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "0XB2000000000000000000001E800A7F5189430CD0",
@@ -1823,29 +1823,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
    },
-   "last": 347.5076357304,
-   "volume": 47.66815957,
+   "last": 346.5334855762,
+   "volume": 48.54048142,
    "converted_last": {
-    "btc": 0.00741524,
-    "eth": 0.23956426,
-    "usd": 347.32
+    "btc": 0.00741246,
+    "eth": 0.23941472,
+    "usd": 346.34
    },
    "converted_volume": {
-    "btc": 0.35347102,
-    "eth": 11.419588,
-    "usd": 16556.25
+    "btc": 0.35980414,
+    "eth": 11.621306,
+    "usd": 16811.39
    },
-   "bid_ask_spread_percentage": 0.60879,
-   "timestamp": "2026-12-11T12:32:58+00:00",
-   "last_traded_at": "2026-12-11T12:32:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.608703,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-coinbase-tokenized-stocks",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2313215.888164015
+   "coin_mcap_usd": 2305701.746709108
   },
   {
    "base": "TSLA",
@@ -1857,28 +1857,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22298/small/logo.png?1783393553"
    },
    "last": 347.89,
-   "volume": 46.515,
+   "volume": 45.342,
    "converted_last": {
-    "btc": 0.00742396,
-    "eth": 0.24000039,
+    "btc": 0.00745127,
+    "eth": 0.24053444,
     "usd": 347.96
    },
    "converted_volume": {
-    "btc": 0.34532533,
-    "eth": 11.163618,
-    "usd": 16185.14
+    "btc": 0.33785548,
+    "eth": 10.906313,
+    "usd": 15777.08
    },
-   "bid_ask_spread_percentage": 0.01151,
-   "timestamp": "2026-12-11T11:36:42+00:00",
-   "last_traded_at": "2026-12-11T11:36:42+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.018661,
+   "timestamp": "2026-12-11T13:00:45+00:00",
+   "last_traded_at": "2026-12-11T13:00:45+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://robinhoodchain.lighter.xyz/trade",
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAX",
@@ -1889,29 +1889,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 347.53,
-   "volume": 37.023,
+   "last": 346.67,
+   "volume": 36.771,
    "converted_last": {
-    "btc": 0.00741572,
-    "eth": 0.23957968,
-    "usd": 347.35
+    "btc": 0.00741538,
+    "eth": 0.23950903,
+    "usd": 346.47
    },
    "converted_volume": {
-    "btc": 0.27455223,
-    "eth": 8.869959,
-    "usd": 12859.77
+    "btc": 0.27267076,
+    "eth": 8.806987,
+    "usd": 12740.19
    },
-   "bid_ask_spread_percentage": 0.358958,
-   "timestamp": "2026-12-11T12:32:57+00:00",
-   "last_traded_at": "2026-12-11T12:32:57+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.3422,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/tslax_usdt",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1925,26 +1925,26 @@
    "last": 341.663654522,
    "volume": 36.0996389448,
    "converted_last": {
-    "btc": 0.00729109,
-    "eth": 0.235705,
+    "btc": 0.00731791,
+    "eth": 0.23622948,
     "usd": 341.73
    },
    "converted_volume": {
-    "btc": 0.26320559,
-    "eth": 8.508865,
-    "usd": 12336.25
+    "btc": 0.26417395,
+    "eth": 8.527799,
+    "usd": 12336.32
    },
    "bid_ask_spread_percentage": 0.81258,
    "timestamp": "2026-12-11T10:15:17+00:00",
    "last_traded_at": "2026-12-11T10:15:17+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -1958,26 +1958,26 @@
    "last": 349.0916495397,
    "volume": 35.22637304,
    "converted_last": {
-    "btc": 0.0074496,
-    "eth": 0.24082938,
+    "btc": 0.00747701,
+    "eth": 0.24136527,
     "usd": 349.16
    },
    "converted_volume": {
-    "btc": 0.26242237,
-    "eth": 8.483546,
-    "usd": 12299.54
+    "btc": 0.26338785,
+    "eth": 8.502423,
+    "usd": 12299.61
    },
    "bid_ask_spread_percentage": 0.606868,
    "timestamp": "2026-12-11T12:02:35+00:00",
    "last_traded_at": "2026-12-11T12:02:35+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0XB2000000000000000000001E800A7F5189430CD0",
@@ -1988,29 +1988,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
    },
-   "last": 347.3698197387,
-   "volume": 34.44184971,
+   "last": 346.6784123236,
+   "volume": 34.55526233,
    "converted_last": {
-    "btc": 0.0074123,
-    "eth": 0.23946926,
-    "usd": 347.19
+    "btc": 0.00741556,
+    "eth": 0.23951484,
+    "usd": 346.48
    },
    "converted_volume": {
-    "btc": 0.25529342,
-    "eth": 8.247764,
-    "usd": 11957.7
+    "btc": 0.25624645,
+    "eth": 8.276498,
+    "usd": 11972.79
    },
-   "bid_ask_spread_percentage": 0.613444,
-   "timestamp": "2026-12-11T12:32:17+00:00",
-   "last_traded_at": "2026-12-11T12:32:17+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.613423,
+   "timestamp": "2026-12-11T12:59:24+00:00",
+   "last_traded_at": "2026-12-11T12:59:24+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-coinbase-tokenized-stocks",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2313215.888164015
+   "coin_mcap_usd": 2305701.746709108
   },
   {
    "base": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
@@ -2024,26 +2024,26 @@
    "last": 340.2715517012,
    "volume": 33.3165425481,
    "converted_last": {
-    "btc": 0.00726084,
-    "eth": 0.23457586,
-    "usd": 340.09
+    "btc": 0.00727851,
+    "eth": 0.23508844,
+    "usd": 340.08
    },
    "converted_volume": {
-    "btc": 0.241906,
-    "eth": 7.815257,
-    "usd": 11330.65
+    "btc": 0.2424948,
+    "eth": 7.832334,
+    "usd": 11330.26
    },
    "bid_ask_spread_percentage": 0.602767,
    "timestamp": "2026-12-11T09:01:45+00:00",
    "last_traded_at": "2026-12-11T09:01:45+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -2055,28 +2055,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22377/small/data.?1791429350"
    },
    "last": 343.3922885337,
-   "volume": 31.87347072,
+   "volume": 31.5835112,
    "converted_last": {
-    "btc": 0.00732743,
-    "eth": 0.23672723,
-    "usd": 343.21
+    "btc": 0.00734526,
+    "eth": 0.23724451,
+    "usd": 343.2
    },
    "converted_volume": {
-    "btc": 0.23355059,
-    "eth": 7.545319,
-    "usd": 10939.29
+    "btc": 0.23198922,
+    "eth": 7.493015,
+    "usd": 10839.4
    },
    "bid_ask_spread_percentage": 0.674604,
-   "timestamp": "2026-12-11T11:37:37+00:00",
-   "last_traded_at": "2026-12-11T11:37:37+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T12:38:51+00:00",
+   "last_traded_at": "2026-12-11T12:38:51+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2087,29 +2087,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 347.7458359327,
-   "volume": 24.5852141124,
+   "last": 346.429668357,
+   "volume": 24.3315307019,
    "converted_last": {
-    "btc": 0.00742088,
-    "eth": 0.23990094,
-    "usd": 347.81
+    "btc": 0.00741999,
+    "eth": 0.23952475,
+    "usd": 346.5
    },
    "converted_volume": {
-    "btc": 0.18244392,
-    "eth": 5.898016,
-    "usd": 8551.01
+    "btc": 0.18053976,
+    "eth": 5.828004,
+    "usd": 8430.8
    },
-   "bid_ask_spread_percentage": 0.611547,
-   "timestamp": "2026-12-11T12:29:02+00:00",
-   "last_traded_at": "2026-12-11T12:29:02+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.611559,
+   "timestamp": "2026-12-11T13:02:09+00:00",
+   "last_traded_at": "2026-12-11T13:02:09+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLA",
@@ -2120,28 +2120,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22326/small/dinari-d-green_with_margin.png?1785210247"
    },
-   "last": 347.2115,
+   "last": 346.45,
    "volume": 20.980709388,
    "converted_last": {
-    "btc": 0.00742785,
-    "eth": 0.2396146,
-    "usd": 347.4
+    "btc": 0.0074408,
+    "eth": 0.23962795,
+    "usd": 346.65
    },
    "converted_volume": {
-    "btc": 0.15584157,
-    "eth": 5.027284,
-    "usd": 7288.62
+    "btc": 0.1561133,
+    "eth": 5.027564,
+    "usd": 7272.88
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-11T12:32:58+00:00",
-   "last_traded_at": "2026-12-11T12:32:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:02:50+00:00",
+   "last_traded_at": "2026-12-11T13:02:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://dinari.com/transparency",
    "token_info_url": null,
    "coin_id": "tesla-dinari-tokenized-stock",
-   "coin_mcap_usd": 221626.91333684468
+   "coin_mcap_usd": 220999.10799621252
   },
   {
    "base": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
@@ -2155,26 +2155,26 @@
    "last": 0.2361076757,
    "volume": 19.7580809841,
    "converted_last": {
-    "btc": 0.00740732,
-    "eth": 0.23946249,
-    "usd": 347.18
+    "btc": 0.00741608,
+    "eth": 0.23939849,
+    "usd": 346.31
    },
    "converted_volume": {
-    "btc": 0.14635438,
-    "eth": 4.731319,
-    "usd": 6859.52
+    "btc": 0.14652752,
+    "eth": 4.730055,
+    "usd": 6842.5
    },
    "bid_ask_spread_percentage": 0.621322,
    "timestamp": "2026-12-11T10:03:53+00:00",
    "last_traded_at": "2026-12-11T10:03:53+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "weth",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -2188,26 +2188,26 @@
    "last": 0.9992690670000001,
    "volume": 18.345165,
    "converted_last": {
-    "btc": 0.00742746,
-    "eth": 0.23943901,
-    "usd": 347.14
+    "btc": 0.00743746,
+    "eth": 0.23932706,
+    "usd": 346.21
    },
    "converted_volume": {
-    "btc": 0.13625794,
-    "eth": 4.392548,
-    "usd": 6368.37
+    "btc": 0.13644148,
+    "eth": 4.390494,
+    "usd": 6351.29
    },
    "bid_ask_spread_percentage": 0.02,
    "timestamp": "2026-12-11T11:56:04+00:00",
    "last_traded_at": "2026-12-11T11:56:04+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.manifest.trade/market/GzwrVrjR5TLMhZSHR96eqTMWbuqpy4Xtkop27SYfdLbj",
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "tesla-xstock",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
@@ -2221,26 +2221,26 @@
    "last": 348.9099647524,
    "volume": 11.2611905197,
    "converted_last": {
-    "btc": 0.00744517,
-    "eth": 0.240531,
-    "usd": 348.72
+    "btc": 0.00746329,
+    "eth": 0.24105659,
+    "usd": 348.71
    },
    "converted_volume": {
-    "btc": 0.08384144,
-    "eth": 2.708665,
-    "usd": 3927.05
+    "btc": 0.08404552,
+    "eth": 2.714584,
+    "usd": 3926.92
    },
    "bid_ask_spread_percentage": 0.620683,
    "timestamp": "2026-12-11T11:56:06+00:00",
    "last_traded_at": "2026-12-11T11:56:06+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0XF6B1117EC07684D3958CAD8BEB1B302BFD21103F",
@@ -2254,26 +2254,26 @@
    "last": 340.3773954173,
    "volume": 11.5297108396,
    "converted_last": {
-    "btc": 0.0072631,
-    "eth": 0.23464883,
-    "usd": 340.2
+    "btc": 0.00728077,
+    "eth": 0.23516157,
+    "usd": 340.18
    },
    "converted_volume": {
-    "btc": 0.0837414,
-    "eth": 2.705433,
-    "usd": 3922.37
+    "btc": 0.08394522,
+    "eth": 2.711345,
+    "usd": 3922.23
    },
    "bid_ask_spread_percentage": 0.602832,
    "timestamp": "2026-12-11T11:22:38+00:00",
    "last_traded_at": "2026-12-11T11:22:38+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2288,12 +2288,12 @@
    "volume": 10.2367706764,
    "converted_last": {
     "btc": 0.00748054,
-    "eth": 0.24241264,
+    "eth": 0.24295067,
     "usd": 351.45
    },
    "converted_volume": {
     "btc": 0.07657659,
-    "eth": 2.481523,
+    "eth": 2.48703,
     "usd": 3597.74
    },
    "bid_ask_spread_percentage": 1.194677,
@@ -2306,7 +2306,7 @@
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X43680ABF18CF54898BE84C6EF78237CFBD441883",
@@ -2320,26 +2320,26 @@
    "last": 348.4295408796,
    "volume": 8.2373131943,
    "converted_last": {
-    "btc": 0.00743752,
-    "eth": 0.23973088,
-    "usd": 347.56
+    "btc": 0.00744221,
+    "eth": 0.2395635,
+    "usd": 346.55
    },
    "converted_volume": {
-    "btc": 0.06126521,
-    "eth": 1.974738,
-    "usd": 2863.0
+    "btc": 0.06130382,
+    "eth": 1.97336,
+    "usd": 2854.66
    },
    "bid_ask_spread_percentage": 0.606787,
    "timestamp": "2026-12-11T11:56:04+00:00",
    "last_traded_at": "2026-12-11T11:56:04+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-tesla-xstock",
    "target_coin_id": "mantle-bridged-usdc-mantle",
-   "coin_mcap_usd": 1997902.63482592
+   "coin_mcap_usd": 1985257.0565931753
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2350,29 +2350,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 2.5002185447,
-   "volume": 7.777709256,
+   "last": 2.4978933409,
+   "volume": 7.7677357619,
    "converted_last": {
-    "btc": 0.0073934,
-    "eth": 0.23901246,
-    "usd": 346.52
+    "btc": 0.0074087,
+    "eth": 0.23916019,
+    "usd": 345.97
    },
    "converted_volume": {
-    "btc": 0.05750369,
-    "eth": 1.858969,
-    "usd": 2695.16
+    "btc": 0.05754881,
+    "eth": 1.857733,
+    "usd": 2687.4
    },
-   "bid_ask_spread_percentage": 0.623099,
-   "timestamp": "2026-12-11T11:21:54+00:00",
-   "last_traded_at": "2026-12-11T11:21:54+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.623144,
+   "timestamp": "2026-12-11T12:56:03+00:00",
+   "last_traded_at": "2026-12-11T12:56:03+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spacex-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "WTSLAX",
@@ -2386,26 +2386,26 @@
    "last": 348.65,
    "volume": 6.961,
    "converted_last": {
-    "btc": 0.00743752,
-    "eth": 0.23973088,
-    "usd": 347.56
+    "btc": 0.00744221,
+    "eth": 0.2395635,
+    "usd": 346.55
    },
    "converted_volume": {
-    "btc": 0.0517726,
-    "eth": 1.668767,
-    "usd": 2419.4
+    "btc": 0.05180523,
+    "eth": 1.667602,
+    "usd": 2412.35
    },
-   "bid_ask_spread_percentage": 0.186717,
+   "bid_ask_spread_percentage": 0.172896,
    "timestamp": "2026-12-11T11:41:33+00:00",
    "last_traded_at": "2026-12-11T11:41:33+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://app.nado.xyz/spot?market=wTSLAx/USDT0",
    "token_info_url": null,
    "coin_id": "wrapped-tesla-xstock",
    "target_coin_id": "usdt0",
-   "coin_mcap_usd": 1997902.63482592
+   "coin_mcap_usd": 1985257.0565931753
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -2416,29 +2416,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/691/small/orca.png?1706864640"
    },
-   "last": 6.1508718333,
-   "volume": 6.12410489,
+   "last": 6.1603889299,
+   "volume": 6.2391318,
    "converted_last": {
-    "btc": 0.00743289,
-    "eth": 0.23961415,
-    "usd": 347.4
+    "btc": 0.0074429,
+    "eth": 0.23950212,
+    "usd": 346.46
    },
    "converted_volume": {
-    "btc": 0.0455198,
-    "eth": 1.467422,
-    "usd": 2127.49
+    "btc": 0.04643725,
+    "eth": 1.494285,
+    "usd": 2161.63
    },
-   "bid_ask_spread_percentage": 0.723294,
-   "timestamp": "2026-12-11T09:41:40+00:00",
-   "last_traded_at": "2026-12-11T09:41:40+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.724482,
+   "timestamp": "2026-12-11T12:48:29+00:00",
+   "last_traded_at": "2026-12-11T12:48:29+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0XC3FDBE3A68EE5DE461D30415A8165CF9AEFE1171",
@@ -2452,26 +2452,26 @@
    "last": 351.0688969804,
    "volume": 6.0613638479,
    "converted_last": {
-    "btc": 0.00746257,
-    "eth": 0.24053825,
+    "btc": 0.00748912,
+    "eth": 0.24107349,
     "usd": 348.74
    },
    "converted_volume": {
-    "btc": 0.04523336,
-    "eth": 1.45799,
-    "usd": 2113.81
+    "btc": 0.04539428,
+    "eth": 1.461234,
+    "usd": 2113.82
    },
    "bid_ask_spread_percentage": 0.651307,
    "timestamp": "2026-12-11T11:59:12+00:00",
    "last_traded_at": "2026-12-11T11:59:12+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-tesla-xstock",
    "target_coin_id": "hyb-derwa",
-   "coin_mcap_usd": 1997902.63482592
+   "coin_mcap_usd": 1985257.0565931753
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2485,26 +2485,26 @@
    "last": 348.1793029458,
    "volume": 4.4493825405,
    "converted_last": {
-    "btc": 0.00743013,
-    "eth": 0.24019997,
-    "usd": 348.24
+    "btc": 0.00745747,
+    "eth": 0.24073447,
+    "usd": 348.25
    },
    "converted_volume": {
-    "btc": 0.03305949,
-    "eth": 1.068742,
-    "usd": 1549.47
+    "btc": 0.03318112,
+    "eth": 1.07112,
+    "usd": 1549.48
    },
    "bid_ask_spread_percentage": 0.912838,
    "timestamp": "2026-12-11T12:14:46+00:00",
    "last_traded_at": "2026-12-11T12:14:46+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAX",
@@ -2515,29 +2515,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/21997/small/xbo.com.png?1752632853"
    },
-   "last": 347.28,
-   "volume": 4.281,
+   "last": 347.4,
+   "volume": 4.447,
    "converted_last": {
-    "btc": 0.00741039,
-    "eth": 0.23940734,
-    "usd": 347.1
+    "btc": 0.00743099,
+    "eth": 0.24001338,
+    "usd": 347.2
    },
    "converted_volume": {
-    "btc": 0.03172386,
-    "eth": 1.024903,
-    "usd": 1485.92
+    "btc": 0.03304561,
+    "eth": 1.067339,
+    "usd": 1544.01
    },
-   "bid_ask_spread_percentage": 0.037394,
-   "timestamp": "2026-12-11T11:52:26+00:00",
-   "last_traded_at": "2026-12-11T11:52:26+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.083658,
+   "timestamp": "2026-12-11T12:45:07+00:00",
+   "last_traded_at": "2026-12-11T12:45:07+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xbo.com/platform/spot/TSLAX-USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0XB2000000000000000000001E800A7F5189430CD0",
@@ -2552,12 +2552,12 @@
    "volume": 2.50637895,
    "converted_last": {
     "btc": 0.00774416,
-    "eth": 0.25375032,
+    "eth": 0.25431352,
     "usd": 367.89
    },
    "converted_volume": {
     "btc": 0.0194098,
-    "eth": 0.63599446,
+    "eth": 0.63740604,
     "usd": 922.07
    },
    "bid_ask_spread_percentage": 1.052845,
@@ -2570,7 +2570,7 @@
    "token_info_url": null,
    "coin_id": "tesla-coinbase-tokenized-stocks",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2313215.888164015
+   "coin_mcap_usd": 2305701.746709108
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2584,26 +2584,26 @@
    "last": 0.4872739092626682,
    "volume": 1.7584557368,
    "converted_last": {
-    "btc": 0.0073333,
-    "eth": 0.23706954,
-    "usd": 343.71
+    "btc": 0.00734628,
+    "eth": 0.23714539,
+    "usd": 343.05
    },
    "converted_volume": {
-    "btc": 0.01289528,
-    "eth": 0.41687629,
-    "usd": 604.39
+    "btc": 0.01291812,
+    "eth": 0.41700967,
+    "usd": 603.25
    },
    "bid_ask_spread_percentage": 0.655265,
    "timestamp": "2026-12-11T08:58:36+00:00",
    "last_traded_at": "2026-12-11T08:58:36+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": true,
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2614,29 +2614,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
-   "last": 0.2383698471,
-   "volume": 1.6559902947,
+   "last": 0.238649455,
+   "volume": 1.6300741471,
    "converted_last": {
-    "btc": 0.00738012,
-    "eth": 0.23858313,
-    "usd": 345.9
+    "btc": 0.00740432,
+    "eth": 0.2390189,
+    "usd": 345.76
    },
    "converted_volume": {
-    "btc": 0.0122214,
-    "eth": 0.39509134,
-    "usd": 572.81
+    "btc": 0.01206959,
+    "eth": 0.38961853,
+    "usd": 563.62
    },
-   "bid_ask_spread_percentage": 0.893129,
-   "timestamp": "2026-12-11T12:27:36+00:00",
-   "last_traded_at": "2026-12-11T12:27:36+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.894114,
+   "timestamp": "2026-12-11T13:02:08+00:00",
+   "last_traded_at": "2026-12-11T13:02:08+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "ethereum",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2650,26 +2650,26 @@
    "last": 2.5031181094,
    "volume": 1.4135074517,
    "converted_last": {
-    "btc": 0.00740197,
-    "eth": 0.23928965,
-    "usd": 346.92
+    "btc": 0.0074242,
+    "eth": 0.23966044,
+    "usd": 346.69
    },
    "converted_volume": {
-    "btc": 0.01046274,
-    "eth": 0.3382377,
-    "usd": 490.38
+    "btc": 0.01049416,
+    "eth": 0.33876181,
+    "usd": 490.05
    },
    "bid_ask_spread_percentage": 0.828087,
    "timestamp": "2026-12-11T11:22:35+00:00",
    "last_traded_at": "2026-12-11T11:22:35+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spacex-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2684,12 +2684,12 @@
    "volume": 1.1738716557,
    "converted_last": {
     "btc": 0.00758695,
-    "eth": 0.24632979,
+    "eth": 0.24687652,
     "usd": 357.13
    },
    "converted_volume": {
     "btc": 0.00890611,
-    "eth": 0.28915956,
+    "eth": 0.28980135,
     "usd": 419.23
    },
    "bid_ask_spread_percentage": 1.096467,
@@ -2702,7 +2702,7 @@
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -2716,26 +2716,26 @@
    "last": 1.0003365176,
    "volume": 1.100745,
    "converted_last": {
-    "btc": 0.00743539,
-    "eth": 0.23969478,
-    "usd": 347.51
+    "btc": 0.00744541,
+    "eth": 0.23958272,
+    "usd": 346.58
    },
    "converted_volume": {
-    "btc": 0.00818447,
-    "eth": 0.26384284,
-    "usd": 382.52
+    "btc": 0.0081955,
+    "eth": 0.26371948,
+    "usd": 381.5
    },
    "bid_ask_spread_percentage": 0.931666,
    "timestamp": "2026-12-11T10:12:17+00:00",
    "last_traded_at": "2026-12-11T10:12:17+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "tesla-xstock",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "0X883DAD2AA97175C0D1569E1DE61204AC47B2B8FB",
@@ -2746,29 +2746,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22159/small/open-uri20251125-23-9tle7t.?1764055060"
    },
-   "last": 345.5198850024,
-   "volume": 1.00935003,
+   "last": 345.3154875717,
+   "volume": 1.00935006,
    "converted_last": {
-    "btc": 0.00737283,
-    "eth": 0.23819395,
-    "usd": 345.34
+    "btc": 0.0073864,
+    "eth": 0.23857322,
+    "usd": 345.12
    },
    "converted_volume": {
-    "btc": 0.00744176,
-    "eth": 0.24042107,
-    "usd": 348.57
+    "btc": 0.00745546,
+    "eth": 0.24080389,
+    "usd": 348.35
    },
-   "bid_ask_spread_percentage": 0.922642,
-   "timestamp": "2026-12-11T11:49:15+00:00",
-   "last_traded_at": "2026-12-11T11:49:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.922436,
+   "timestamp": "2026-12-11T12:48:30+00:00",
+   "last_traded_at": "2026-12-11T12:48:30+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 4504523.203732921
+   "coin_mcap_usd": 4503004.294870096
   },
   {
    "base": "EQTSLA",
@@ -2782,26 +2782,26 @@
    "last": 347.92,
    "volume": 0.95,
    "converted_last": {
-    "btc": 0.00742404,
-    "eth": 0.23984854,
-    "usd": 347.74
+    "btc": 0.00744211,
+    "eth": 0.24037264,
+    "usd": 347.72
    },
    "converted_volume": {
-    "btc": 0.00705284,
-    "eth": 0.22785611,
-    "usd": 330.35
+    "btc": 0.00707001,
+    "eth": 0.22835401,
+    "usd": 330.34
    },
-   "bid_ask_spread_percentage": 0.244309,
+   "bid_ask_spread_percentage": 0.288193,
    "timestamp": "2026-12-11T11:43:02+00:00",
    "last_traded_at": "2026-12-11T11:43:02+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.hyperliquid.xyz/trade/EQTSLA/USDC",
    "token_info_url": null,
    "coin_id": "tesla-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 4504523.203732921
+   "coin_mcap_usd": 4503004.294870096
   },
   {
    "base": "TSLAX",
@@ -2812,29 +2812,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1036/small/VALR.png?1720089142"
    },
-   "last": 345.0,
-   "volume": 0.709,
+   "last": 348.32,
+   "volume": 0.79,
    "converted_last": {
-    "btc": 0.00736173,
-    "eth": 0.23783555,
-    "usd": 344.82
+    "btc": 0.00745067,
+    "eth": 0.24064899,
+    "usd": 348.12
    },
    "converted_volume": {
-    "btc": 0.00521947,
-    "eth": 0.16862541,
-    "usd": 244.48
+    "btc": 0.00588603,
+    "eth": 0.1901127,
+    "usd": 275.02
    },
-   "bid_ask_spread_percentage": 0.487315,
-   "timestamp": "2026-12-11T12:03:15+00:00",
-   "last_traded_at": "2026-12-11T12:03:15+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.495149,
+   "timestamp": "2026-12-11T12:36:44+00:00",
+   "last_traded_at": "2026-12-11T12:36:44+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://www.valr.com/exchange/TSLAX/USDT",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X5B1910EAAD6450E50F816082AA078C41F10C292F",
@@ -2846,28 +2846,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
    "last": 0.68877965,
-   "volume": 0.6511534873,
+   "volume": 0.5886872661,
    "converted_last": {
-    "btc": 0.00649037,
-    "eth": 0.20926129,
-    "usd": 303.39
+    "btc": 0.00649588,
+    "eth": 0.20907888,
+    "usd": 302.45
    },
    "converted_volume": {
-    "btc": 0.00422623,
-    "eth": 0.13626122,
-    "usd": 197.55
+    "btc": 0.00382404,
+    "eth": 0.12308207,
+    "usd": 178.05
    },
    "bid_ask_spread_percentage": 13.652086,
-   "timestamp": "2026-12-11T12:03:59+00:00",
-   "last_traded_at": "2026-12-11T12:03:59+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T12:38:52+00:00",
+   "last_traded_at": "2026-12-11T12:38:52+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-bstocks-tokenized-stock",
    "target_coin_id": "wbnb",
-   "coin_mcap_usd": 17539286.64407392
+   "coin_mcap_usd": 17482994.35018665
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -2882,12 +2882,12 @@
    "volume": 0.3375975842,
    "converted_last": {
     "btc": 0.00713676,
-    "eth": 0.24803494,
+    "eth": 0.24858545,
     "usd": 359.6
    },
    "converted_volume": {
     "btc": 0.00240935,
-    "eth": 0.083736,
+    "eth": 0.08392185,
     "usd": 121.4
    },
    "bid_ask_spread_percentage": 0.964216,
@@ -2900,7 +2900,7 @@
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAQBBV4CNCNZWFEB7LMYDAYEINMJTVE7DYKLPDK4S",
@@ -2915,12 +2915,12 @@
    "volume": 0.247939,
    "converted_last": {
     "btc": 0.00774191,
-    "eth": 0.25289202,
+    "eth": 0.25345331,
     "usd": 366.65
    },
    "converted_volume": {
     "btc": 0.00191952,
-    "eth": 0.0627018,
+    "eth": 0.06284096,
     "usd": 90.91
    },
    "bid_ask_spread_percentage": 0.633612,
@@ -2933,7 +2933,7 @@
    "token_info_url": null,
    "coin_id": "tesla-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1074504.9085505088
+   "coin_mcap_usd": 1072064.3914780265
   },
   {
    "base": "0XB197F36C25BA9B66960688882A4DC595C6B04309",
@@ -2948,12 +2948,12 @@
    "volume": 0.1967341953,
    "converted_last": {
     "btc": 0.00763458,
-    "eth": 0.25082735,
+    "eth": 0.25138406,
     "usd": 363.65
    },
    "converted_volume": {
     "btc": 0.00150198,
-    "eth": 0.04934632,
+    "eth": 0.04945584,
     "usd": 71.54
    },
    "bid_ask_spread_percentage": 0.611344,
@@ -2966,7 +2966,7 @@
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "tesla-robinhood-tokenized-stock",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "0X2494B603319D4D9F9715C9F4496D9E0364B59D93",
@@ -2978,28 +2978,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/687/small/pancakeswap.jpeg?1706864634"
    },
    "last": 7319.6791035947,
-   "volume": 0.1206698735,
+   "volume": 0.1088465213,
    "converted_last": {
-    "btc": 0.00705295,
-    "eth": 0.22733509,
-    "usd": 329.59
+    "btc": 0.00702969,
+    "eth": 0.22693741,
+    "usd": 328.29
    },
    "converted_volume": {
-    "btc": 0.00085108,
-    "eth": 0.0274325,
-    "usd": 39.77
+    "btc": 0.00076516,
+    "eth": 0.02470135,
+    "usd": 35.73
    },
    "bid_ask_spread_percentage": 0.754851,
-   "timestamp": "2026-12-11T08:51:34+00:00",
-   "last_traded_at": "2026-12-11T08:51:34+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T12:52:24+00:00",
+   "last_traded_at": "2026-12-11T12:52:24+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-ondo-tokenized-stock",
    "target_coin_id": "asx-capital",
-   "coin_mcap_usd": 24358275.0183074
+   "coin_mcap_usd": 24294243.863246858
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -3011,28 +3011,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
    "last": 341.8906260585,
-   "volume": 0.1032972,
+   "volume": 0.10329586,
    "converted_last": {
-    "btc": 0.00729539,
-    "eth": 0.23569202,
-    "usd": 341.71
+    "btc": 0.00731314,
+    "eth": 0.23620704,
+    "usd": 341.7
    },
    "converted_volume": {
-    "btc": 0.00075359,
-    "eth": 0.02434633,
+    "btc": 0.00075542,
+    "eth": 0.02439921,
     "usd": 35.3
    },
    "bid_ask_spread_percentage": 0.686529,
-   "timestamp": "2026-12-11T12:04:35+00:00",
-   "last_traded_at": "2026-12-11T12:04:35+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "timestamp": "2026-12-11T13:02:49+00:00",
+   "last_traded_at": "2026-12-11T13:02:49+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -3046,26 +3046,26 @@
    "last": 348.5666213769,
    "volume": 0.09529887581,
    "converted_last": {
-    "btc": 0.0074384,
-    "eth": 0.24046718,
+    "btc": 0.00746576,
+    "eth": 0.24100226,
     "usd": 348.63
    },
    "converted_volume": {
-    "btc": 0.00070887,
-    "eth": 0.02291625,
+    "btc": 0.00071148,
+    "eth": 0.02296724,
     "usd": 33.22
    },
    "bid_ask_spread_percentage": 0.663629,
    "timestamp": "2026-12-11T11:59:54+00:00",
    "last_traded_at": "2026-12-11T11:59:54+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "TSLAX",
@@ -3076,29 +3076,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/56/small/main-icon.png?1706864277"
    },
-   "last": 348.11,
+   "last": 347.13,
    "volume": 0.051064,
    "converted_last": {
-    "btc": 0.0074281,
-    "eth": 0.23997952,
-    "usd": 347.93
+    "btc": 0.00742521,
+    "eth": 0.23982684,
+    "usd": 346.93
    },
    "converted_volume": {
-    "btc": 0.00037931,
-    "eth": 0.01225431,
-    "usd": 17.77
+    "btc": 0.00037916,
+    "eth": 0.01224652,
+    "usd": 17.72
    },
-   "bid_ask_spread_percentage": 0.465263,
-   "timestamp": "2026-12-11T12:32:56+00:00",
-   "last_traded_at": "2026-12-11T12:32:56+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "bid_ask_spread_percentage": 0.440859,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://trade.cex.io/spot/TSLAX-USDC",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "XSDOVFQEBUKXUZHWHDVWHBHGEHJGNST4MLODQSJHZOB",
@@ -3112,26 +3112,26 @@
    "last": 345.345,
    "volume": 0.04817207,
    "converted_last": {
-    "btc": 0.0073691,
-    "eth": 0.23807339,
-    "usd": 345.16
+    "btc": 0.00738703,
+    "eth": 0.23859361,
+    "usd": 345.15
    },
    "converted_volume": {
-    "btc": 0.00035498,
-    "eth": 0.01146849,
+    "btc": 0.00035585,
+    "eth": 0.01149355,
     "usd": 16.63
    },
-   "bid_ask_spread_percentage": 11.910363,
+   "bid_ask_spread_percentage": 14.463685,
    "timestamp": "2026-12-11T10:16:20+00:00",
    "last_traded_at": "2026-12-11T10:16:20+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.manifest.trade/market/ArDGEnxZJBmRMerrGsUEJFgLTnWu7tpCmcVy5ut8jbpy",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "TSLAX",
@@ -3142,28 +3142,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/56/small/main-icon.png?1706864277"
    },
-   "last": 348.28,
+   "last": 347.31,
    "volume": 0.03928,
    "converted_last": {
-    "btc": 0.00745071,
-    "eth": 0.24035199,
-    "usd": 348.47
+    "btc": 0.00745927,
+    "eth": 0.24022279,
+    "usd": 347.51
    },
    "converted_volume": {
-    "btc": 0.00029266,
-    "eth": 0.00944103,
-    "usd": 13.69
+    "btc": 0.000293,
+    "eth": 0.00943595,
+    "usd": 13.65
    },
-   "bid_ask_spread_percentage": 0.548598,
-   "timestamp": "2026-12-11T12:32:56+00:00",
-   "last_traded_at": "2026-12-11T12:32:56+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
-   "is_anomaly": false,
+   "bid_ask_spread_percentage": 0.509763,
+   "timestamp": "2026-12-11T13:02:46+00:00",
+   "last_traded_at": "2026-12-11T13:02:46+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
+   "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://trade.cex.io/spot/TSLAX-USD",
    "token_info_url": null,
    "coin_id": "tesla-xstock",
-   "coin_mcap_usd": 56369785.213938996
+   "coin_mcap_usd": 56233713.79423935
   },
   {
    "base": "0XB2000000000000000000001E800A7F5189430CD0",
@@ -3178,12 +3178,12 @@
    "volume": 0.03332982,
    "converted_last": {
     "btc": 0.00741648,
-    "eth": 0.23971501,
+    "eth": 0.24024706,
     "usd": 347.54
    },
    "converted_volume": {
     "btc": 0.00024719,
-    "eth": 0.00798966,
+    "eth": 0.00800739,
     "usd": 11.58
    },
    "bid_ask_spread_percentage": 5.529901,
@@ -3196,7 +3196,7 @@
    "token_info_url": null,
    "coin_id": "tesla-coinbase-tokenized-stocks",
    "target_coin_id": "rocket-pool-eth",
-   "coin_mcap_usd": 2313215.888164015
+   "coin_mcap_usd": 2305701.746709108
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -3210,26 +3210,26 @@
    "last": 340.54607391193287,
    "volume": 0.023922888747075828,
    "converted_last": {
-    "btc": 0.00726724,
-    "eth": 0.23493401,
+    "btc": 0.00729397,
+    "eth": 0.23545678,
     "usd": 340.61
    },
    "converted_volume": {
-    "btc": 0.00017385,
-    "eth": 0.0056203,
+    "btc": 0.00017449,
+    "eth": 0.00563281,
     "usd": 8.15
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-11T09:16:58+00:00",
    "last_traded_at": "2026-12-11T09:16:58+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0X322F0929C4625ED5BAD873C95208D54E1C003B2D",
@@ -3243,26 +3243,26 @@
    "last": 2.5478791683,
    "volume": 0.01746554743,
    "converted_last": {
-    "btc": 0.00753433,
-    "eth": 0.24356865,
-    "usd": 353.13
+    "btc": 0.00755696,
+    "eth": 0.24394607,
+    "usd": 352.89
    },
    "converted_volume": {
-    "btc": 0.00013159,
-    "eth": 0.00425406,
-    "usd": 6.17
+    "btc": 0.00013199,
+    "eth": 0.00426065,
+    "usd": 6.16
    },
    "bid_ask_spread_percentage": 0.901345,
    "timestamp": "2026-12-11T10:36:39+00:00",
    "last_traded_at": "2026-12-11T10:36:39+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tesla-robinhood-tokenized-stock",
    "target_coin_id": "spacex-robinhood-tokenized-stock",
-   "coin_mcap_usd": 4384273.540205415
+   "coin_mcap_usd": 4372695.321888044
   },
   {
    "base": "0XC3FDBE3A68EE5DE461D30415A8165CF9AEFE1171",
@@ -3276,26 +3276,26 @@
    "last": 346.8766355947,
    "volume": 0.01229208833,
    "converted_last": {
-    "btc": 0.00740233,
-    "eth": 0.2393013,
+    "btc": 0.00742957,
+    "eth": 0.23983379,
     "usd": 346.94
    },
    "converted_volume": {
-    "btc": 9.099e-05,
-    "eth": 0.00294151,
+    "btc": 9.132e-05,
+    "eth": 0.00294806,
     "usd": 4.26
    },
    "bid_ask_spread_percentage": 0.61775,
    "timestamp": "2026-12-11T11:40:49+00:00",
    "last_traded_at": "2026-12-11T11:40:49+00:00",
-   "last_fetch_at": "2026-12-11T12:32:50+00:00",
+   "last_fetch_at": "2026-12-11T13:02:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-tesla-xstock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 1997902.63482592
+   "coin_mcap_usd": 1985257.0565931753
   }
  ]
 }
