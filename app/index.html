@@ -162,7 +162,20 @@
       i.e. the cost of crossing the spread on Solana. The effective gap in bps is
       premium + 50 &times; Solana spread %. It is an estimate from the tickers feed,
       not a live quote, and not a slippage estimate &mdash; the feed carries spread %
-      but no orderbook depth, so no trade-size slippage is computed anywhere in this app.</li>
+      but no orderbook depth, so no trade-size slippage is computed from the
+      tickers feed. The slippage in section 08 comes from live Jupiter quotes instead.</li>
+      <li><strong>Slippage at size (ours, live Jupiter quotes).</strong> The exit-cost
+      section below quotes real sell-side swaps (token &rarr; USDC) from the
+      Jupiter Swap API v1, tested 12 Dec 2026 ~13:03 UTC at $1k / $10k / $100k
+      with <code>slippageBps=50</code>. The number shown is Jupiter&rsquo;s
+      <code>priceImpactPct</code> &mdash; price impact vs the route mid, before
+      fees &mdash; not a fill guarantee, and pool liquidity moves, so it is a
+      point-in-time quote, not a fixed property of the asset. This is a
+      different source from the CoinGecko tickers feed that supplies the
+      premium and spread numbers above: the feed carries spread % but no
+      orderbook depth, so no slippage can be computed from it. Gold has no
+      Solana market and is shown as N/A. Raw quotes:
+      <code>jupiter-slippage-results.json</code>.</li>
       <li><strong>Solana share.</strong> Solana DEX 24h volume divided by total 24h
       volume across all markets.</li>
       <li><strong>Spread.</strong> The volume-weighted average of
@@ -203,12 +216,42 @@
     </ul>
   </section>
 
+  <section id="slippage">
+    <p class="sec-label">08 / Exit cost at size</p>
+    <h2 id="slippage-title">A $100k exit costs 0.4&ndash;5.4% in slippage alone</h2>
+    <p class="hint">Real sell-side quotes &mdash; token &rarr; USDC on Solana, via Jupiter.
+    The spread is what it costs to cross; this is what it costs to get out at size.
+    Sorted by the $100k impact, worst first.</p>
+    <div class="slip-toggle" id="slippage-toggle" role="group" aria-label="Trade size">
+      <button type="button" class="btn slip-btn" data-size="1000">$1k</button>
+      <button type="button" class="btn slip-btn" data-size="10000">$10k</button>
+      <button type="button" class="btn slip-btn active" data-size="100000">$100k</button>
+    </div>
+    <div class="table-scroll">
+      <table id="slippage-table">
+        <thead>
+          <tr>
+            <th>Asset</th>
+            <th class="num" id="slippage-size-th">Price impact &middot; $100k</th>
+            <th>Impact at size</th>
+            <th>Worst route &mdash; quoted at $100k</th>
+          </tr>
+        </thead>
+        <tbody id="slippage-body"></tbody>
+      </table>
+    </div>
+    <p class="foot-note" id="slippage-stamp">Quoted 12 Dec 2026 ~13:03 UTC (20:03 WIB 12 Dec 2026) &middot; sell side, token &rarr; USDC, via Jupiter Swap API v1 (slippageBps=50).</p>
+    <p class="foot-note">Point-in-time quotes: pool liquidity moves, so slippage moves.
+    <code>priceImpactPct</code> is Jupiter&rsquo;s impact vs its route mid, before fees
+    &mdash; not a fill guarantee. Bars are on a fixed 0&ndash;3% scale, so sizes are
+    directly comparable: at $1k they collapse to slivers, which is the finding.
+    Gold has no Solana market, so there is no slippage to quote.</p>
+  </section>
+
   <footer>
     <p>Data: <a href="https://www.coingecko.com/en/api">CoinGecko API</a> (Pro, Analyst plan).
     Solana DEX markets are Raydium, Orca, Meteora, Whirlpool, Phoenix and Lifinity.
     Computed scores and labels are ours, not CoinGecko fields.</p>
-    <p>Refresh the data: <code>python3 collector.py</code> (needs a CoinGecko API key
-    in <code>.env</code>, see README) or <code>./refresh.sh</code>. Then reload this page.</p>
   </footer>
 </main>
 
