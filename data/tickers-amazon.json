@@ -10,29 +10,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 253.4578899624,
-   "volume": 35094.4538091,
+   "last": 253.9275519307,
+   "volume": 34285.1575248,
    "converted_last": {
-    "btc": 0.00529653,
-    "eth": 0.17218195,
-    "usd": 253.36
+    "btc": 0.00527549,
+    "eth": 0.17226672,
+    "usd": 253.83
    },
    "converted_volume": {
-    "btc": 185.879,
-    "eth": 6043,
-    "usd": 8891405
+    "btc": 180.871,
+    "eth": 5906,
+    "usd": 8702503
    },
-   "bid_ask_spread_percentage": 0.602902,
-   "timestamp": "2026-12-12T14:01:45+00:00",
-   "last_traded_at": "2026-12-12T14:01:45+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.60291,
+   "timestamp": "2026-12-12T14:32:23+00:00",
+   "last_traded_at": "2026-12-12T14:32:23+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "AMZNB",
@@ -43,29 +43,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 253.72,
-   "volume": 7663.022,
+   "last": 254.06,
+   "volume": 3677.152,
    "converted_last": {
-    "btc": 0.005302,
-    "eth": 0.17236001,
-    "usd": 253.62
+    "btc": 0.00527824,
+    "eth": 0.17235657,
+    "usd": 253.96
    },
    "converted_volume": {
-    "btc": 40.629364,
-    "eth": 1321,
-    "usd": 1943484
+    "btc": 19.408894,
+    "eth": 633.781,
+    "usd": 933848
    },
-   "bid_ask_spread_percentage": 0.011828,
-   "timestamp": "2026-12-12T14:03:00+00:00",
-   "last_traded_at": "2026-12-12T14:03:00+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.011808,
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/AMZNB_USDT",
    "token_info_url": null,
    "coin_id": "amazon-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 4973979.231003789
+   "coin_mcap_usd": 4980387.72785991
   },
   {
    "base": "AMZNX",
@@ -76,62 +76,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1645/small/blofin_logo.jpeg?1718852326"
    },
-   "last": 254.01,
-   "volume": 3685.983,
+   "last": 253.79,
+   "volume": 3649.402,
    "converted_last": {
-    "btc": 0.00530806,
-    "eth": 0.17255701,
-    "usd": 253.91
+    "btc": 0.00527263,
+    "eth": 0.1721734,
+    "usd": 253.69
    },
    "converted_volume": {
-    "btc": 19.56543,
-    "eth": 636.042,
-    "usd": 935902
+    "btc": 19.241951,
+    "eth": 628.33,
+    "usd": 925815
    },
-   "bid_ask_spread_percentage": 0.27944,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.22805,
+   "timestamp": "2026-12-12T14:33:00+00:00",
+   "last_traded_at": "2026-12-12T14:33:00+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://blofin.com/spot/AMZNX-USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
-  },
-  {
-   "base": "AMZNB",
-   "target": "USDT",
-   "market": {
-    "name": "LBank",
-    "identifier": "lbank",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
-   },
-   "last": 253.7,
-   "volume": 1902.032,
-   "converted_last": {
-    "btc": 0.00530158,
-    "eth": 0.17234642,
-    "usd": 253.6
-   },
-   "converted_volume": {
-    "btc": 10.083784,
-    "eth": 327.808,
-    "usd": 482352
-   },
-   "bid_ask_spread_percentage": 0.051236,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/amznb_usdt",
-   "token_info_url": null,
-   "coin_id": "amazon-bstocks-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 4973979.231003789
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNX",
@@ -142,62 +109,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/100/small/qcFFufEY_400x400.jpg?1706864287"
    },
-   "last": 253.99,
-   "volume": 1493.55,
+   "last": 253.92,
+   "volume": 1543.54,
    "converted_last": {
-    "btc": 0.00530765,
-    "eth": 0.17254342,
-    "usd": 253.89
+    "btc": 0.00527533,
+    "eth": 0.1722616,
+    "usd": 253.82
    },
    "converted_volume": {
-    "btc": 7.927233,
-    "eth": 257.702,
-    "usd": 379195
+    "btc": 8.142686,
+    "eth": 265.893,
+    "usd": 391781
    },
-   "bid_ask_spread_percentage": 0.452186,
-   "timestamp": "2026-12-12T14:01:42+00:00",
-   "last_traded_at": "2026-12-12T14:01:42+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.494758,
+   "timestamp": "2026-12-12T14:31:23+00:00",
+   "last_traded_at": "2026-12-12T14:31:23+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://big.one/trade/AMZNX-USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
-  },
-  {
-   "base": "AMZNON",
-   "target": "USDT",
-   "market": {
-    "name": "KCEX",
-    "identifier": "kcex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
-   },
-   "last": 253.48,
-   "volume": 1244.9,
-   "converted_last": {
-    "btc": 0.00529699,
-    "eth": 0.17219697,
-    "usd": 253.38
-   },
-   "converted_volume": {
-    "btc": 6.59422,
-    "eth": 214.368,
-    "usd": 315431
-   },
-   "bid_ask_spread_percentage": 0.134017,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/AMZNON_USDT",
-   "token_info_url": null,
-   "coin_id": "amazon-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZN",
@@ -208,29 +142,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
    },
-   "last": 253.96,
-   "volume": 1206.624198,
+   "last": 253.93,
+   "volume": 1205.320195,
    "converted_last": {
-    "btc": 0.00530702,
-    "eth": 0.17252304,
-    "usd": 253.86
+    "btc": 0.00527554,
+    "eth": 0.17226838,
+    "usd": 253.83
    },
    "converted_volume": {
-    "btc": 6.403577,
-    "eth": 208.17,
-    "usd": 306312
+    "btc": 6.358715,
+    "eth": 207.639,
+    "usd": 305946
    },
-   "bid_ask_spread_percentage": 0.322682,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.337944,
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://poloniex.com/trade/AMZN_USDT/?type=spot",
    "token_info_url": null,
    "coin_id": "amazon-bstocks-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 4973979.231003789
+   "coin_mcap_usd": 4980387.72785991
+  },
+  {
+   "base": "AMZNON",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
+   },
+   "last": 253.85,
+   "volume": 1141.82,
+   "converted_last": {
+    "btc": 0.00527388,
+    "eth": 0.17221411,
+    "usd": 253.75
+   },
+   "converted_volume": {
+    "btc": 6.021819,
+    "eth": 196.638,
+    "usd": 289736
+   },
+   "bid_ask_spread_percentage": 0.188887,
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/AMZNON_USDT",
+   "token_info_url": null,
+   "coin_id": "amazon-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 9325925.026655013
+  },
+  {
+   "base": "AMZNB",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
+   },
+   "last": 254.03,
+   "volume": 1041.89,
+   "converted_last": {
+    "btc": 0.00527762,
+    "eth": 0.17233622,
+    "usd": 253.93
+   },
+   "converted_volume": {
+    "btc": 5.498697,
+    "eth": 179.555,
+    "usd": 264567
+   },
+   "bid_ask_spread_percentage": 0.011808,
+   "timestamp": "2026-12-12T14:32:57+00:00",
+   "last_traded_at": "2026-12-12T14:32:57+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/amznb_usdt",
+   "token_info_url": null,
+   "coin_id": "amazon-bstocks-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 4980387.72785991
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -241,62 +241,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
    },
-   "last": 253.9685943634,
-   "volume": 668.8341060036,
+   "last": 253.9755906002,
+   "volume": 669.1979381516,
    "converted_last": {
-    "btc": 0.0053055,
-    "eth": 0.17261472,
-    "usd": 253.99
+    "btc": 0.00527757,
+    "eth": 0.1723832,
+    "usd": 254.0
    },
    "converted_volume": {
-    "btc": 3.548501,
-    "eth": 115.451,
-    "usd": 169879
+    "btc": 3.531736,
+    "eth": 115.358,
+    "usd": 169975
    },
    "bid_ask_spread_percentage": 0.603369,
-   "timestamp": "2026-12-12T13:52:04+00:00",
-   "last_traded_at": "2026-12-12T13:52:04+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:32:25+00:00",
+   "last_traded_at": "2026-12-12T14:32:25+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
-  },
-  {
-   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
-   "target": "0X117CC2133C37B721F49DE2A7A74833232B3B4C0C",
-   "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
-   },
-   "last": 0.35723613005138966,
-   "volume": 637.62551702,
-   "converted_last": {
-    "btc": 0.0052964,
-    "eth": 0.17231845,
-    "usd": 253.56
-   },
-   "converted_volume": {
-    "btc": 3.377117,
-    "eth": 109.875,
-    "usd": 161675
-   },
-   "bid_ask_spread_percentage": 0.604778,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-robinhood-tokenized-stock",
-   "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "AMZNON",
@@ -307,29 +274,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 253.7,
-   "volume": 610.167,
+   "last": 254.22,
+   "volume": 610.259,
    "converted_last": {
-    "btc": 0.00530158,
-    "eth": 0.17234642,
-    "usd": 253.6
+    "btc": 0.00528156,
+    "eth": 0.17246512,
+    "usd": 254.12
    },
    "converted_volume": {
-    "btc": 3.234852,
-    "eth": 105.16,
-    "usd": 154737
+    "btc": 3.223122,
+    "eth": 105.248,
+    "usd": 155079
    },
-   "bid_ask_spread_percentage": 0.184952,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.176852,
+   "timestamp": "2026-12-12T14:32:57+00:00",
+   "last_traded_at": "2026-12-12T14:32:57+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/AMZNON_USDT",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
+  },
+  {
+   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
+   "target": "0X117CC2133C37B721F49DE2A7A74833232B3B4C0C",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 0.3571481902306613,
+   "volume": 607.0706010471,
+   "converted_last": {
+    "btc": 0.00527164,
+    "eth": 0.17218973,
+    "usd": 253.71
+   },
+   "converted_volume": {
+    "btc": 3.200259,
+    "eth": 104.531,
+    "usd": 154022
+   },
+   "bid_ask_spread_percentage": 0.60477,
+   "timestamp": "2026-12-12T14:29:15+00:00",
+   "last_traded_at": "2026-12-12T14:29:15+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-robinhood-tokenized-stock",
+   "target_coin_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "AMZNON",
@@ -341,61 +341,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
    "last": 253.45,
-   "volume": 589.301,
+   "volume": 517.866,
    "converted_last": {
-    "btc": 0.00529636,
-    "eth": 0.17217659,
+    "btc": 0.00526557,
+    "eth": 0.17194274,
     "usd": 253.35
    },
    "converted_volume": {
-    "btc": 3.121151,
-    "eth": 101.464,
-    "usd": 149299
+    "btc": 2.726858,
+    "eth": 89.043,
+    "usd": 131201
    },
-   "bid_ask_spread_percentage": 0.134017,
-   "timestamp": "2026-12-12T13:45:36+00:00",
-   "last_traded_at": "2026-12-12T13:45:36+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.188887,
+   "timestamp": "2026-12-12T14:31:55+00:00",
+   "last_traded_at": "2026-12-12T14:31:55+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/AMZNON_USDT",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
-  },
-  {
-   "base": "AMZNX",
-   "target": "USDT",
-   "market": {
-    "name": "Biconomy.com",
-    "identifier": "biconomy",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
-   },
-   "last": 253.72,
-   "volume": 490.08,
-   "converted_last": {
-    "btc": 0.005302,
-    "eth": 0.17236001,
-    "usd": 253.62
-   },
-   "converted_volume": {
-    "btc": 2.598406,
-    "eth": 84.47,
-    "usd": 124293
-   },
-   "bid_ask_spread_percentage": 0.086672,
-   "timestamp": "2026-12-12T14:03:00+00:00",
-   "last_traded_at": "2026-12-12T14:03:00+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange?coin=AMZNX_USDT",
-   "token_info_url": null,
-   "coin_id": "amazon-xstock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9325925.026655013
   },
   {
    "base": "AMZNX",
@@ -409,58 +376,58 @@
    "last": 253.57,
    "volume": 470.279107,
    "converted_last": {
-    "btc": 0.00529639,
-    "eth": 0.1723961,
+    "btc": 0.00527413,
+    "eth": 0.17216029,
     "usd": 253.67
    },
    "converted_volume": {
-    "btc": 2.490782,
-    "eth": 81.074,
+    "btc": 2.480313,
+    "eth": 80.963,
     "usd": 119296
    },
-   "bid_ask_spread_percentage": 0.01577,
+   "bid_ask_spread_percentage": 0.023621,
    "timestamp": "2026-12-12T13:14:16+00:00",
    "last_traded_at": "2026-12-12T13:14:16+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.kraken.com/app/trade/amznx-usd",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
-   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "base": "AMZNX",
+   "target": "USDT",
    "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
+    "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
    },
-   "last": 253.17769131,
-   "volume": 417.54948757,
+   "last": 254.09,
+   "volume": 464.79,
    "converted_last": {
-    "btc": 0.00529067,
-    "eth": 0.1719916,
-    "usd": 253.08
+    "btc": 0.00527886,
+    "eth": 0.17237693,
+    "usd": 253.99
    },
    "converted_volume": {
-    "btc": 2.209117,
-    "eth": 71.815,
-    "usd": 105672
+    "btc": 2.453563,
+    "eth": 80.119,
+    "usd": 118052
    },
-   "bid_ask_spread_percentage": 0.603536,
-   "timestamp": "2026-12-12T14:03:02+00:00",
-   "last_traded_at": "2026-12-12T14:03:02+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.055088,
+   "timestamp": "2026-12-12T14:32:58+00:00",
+   "last_traded_at": "2026-12-12T14:32:58+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
+   "trade_url": "https://www.biconomy.com/exchange?coin=AMZNX_USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNON",
@@ -471,29 +438,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1398/small/weex.png?1730946490"
    },
-   "last": 252.82,
-   "volume": 383.232831,
+   "last": 252.84,
+   "volume": 382.965698,
    "converted_last": {
-    "btc": 0.0052832,
-    "eth": 0.17174861,
-    "usd": 252.72
+    "btc": 0.00525289,
+    "eth": 0.17152891,
+    "usd": 252.74
    },
    "converted_volume": {
-    "btc": 2.024694,
-    "eth": 65.82,
-    "usd": 96850
+    "btc": 2.011678,
+    "eth": 65.69,
+    "usd": 96791
    },
    "bid_ask_spread_percentage": 0.662043,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:33:01+00:00",
+   "last_traded_at": "2026-12-12T14:33:01+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.weex.com/trade/amznon_usdt",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
+  },
+  {
+   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
+   },
+   "last": 253.2124860022,
+   "volume": 348.37081222,
+   "converted_last": {
+    "btc": 0.00526063,
+    "eth": 0.17178161,
+    "usd": 253.11
+   },
+   "converted_volume": {
+    "btc": 1.832651,
+    "eth": 59.844,
+    "usd": 88177
+   },
+   "bid_ask_spread_percentage": 0.603538,
+   "timestamp": "2026-12-12T14:33:00+00:00",
+   "last_traded_at": "2026-12-12T14:33:00+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "RAMZN",
@@ -507,26 +507,26 @@
    "last": 253.7,
    "volume": 305.2480287741427,
    "converted_last": {
-    "btc": 0.00530158,
-    "eth": 0.17234642,
+    "btc": 0.00527076,
+    "eth": 0.17211235,
     "usd": 253.6
    },
    "converted_volume": {
-    "btc": 1.618298,
-    "eth": 52.608,
-    "usd": 77410
+    "btc": 1.60889,
+    "eth": 52.537,
+    "usd": 77411
    },
    "bid_ask_spread_percentage": 1.325186,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:02:40+00:00",
+   "last_traded_at": "2026-12-12T14:02:40+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitget.com/en/spot/RAMZNUSDT_SPBL",
    "token_info_url": null,
    "coin_id": "amazon-rstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 563993.9709294011
+   "coin_mcap_usd": 563990.3648110934
   },
   {
    "base": "AMZNX",
@@ -537,29 +537,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
    },
-   "last": 253.56,
-   "volume": 248.653,
+   "last": 253.81,
+   "volume": 248.628,
    "converted_last": {
-    "btc": 0.00529866,
-    "eth": 0.17225131,
-    "usd": 253.46
+    "btc": 0.00527305,
+    "eth": 0.17218697,
+    "usd": 253.71
    },
    "converted_volume": {
-    "btc": 1.317528,
-    "eth": 42.830806,
-    "usd": 63023
+    "btc": 1.311027,
+    "eth": 42.810502,
+    "usd": 63079
    },
-   "bid_ask_spread_percentage": 0.14181,
-   "timestamp": "2026-12-12T14:03:02+00:00",
-   "last_traded_at": "2026-12-12T14:03:02+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.20059,
+   "timestamp": "2026-12-12T14:32:58+00:00",
+   "last_traded_at": "2026-12-12T14:32:58+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.toobit.com/en-US/spot/AMZNX_USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNON",
@@ -570,29 +570,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 253.41,
-   "volume": 219.02014283738785,
+   "last": 254.02,
+   "volume": 218.5275385971283,
    "converted_last": {
-    "btc": 0.00529552,
-    "eth": 0.17214941,
-    "usd": 253.31
+    "btc": 0.00527741,
+    "eth": 0.17232944,
+    "usd": 253.92
    },
    "converted_volume": {
-    "btc": 1.159827,
-    "eth": 37.704189,
-    "usd": 55480
+    "btc": 1.153259,
+    "eth": 37.658728,
+    "usd": 55488
    },
-   "bid_ask_spread_percentage": 0.161583,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.184952,
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/AMZNONUSDT",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
   },
   {
    "base": "AMZNX",
@@ -603,62 +603,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 253.73,
-   "volume": 216.557,
+   "last": 254.09,
+   "volume": 215.414,
    "converted_last": {
-    "btc": 0.00530221,
-    "eth": 0.1723668,
-    "usd": 253.63
+    "btc": 0.00527886,
+    "eth": 0.17237693,
+    "usd": 253.99
    },
    "converted_volume": {
-    "btc": 1.148231,
-    "eth": 37.327237,
-    "usd": 54925
+    "btc": 1.137141,
+    "eth": 37.132403,
+    "usd": 54713
    },
-   "bid_ask_spread_percentage": 0.078799,
-   "timestamp": "2026-12-12T14:03:00+00:00",
-   "last_traded_at": "2026-12-12T14:03:00+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.066887,
+   "timestamp": "2026-12-12T14:32:57+00:00",
+   "last_traded_at": "2026-12-12T14:32:57+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/AMZNX_USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
-  },
-  {
-   "base": "AMZNON",
-   "target": "USDT",
-   "market": {
-    "name": "CoinW",
-    "identifier": "coinw",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
-   },
-   "last": 253.18,
-   "volume": 203.172,
-   "converted_last": {
-    "btc": 0.00529072,
-    "eth": 0.17199317,
-    "usd": 253.08
-   },
-   "converted_volume": {
-    "btc": 1.074926,
-    "eth": 34.944196,
-    "usd": 51418
-   },
-   "bid_ask_spread_percentage": 0.534991,
-   "timestamp": "2026-12-12T14:02:57+00:00",
-   "last_traded_at": "2026-12-12T14:02:57+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.coinw.com/front/market",
-   "token_info_url": null,
-   "coin_id": "amazon-ondo-tokenized-stock",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNX",
@@ -670,28 +637,61 @@
     "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
    },
    "last": 253.81,
-   "volume": 188.698,
+   "volume": 181.997,
    "converted_last": {
-    "btc": 0.00530388,
-    "eth": 0.17242115,
+    "btc": 0.00527305,
+    "eth": 0.17218697,
     "usd": 253.71
    },
    "converted_volume": {
-    "btc": 1.000832,
-    "eth": 32.535525,
-    "usd": 47874
+    "btc": 0.95967871,
+    "eth": 31.337512,
+    "usd": 46174
    },
-   "bid_ask_spread_percentage": 0.070925,
-   "timestamp": "2026-12-12T14:01:42+00:00",
-   "last_traded_at": "2026-12-12T14:01:42+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.051153,
+   "timestamp": "2026-12-12T14:32:23+00:00",
+   "last_traded_at": "2026-12-12T14:32:23+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bybit.com/trade/spot/AMZNX/USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
+  },
+  {
+   "base": "AMZNON",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
+   },
+   "last": 253.2,
+   "volume": 181.93,
+   "converted_last": {
+    "btc": 0.00526037,
+    "eth": 0.17177314,
+    "usd": 253.1
+   },
+   "converted_volume": {
+    "btc": 0.9570198,
+    "eth": 31.250688,
+    "usd": 46046
+   },
+   "bid_ask_spread_percentage": 0.58909,
+   "timestamp": "2026-12-12T14:32:55+00:00",
+   "last_traded_at": "2026-12-12T14:32:55+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/front/market",
+   "token_info_url": null,
+   "coin_id": "amazon-ondo-tokenized-stock",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 9325925.026655013
   },
   {
    "base": "AMZNW7CWU9L9C7EWZXXTWS2PWQYXBGM2RXG3FLDBJZ9B",
@@ -705,26 +705,26 @@
    "last": 254.2868428386,
    "volume": 150.353472,
    "converted_last": {
-    "btc": 0.00531385,
-    "eth": 0.17274508,
+    "btc": 0.00528295,
+    "eth": 0.17251047,
     "usd": 254.19
    },
    "converted_volume": {
-    "btc": 0.79895553,
-    "eth": 25.972822,
+    "btc": 0.79431041,
+    "eth": 25.937548,
     "usd": 38218
    },
    "bid_ask_spread_percentage": 0.604314,
    "timestamp": "2026-12-12T13:56:33+00:00",
    "last_traded_at": "2026-12-12T13:56:33+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orca.so/",
    "token_info_url": null,
    "coin_id": "amazon-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 304189.7767711949
+   "coin_mcap_usd": 304187.8329750277
   },
   {
    "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
@@ -735,29 +735,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
-   "last": 4.365037954,
-   "volume": 140.24541192,
+   "last": 4.3679809653,
+   "volume": 132.89937808,
    "converted_last": {
-    "btc": 0.00529799,
-    "eth": 0.1723702,
-    "usd": 253.63
+    "btc": 0.00529086,
+    "eth": 0.17223446,
+    "usd": 253.78
    },
    "converted_volume": {
-    "btc": 0.74301834,
-    "eth": 24.174129,
-    "usd": 35571
+    "btc": 0.7031519,
+    "eth": 22.889853,
+    "usd": 33727
    },
-   "bid_ask_spread_percentage": 0.674498,
-   "timestamp": "2026-12-12T14:01:43+00:00",
-   "last_traded_at": "2026-12-12T14:01:43+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.661023,
+   "timestamp": "2026-12-12T14:31:25+00:00",
+   "last_traded_at": "2026-12-12T14:31:25+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
@@ -768,62 +768,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22377/small/data.?1791429350"
    },
-   "last": 253.3589918222,
-   "volume": 88.40516252,
+   "last": 253.1332082552,
+   "volume": 87.97089467,
    "converted_last": {
-    "btc": 0.00529446,
-    "eth": 0.17211476,
-    "usd": 253.26
+    "btc": 0.00525899,
+    "eth": 0.17172783,
+    "usd": 253.03
    },
    "converted_volume": {
-    "btc": 0.46805749,
-    "eth": 15.215833,
-    "usd": 22389
+    "btc": 0.46263771,
+    "eth": 15.107051,
+    "usd": 22260
    },
-   "bid_ask_spread_percentage": 0.651518,
-   "timestamp": "2026-12-12T14:03:00+00:00",
-   "last_traded_at": "2026-12-12T14:03:00+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.650814,
+   "timestamp": "2026-12-12T14:28:41+00:00",
+   "last_traded_at": "2026-12-12T14:28:41+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
-  },
-  {
-   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
-   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
-   "market": {
-    "name": "Byreal",
-    "identifier": "byreal",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
-   },
-   "last": 253.1135531136,
-   "volume": 84.55725267,
-   "converted_last": {
-    "btc": 0.00528933,
-    "eth": 0.17194803,
-    "usd": 253.01
-   },
-   "converted_volume": {
-    "btc": 0.4472512,
-    "eth": 14.539453,
-    "usd": 21394
-   },
-   "bid_ask_spread_percentage": 0.606504,
-   "timestamp": "2026-12-12T14:01:45+00:00",
-   "last_traded_at": "2026-12-12T14:01:45+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-xstock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -834,62 +801,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22341/small/open-uri20260812-13654-bjphe9.?1786509787"
    },
-   "last": 253.4546355293,
-   "volume": 79.797168905,
+   "last": 253.6420959868,
+   "volume": 79.3810687084,
    "converted_last": {
-    "btc": 0.00529477,
-    "eth": 0.1722654,
-    "usd": 253.48
+    "btc": 0.00527064,
+    "eth": 0.17215684,
+    "usd": 253.67
    },
    "converted_volume": {
-    "btc": 0.42250733,
-    "eth": 13.746291,
-    "usd": 20227
+    "btc": 0.41838869,
+    "eth": 13.665994,
+    "usd": 20136
    },
-   "bid_ask_spread_percentage": 0.624338,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.624198,
+   "timestamp": "2026-12-12T14:30:46+00:00",
+   "last_traded_at": "2026-12-12T14:30:46+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
-  },
-  {
-   "base": "0X1A4B499833A79A09AD7CF1D42D7DACF71E92EB00",
-   "target": "0X55D398326F99059FF775485246999027B3197955",
-   "market": {
-    "name": "PancakeSwap V3 (BSC)",
-    "identifier": "pancakeswap-v3-bsc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
-   },
-   "last": 253.032913232,
-   "volume": 75.6229630777,
-   "converted_last": {
-    "btc": 0.00528262,
-    "eth": 0.17187915,
-    "usd": 252.91
-   },
-   "converted_volume": {
-    "btc": 0.39948767,
-    "eth": 12.99801,
-    "usd": 19125.87
-   },
-   "bid_ask_spread_percentage": 0.606437,
-   "timestamp": "2026-12-12T13:52:07+00:00",
-   "last_traded_at": "2026-12-12T13:52:07+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-bstocks-tokenized-stock",
-   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 4973979.231003789
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "AMZNON",
@@ -901,28 +835,61 @@
     "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
    "last": 253.45,
-   "volume": 74.505,
+   "volume": 72.503,
    "converted_last": {
-    "btc": 0.00529636,
-    "eth": 0.17217659,
+    "btc": 0.00526557,
+    "eth": 0.17194274,
     "usd": 253.35
    },
    "converted_volume": {
-    "btc": 0.39460535,
-    "eth": 12.828017,
-    "usd": 18875.73
+    "btc": 0.38176945,
+    "eth": 12.466365,
+    "usd": 18368.62
    },
-   "bid_ask_spread_percentage": 0.134017,
-   "timestamp": "2026-12-12T13:54:50+00:00",
-   "last_traded_at": "2026-12-12T13:54:50+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.188887,
+   "timestamp": "2026-12-12T14:29:45+00:00",
+   "last_traded_at": "2026-12-12T14:29:45+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xt.com/trade/amznon_usdt",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
+  },
+  {
+   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Byreal",
+    "identifier": "byreal",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/21986/small/128X128_Byreal_White_Logo_with_Black_Background.png?1751269325"
+   },
+   "last": 253.2233486253,
+   "volume": 71.9439958,
+   "converted_last": {
+    "btc": 0.00526086,
+    "eth": 0.17178898,
+    "usd": 253.12
+   },
+   "converted_volume": {
+    "btc": 0.37848721,
+    "eth": 12.359186,
+    "usd": 18210.7
+   },
+   "bid_ask_spread_percentage": 0.606501,
+   "timestamp": "2026-12-12T14:32:56+00:00",
+   "last_traded_at": "2026-12-12T14:32:56+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-xstock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNON",
@@ -933,29 +900,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 253.74,
-   "volume": 68.075,
+   "last": 254.07,
+   "volume": 68.091,
    "converted_last": {
-    "btc": 0.00530242,
-    "eth": 0.17237359,
-    "usd": 253.64
+    "btc": 0.00527845,
+    "eth": 0.17236336,
+    "usd": 253.97
    },
    "converted_volume": {
-    "btc": 0.3609623,
-    "eth": 11.734332,
-    "usd": 17266.44
+    "btc": 0.35941484,
+    "eth": 11.736393,
+    "usd": 17293.04
    },
-   "bid_ask_spread_percentage": 0.263645,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.318334,
+   "timestamp": "2026-12-12T14:32:57+00:00",
+   "last_traded_at": "2026-12-12T14:32:57+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/amznon_usdt",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
+  },
+  {
+   "base": "0X1A4B499833A79A09AD7CF1D42D7DACF71E92EB00",
+   "target": "0X55D398326F99059FF775485246999027B3197955",
+   "market": {
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
+   },
+   "last": 254.4039703876,
+   "volume": 61.5717581412,
+   "converted_last": {
+    "btc": 0.00528895,
+    "eth": 0.17257588,
+    "usd": 254.28
+   },
+   "converted_volume": {
+    "btc": 0.32565013,
+    "eth": 10.6258,
+    "usd": 15656.63
+   },
+   "bid_ask_spread_percentage": 0.606457,
+   "timestamp": "2026-12-12T14:32:23+00:00",
+   "last_traded_at": "2026-12-12T14:32:23+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-bstocks-tokenized-stock",
+   "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
+   "coin_mcap_usd": 4980387.72785991
   },
   {
    "base": "AMZNX",
@@ -966,29 +966,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 253.74,
-   "volume": 51.189,
+   "last": 254.12,
+   "volume": 50.936,
    "converted_last": {
-    "btc": 0.00530242,
-    "eth": 0.17237359,
-    "usd": 253.64
+    "btc": 0.00527949,
+    "eth": 0.17239728,
+    "usd": 254.02
    },
    "converted_volume": {
-    "btc": 0.27142562,
-    "eth": 8.823632,
-    "usd": 12983.5
+    "btc": 0.26891596,
+    "eth": 8.781228,
+    "usd": 12938.74
    },
-   "bid_ask_spread_percentage": 0.271547,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.247632,
+   "timestamp": "2026-12-12T14:32:57+00:00",
+   "last_traded_at": "2026-12-12T14:32:57+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/amznx_usdt",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNX",
@@ -999,29 +999,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 253.66,
-   "volume": 49.446,
+   "last": 253.84,
+   "volume": 49.164,
    "converted_last": {
-    "btc": 0.00530075,
-    "eth": 0.17231925,
-    "usd": 253.56
+    "btc": 0.00527367,
+    "eth": 0.17220732,
+    "usd": 253.74
    },
    "converted_volume": {
-    "btc": 0.26210084,
-    "eth": 8.520497,
-    "usd": 12537.45
+    "btc": 0.25927472,
+    "eth": 8.466401,
+    "usd": 12474.85
    },
-   "bid_ask_spread_percentage": 0.055153,
-   "timestamp": "2026-12-12T14:03:01+00:00",
-   "last_traded_at": "2026-12-12T14:03:01+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.062945,
+   "timestamp": "2026-12-12T14:31:55+00:00",
+   "last_traded_at": "2026-12-12T14:31:55+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://gate.io/trade/AMZNX_USDT",
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZNON",
@@ -1032,62 +1032,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22079/small/images.png?1756437723"
    },
-   "last": 253.57,
-   "volume": 37.897170488,
+   "last": 253.925,
+   "volume": 38.347605255,
    "converted_last": {
-    "btc": 0.00527085,
-    "eth": 0.17148745,
-    "usd": 252.33
+    "btc": 0.00528163,
+    "eth": 0.17193396,
+    "usd": 253.34
    },
    "converted_volume": {
-    "btc": 0.19975048,
-    "eth": 6.498889,
-    "usd": 9562.76
+    "btc": 0.20253779,
+    "eth": 6.593255,
+    "usd": 9714.86
    },
    "bid_ask_spread_percentage": 0.018022,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.gm.ondo.finance/",
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "ondo-u-s-dollar-token",
-   "coin_mcap_usd": 9315259.388962476
-  },
-  {
-   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
-   "target": "SO11111111111111111111111111111111111111112",
-   "market": {
-    "name": "Raydium (CLMM)",
-    "identifier": "raydium-clmm",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
-   },
-   "last": 4.3637704303,
-   "volume": 37.24635776,
-   "converted_last": {
-    "btc": 0.00529799,
-    "eth": 0.1723702,
-    "usd": 253.63
-   },
-   "converted_volume": {
-    "btc": 0.19733071,
-    "eth": 6.420162,
-    "usd": 9446.92
-   },
-   "bid_ask_spread_percentage": 0.701738,
-   "timestamp": "2026-12-12T14:03:02+00:00",
-   "last_traded_at": "2026-12-12T14:03:02+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-xstock",
-   "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9325925.026655013
   },
   {
    "base": "AMZNW7CWU9L9C7EWZXXTWS2PWQYXBGM2RXG3FLDBJZ9B",
@@ -1099,28 +1066,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
    "last": 254.277245842,
-   "volume": 33.239025,
+   "volume": 33.216349,
    "converted_last": {
-    "btc": 0.00531365,
-    "eth": 0.17273856,
+    "btc": 0.00528275,
+    "eth": 0.17250396,
     "usd": 254.18
    },
    "converted_volume": {
-    "btc": 0.17662047,
-    "eth": 5.741661,
-    "usd": 8448.54
+    "btc": 0.17547381,
+    "eth": 5.729952,
+    "usd": 8442.82
    },
    "bid_ask_spread_percentage": 0.612274,
-   "timestamp": "2026-12-12T13:25:58+00:00",
-   "last_traded_at": "2026-12-12T13:25:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:26:07+00:00",
+   "last_traded_at": "2026-12-12T14:26:07+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-backpack-securities",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 304189.7767711949
+   "coin_mcap_usd": 304187.8329750277
   },
   {
    "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
@@ -1131,62 +1098,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22377/small/data.?1791429350"
    },
-   "last": 253.4107231036,
-   "volume": 29.40274565,
+   "last": 253.9900858759,
+   "volume": 29.65376443,
    "converted_last": {
-    "btc": 0.00529554,
-    "eth": 0.1721499,
-    "usd": 253.31
+    "btc": 0.00527679,
+    "eth": 0.17230914,
+    "usd": 253.89
    },
    "converted_volume": {
-    "btc": 0.15570341,
-    "eth": 5.06168,
-    "usd": 7447.99
+    "btc": 0.15647664,
+    "eth": 5.109615,
+    "usd": 7528.78
    },
-   "bid_ask_spread_percentage": 0.788467,
-   "timestamp": "2026-12-12T14:03:00+00:00",
-   "last_traded_at": "2026-12-12T14:03:00+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.739858,
+   "timestamp": "2026-12-12T14:32:58+00:00",
+   "last_traded_at": "2026-12-12T14:32:58+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
-   "base": "0XB200000000000000000000D9192B6B456483C2E8",
-   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
+   "target": "SO11111111111111111111111111111111111111112",
    "market": {
-    "name": "Uniswap V4 (Base)",
-    "identifier": "uniswap-v4-base",
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
+    "logo": "https://coin-images.coingecko.com/markets/images/1421/small/raydium.jpeg?1707371905"
    },
-   "last": 253.5181977678,
-   "volume": 17.06748199,
+   "last": 4.3500059985,
+   "volume": 26.68301019,
    "converted_last": {
-    "btc": 0.00529779,
-    "eth": 0.17222291,
-    "usd": 253.42
+    "btc": 0.00529086,
+    "eth": 0.17223446,
+    "usd": 253.78
    },
    "converted_volume": {
-    "btc": 0.09041986,
-    "eth": 2.939411,
-    "usd": 4325.19
+    "btc": 0.14117605,
+    "eth": 4.595734,
+    "usd": 6771.6
    },
-   "bid_ask_spread_percentage": 0.617083,
-   "timestamp": "2026-12-12T14:03:01+00:00",
-   "last_traded_at": "2026-12-12T14:03:01+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.697987,
+   "timestamp": "2026-12-12T14:33:00+00:00",
+   "last_traded_at": "2026-12-12T14:33:00+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
-   "coin_id": "amazon-coinbase-tokenized-stock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_id": "amazon-xstock",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "0XB200000000000000000000D9192B6B456483C2E8",
@@ -1197,29 +1164,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
    },
-   "last": 0.1727977923,
-   "volume": 16.64045494,
+   "last": 0.1723207268,
+   "volume": 16.83071205,
    "converted_last": {
-    "btc": 0.00530692,
-    "eth": 0.17266075,
-    "usd": 254.06
+    "btc": 0.00527971,
+    "eth": 0.17245337,
+    "usd": 254.1
    },
    "converted_volume": {
-    "btc": 0.08830952,
-    "eth": 2.873154,
-    "usd": 4227.69
+    "btc": 0.08886135,
+    "eth": 2.902513,
+    "usd": 4276.72
    },
-   "bid_ask_spread_percentage": 0.815159,
-   "timestamp": "2026-12-12T13:46:19+00:00",
-   "last_traded_at": "2026-12-12T13:46:19+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "bid_ask_spread_percentage": 0.809774,
+   "timestamp": "2026-12-12T14:28:43+00:00",
+   "last_traded_at": "2026-12-12T14:28:43+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "l2-standard-bridged-weth-base",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
+  },
+  {
+   "base": "0XB200000000000000000000D9192B6B456483C2E8",
+   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "market": {
+    "name": "Uniswap V4 (Base)",
+    "identifier": "uniswap-v4-base",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11842/small/uniswap.jpg?1738304945"
+   },
+   "last": 253.8141443629,
+   "volume": 15.02617316,
+   "converted_last": {
+    "btc": 0.00527313,
+    "eth": 0.17218978,
+    "usd": 253.71
+   },
+   "converted_volume": {
+    "btc": 0.07923501,
+    "eth": 2.587353,
+    "usd": 3812.35
+   },
+   "bid_ask_spread_percentage": 0.617076,
+   "timestamp": "2026-12-12T14:32:26+00:00",
+   "last_traded_at": "2026-12-12T14:32:26+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-coinbase-tokenized-stock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1233,26 +1233,26 @@
    "last": 253.7450432069,
    "volume": 6.2962199792,
    "converted_last": {
-    "btc": 0.00530083,
-    "eth": 0.17246278,
+    "btc": 0.00527277,
+    "eth": 0.17222672,
     "usd": 253.77
    },
    "converted_volume": {
-    "btc": 0.03337521,
-    "eth": 1.085864,
-    "usd": 1597.79
+    "btc": 0.03319855,
+    "eth": 1.084377,
+    "usd": 1597.78
    },
    "bid_ask_spread_percentage": 0.639225,
    "timestamp": "2026-12-12T12:22:12+00:00",
    "last_traded_at": "2026-12-12T12:22:12+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1266,59 +1266,26 @@
    "last": 253.6962164079,
    "volume": 5.8963509469,
    "converted_last": {
-    "btc": 0.00529981,
-    "eth": 0.1724296,
+    "btc": 0.00527176,
+    "eth": 0.17219357,
     "usd": 253.72
    },
    "converted_volume": {
-    "btc": 0.03124956,
-    "eth": 1.016705,
-    "usd": 1496.03
+    "btc": 0.03108415,
+    "eth": 1.015314,
+    "usd": 1496.02
    },
    "bid_ask_spread_percentage": 0.633167,
    "timestamp": "2026-12-12T12:22:12+00:00",
    "last_traded_at": "2026-12-12T12:22:12+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
-  },
-  {
-   "base": "0XB200000000000000000000D9192B6B456483C2E8",
-   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
-   "market": {
-    "name": "Aerodrome Slipstream 3",
-    "identifier": "aerodrome-slipstream-3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
-   },
-   "last": 253.4421070878,
-   "volume": 5.06211285,
-   "converted_last": {
-    "btc": 0.0052962,
-    "eth": 0.17217122,
-    "usd": 253.34
-   },
-   "converted_volume": {
-    "btc": 0.02680994,
-    "eth": 0.87155016,
-    "usd": 1282.44
-   },
-   "bid_ask_spread_percentage": 0.617703,
-   "timestamp": "2026-12-12T14:02:58+00:00",
-   "last_traded_at": "2026-12-12T14:02:58+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-coinbase-tokenized-stock",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1332,26 +1299,59 @@
    "last": 253.8969958622,
    "volume": 4.9439601185,
    "converted_last": {
-    "btc": 0.00530401,
-    "eth": 0.17256606,
+    "btc": 0.00527593,
+    "eth": 0.17232985,
     "usd": 253.92
    },
    "converted_volume": {
-    "btc": 0.0262228,
-    "eth": 0.85315973,
-    "usd": 1255.38
+    "btc": 0.026084,
+    "eth": 0.85199191,
+    "usd": 1255.37
    },
    "bid_ask_spread_percentage": 0.686119,
    "timestamp": "2026-12-12T13:54:15+00:00",
    "last_traded_at": "2026-12-12T13:54:15+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
+  },
+  {
+   "base": "0XB200000000000000000000D9192B6B456483C2E8",
+   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "market": {
+    "name": "Aerodrome Slipstream 3",
+    "identifier": "aerodrome-slipstream-3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22248/small/open-uri20260416-23-h0tlo0.?1776326092"
+   },
+   "last": 253.9720337077,
+   "volume": 4.56702883,
+   "converted_last": {
+    "btc": 0.00527641,
+    "eth": 0.1722969,
+    "usd": 253.87
+   },
+   "converted_volume": {
+    "btc": 0.02409753,
+    "eth": 0.78688489,
+    "usd": 1159.44
+   },
+   "bid_ask_spread_percentage": 0.617613,
+   "timestamp": "2026-12-12T14:31:55+00:00",
+   "last_traded_at": "2026-12-12T14:31:55+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-coinbase-tokenized-stock",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "AMZN",
@@ -1363,27 +1363,27 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22326/small/dinari-d-green_with_margin.png?1785210247"
    },
    "last": 253.1995,
-   "volume": 4.866223252925996,
+   "volume": 2.9140791659259957,
    "converted_last": {
-    "btc": 0.00528865,
-    "eth": 0.17214421,
+    "btc": 0.00526642,
+    "eth": 0.17190874,
     "usd": 253.3
    },
    "converted_volume": {
-    "btc": 0.02573576,
-    "eth": 0.83769216,
-    "usd": 1232.62
+    "btc": 0.01534678,
+    "eth": 0.50095568,
+    "usd": 738.14
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-12T13:48:11+00:00",
-   "last_traded_at": "2026-12-12T13:48:11+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:32:59+00:00",
+   "last_traded_at": "2026-12-12T14:32:59+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://dinari.com/transparency",
    "token_info_url": null,
    "coin_id": "amazon-dinari-tokenized-stock",
-   "coin_mcap_usd": 125638.32264774061
+   "coin_mcap_usd": 125639.12597113708
   },
   {
    "base": "0XB200000000000000000000D9192B6B456483C2E8",
@@ -1397,26 +1397,26 @@
    "last": 251.2837510652,
    "volume": 2.54650429,
    "converted_last": {
-    "btc": 0.00525109,
-    "eth": 0.17070498,
+    "btc": 0.00522056,
+    "eth": 0.17047314,
     "usd": 251.18
    },
    "converted_volume": {
-    "btc": 0.01337193,
-    "eth": 0.43470098,
+    "btc": 0.01329419,
+    "eth": 0.43411059,
     "usd": 639.64
    },
    "bid_ask_spread_percentage": 0.630694,
    "timestamp": "2026-12-12T13:22:50+00:00",
    "last_traded_at": "2026-12-12T13:22:50+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
@@ -1431,12 +1431,12 @@
    "volume": 2.30550954,
    "converted_last": {
     "btc": 0.00543298,
-    "eth": 0.17198011,
+    "eth": 0.1717457,
     "usd": 253.06
    },
    "converted_volume": {
     "btc": 0.0125258,
-    "eth": 0.39650179,
+    "eth": 0.39596135,
     "usd": 583.43
    },
    "bid_ask_spread_percentage": 0.70873,
@@ -1449,7 +1449,7 @@
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "AMZN",
@@ -1463,26 +1463,26 @@
    "last": 253.09,
    "volume": 2.0139,
    "converted_last": {
-    "btc": 0.00528715,
-    "eth": 0.17201757,
+    "btc": 0.00525916,
+    "eth": 0.17178211,
     "usd": 253.11
    },
    "converted_volume": {
-    "btc": 0.01064779,
-    "eth": 0.34642619,
-    "usd": 509.75
+    "btc": 0.01059143,
+    "eth": 0.34595199,
+    "usd": 509.74
    },
-   "bid_ask_spread_percentage": 0.011828,
+   "bid_ask_spread_percentage": 0.011811,
    "timestamp": "2026-12-12T09:00:34+00:00",
    "last_traded_at": "2026-12-12T09:00:34+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://robinhoodchain.lighter.xyz/trade",
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X910CABDE3EBA7FC1CE64FD14BD680B9F60FA0F90",
@@ -1494,28 +1494,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22190/small/open-uri20260116-54-oc2lg.?1768534109"
    },
    "last": 253.5179024457,
-   "volume": 1.7383195203,
+   "volume": 1.7149780196,
    "converted_last": {
-    "btc": 0.00529609,
-    "eth": 0.1723084,
+    "btc": 0.00526805,
+    "eth": 0.17207255,
     "usd": 253.54
    },
    "converted_volume": {
-    "btc": 0.00920629,
-    "eth": 0.29952706,
-    "usd": 440.74
+    "btc": 0.0090346,
+    "eth": 0.29510063,
+    "usd": 434.82
    },
    "bid_ask_spread_percentage": 0.754002,
-   "timestamp": "2026-12-12T13:54:48+00:00",
-   "last_traded_at": "2026-12-12T13:54:48+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:21:13+00:00",
+   "last_traded_at": "2026-12-12T14:21:13+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "wrapped-amazon-xstock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 30568.645112809558
+   "coin_mcap_usd": 30608.795728289697
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1526,29 +1526,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22305/small/Image%28CreamonGreen%29.png?1783585462"
    },
-   "last": 253.92122035487108,
-   "volume": 1.1449532906448847,
+   "last": 253.91348001445746,
+   "volume": 1.186305959275956,
    "converted_last": {
-    "btc": 0.00530451,
-    "eth": 0.17258253,
-    "usd": 253.95
+    "btc": 0.00527627,
+    "eth": 0.17234104,
+    "usd": 253.94
    },
    "converted_volume": {
-    "btc": 0.00607342,
-    "eth": 0.19759893,
-    "usd": 290.76
+    "btc": 0.00625928,
+    "eth": 0.2044492,
+    "usd": 301.25
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-12T10:57:16+00:00",
-   "last_traded_at": "2026-12-12T10:57:16+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:21:11+00:00",
+   "last_traded_at": "2026-12-12T14:21:11+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.arcus.xyz/trade/spot",
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "XS3EBT7URFJX8QUS4SUHYU8P2M6DOUDRJYWBA8LLZSG",
@@ -1560,61 +1560,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1520/small/meteora.jpeg?1710908196"
    },
    "last": 253.90625,
-   "volume": 1.06238292,
+   "volume": 0.90439499,
    "converted_last": {
-    "btc": 0.00530589,
-    "eth": 0.17248653,
-    "usd": 253.8
+    "btc": 0.00527505,
+    "eth": 0.17225227,
+    "usd": 253.81
    },
    "converted_volume": {
-    "btc": 0.00563689,
-    "eth": 0.18324674,
-    "usd": 269.64
+    "btc": 0.00477073,
+    "eth": 0.15578409,
+    "usd": 229.54
    },
    "bid_ask_spread_percentage": 0.953378,
-   "timestamp": "2026-12-12T12:28:22+00:00",
-   "last_traded_at": "2026-12-12T12:28:22+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:26:36+00:00",
+   "last_traded_at": "2026-12-12T14:26:36+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-xstock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 9777648.026499681
-  },
-  {
-   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
-   "target": "0X0000000000000000000000000000000000000000",
-   "market": {
-    "name": "Uniswap V4 (Robinhood)",
-    "identifier": "uniswap-v4-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
-   },
-   "last": 0.1726750727,
-   "volume": 0.8637915146,
-   "converted_last": {
-    "btc": 0.00530272,
-    "eth": 0.17252431,
-    "usd": 253.86
-   },
-   "converted_volume": {
-    "btc": 0.00458045,
-    "eth": 0.14902504,
-    "usd": 219.28
-   },
-   "bid_ask_spread_percentage": 0.75306,
-   "timestamp": "2026-12-12T14:02:59+00:00",
-   "last_traded_at": "2026-12-12T14:02:59+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-robinhood-tokenized-stock",
-   "target_coin_id": "ethereum",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 9786935.218490249
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1626,28 +1593,94 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
    "last": 253.7692334025,
-   "volume": 0.8387244271,
+   "volume": 0.8372026042,
    "converted_last": {
-    "btc": 0.00530134,
-    "eth": 0.17247923,
+    "btc": 0.00527328,
+    "eth": 0.17224313,
     "usd": 253.79
    },
    "converted_volume": {
-    "btc": 0.00444636,
-    "eth": 0.14466254,
-    "usd": 212.86
+    "btc": 0.0044148,
+    "eth": 0.1442024,
+    "usd": 212.48
    },
    "bid_ask_spread_percentage": 0.87032,
-   "timestamp": "2026-12-12T12:46:17+00:00",
-   "last_traded_at": "2026-12-12T12:46:17+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:23:43+00:00",
+   "last_traded_at": "2026-12-12T14:23:43+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
+  },
+  {
+   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
+   "target": "0X2E0847E8910A9732EB3FB1BB4B70A580ADAD4FE3",
+   "market": {
+    "name": "Uniswap V3 (Robinhood)",
+    "identifier": "uniswap-v3-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
+   },
+   "last": 0.9310988946371883,
+   "volume": 0.7425939152,
+   "converted_last": {
+    "btc": 0.00528117,
+    "eth": 0.17191909,
+    "usd": 253.31
+   },
+   "converted_volume": {
+    "btc": 0.00392177,
+    "eth": 0.12766607,
+    "usd": 188.11
+   },
+   "bid_ask_spread_percentage": 1.01689,
+   "timestamp": "2026-12-12T14:29:14+00:00",
+   "last_traded_at": "2026-12-12T14:29:14+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-robinhood-tokenized-stock",
+   "target_coin_id": "alphabet-class-a-robinhood-tokenized-stock",
+   "coin_mcap_usd": 2227542.166682534
+  },
+  {
+   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
+   "target": "0X0000000000000000000000000000000000000000",
+   "market": {
+    "name": "Uniswap V4 (Robinhood)",
+    "identifier": "uniswap-v4-robinhood",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
+   },
+   "last": 0.1722784298,
+   "volume": 0.6120803987,
+   "converted_last": {
+    "btc": 0.00527517,
+    "eth": 0.17225305,
+    "usd": 253.81
+   },
+   "converted_volume": {
+    "btc": 0.00322883,
+    "eth": 0.10543271,
+    "usd": 155.35
+   },
+   "bid_ask_spread_percentage": 0.751732,
+   "timestamp": "2026-12-12T14:32:22+00:00",
+   "last_traded_at": "2026-12-12T14:32:22+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "amazon-robinhood-tokenized-stock",
+   "target_coin_id": "ethereum",
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X582C6ADD0EB720EA1C2E2019FF9B7C21FE99288F",
@@ -1661,59 +1694,26 @@
    "last": 253.7218878682,
    "volume": 0.58978768,
    "converted_last": {
-    "btc": 0.00530204,
-    "eth": 0.17236129,
+    "btc": 0.00527122,
+    "eth": 0.1721272,
     "usd": 253.62
    },
    "converted_volume": {
-    "btc": 0.00312708,
-    "eth": 0.10165656,
+    "btc": 0.0031089,
+    "eth": 0.1015185,
     "usd": 149.58
    },
    "bid_ask_spread_percentage": 0.917752,
    "timestamp": "2026-12-12T12:33:46+00:00",
    "last_traded_at": "2026-12-12T12:33:46+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 5057797.36529592
-  },
-  {
-   "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
-   "target": "0X2E0847E8910A9732EB3FB1BB4B70A580ADAD4FE3",
-   "market": {
-    "name": "Uniswap V3 (Robinhood)",
-    "identifier": "uniswap-v3-robinhood",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22293/small/open-uri20260701-68-rotm7c.?1782922393"
-   },
-   "last": 0.9338034688065044,
-   "volume": 0.523624883,
-   "converted_last": {
-    "btc": 0.00529548,
-    "eth": 0.1722885,
-    "usd": 253.51
-   },
-   "converted_volume": {
-    "btc": 0.00277284,
-    "eth": 0.09021454,
-    "usd": 132.75
-   },
-   "bid_ask_spread_percentage": 1.0789,
-   "timestamp": "2026-12-12T13:37:43+00:00",
-   "last_traded_at": "2026-12-12T13:37:43+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "amazon-robinhood-tokenized-stock",
-   "target_coin_id": "alphabet-class-a-robinhood-tokenized-stock",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 5057765.026269946
   },
   {
    "base": "EQAMZN",
@@ -1727,26 +1727,26 @@
    "last": 252.1,
    "volume": 0.49,
    "converted_last": {
-    "btc": 0.00526815,
-    "eth": 0.17125949,
+    "btc": 0.00523752,
+    "eth": 0.17102689,
     "usd": 252.0
    },
    "converted_volume": {
-    "btc": 0.00258139,
-    "eth": 0.08391715,
+    "btc": 0.00256639,
+    "eth": 0.08380318,
     "usd": 123.48
    },
-   "bid_ask_spread_percentage": 0.259976,
+   "bid_ask_spread_percentage": 0.27545,
    "timestamp": "2026-12-12T12:10:11+00:00",
    "last_traded_at": "2026-12-12T12:10:11+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.hyperliquid.xyz/trade/EQAMZN/USDC",
    "token_info_url": null,
    "coin_id": "amazon-eqx-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 5057797.36529592
+   "coin_mcap_usd": 5057765.026269946
   },
   {
    "base": "0XB200000000000000000000D9192B6B456483C2E8",
@@ -1760,26 +1760,26 @@
    "last": 253.710699818,
    "volume": 0.37628186,
    "converted_last": {
-    "btc": 0.00530181,
-    "eth": 0.17235369,
+    "btc": 0.00527098,
+    "eth": 0.17211961,
     "usd": 253.61
    },
    "converted_volume": {
-    "btc": 0.00199497,
-    "eth": 0.06485357,
+    "btc": 0.00198338,
+    "eth": 0.06476549,
     "usd": 95.43
    },
    "bid_ask_spread_percentage": 1.079823,
    "timestamp": "2026-12-12T13:12:16+00:00",
    "last_traded_at": "2026-12-12T13:12:16+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1793,26 +1793,26 @@
    "last": 250.93924452579995,
    "volume": 0.3668325700667188,
    "converted_last": {
-    "btc": 0.00524222,
-    "eth": 0.17055577,
+    "btc": 0.00521447,
+    "eth": 0.17032231,
     "usd": 250.96
    },
    "converted_volume": {
-    "btc": 0.00192302,
-    "eth": 0.06256541,
+    "btc": 0.00191284,
+    "eth": 0.06247977,
     "usd": 92.06
    },
    "bid_ask_spread_percentage": null,
    "timestamp": "2026-12-12T12:03:12+00:00",
    "last_traded_at": "2026-12-12T12:03:12+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X4553CFE1C09F37F38B12DC509F676964E392F8FC",
@@ -1826,26 +1826,26 @@
    "last": 0.5600413907,
    "volume": 0.3600689779,
    "converted_last": {
-    "btc": 0.00527111,
-    "eth": 0.17150451,
-    "usd": 252.36
+    "btc": 0.00527335,
+    "eth": 0.17206675,
+    "usd": 253.53
    },
    "converted_volume": {
-    "btc": 0.00189796,
-    "eth": 0.06175345,
-    "usd": 90.87
+    "btc": 0.00189877,
+    "eth": 0.0619559,
+    "usd": 91.29
    },
    "bid_ask_spread_percentage": 0.683231,
    "timestamp": "2026-12-12T12:14:31+00:00",
    "last_traded_at": "2026-12-12T12:14:31+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-ondo-tokenized-stock",
    "target_coin_id": "wbnb",
-   "coin_mcap_usd": 9315259.388962476
+   "coin_mcap_usd": 9325925.026655013
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1857,28 +1857,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22294/small/open-uri20260701-2712-vs3afy.?1782922478"
    },
    "last": 252.9560754709,
-   "volume": 0.3258746291,
+   "volume": 0.3101731187,
    "converted_last": {
-    "btc": 0.00528435,
-    "eth": 0.17192655,
+    "btc": 0.00525638,
+    "eth": 0.17169121,
     "usd": 252.98
    },
    "converted_volume": {
-    "btc": 0.00172204,
-    "eth": 0.0560265,
-    "usd": 82.44
+    "btc": 0.00163039,
+    "eth": 0.053254,
+    "usd": 78.47
    },
    "bid_ask_spread_percentage": 0.977372,
-   "timestamp": "2026-12-12T13:54:15+00:00",
-   "last_traded_at": "2026-12-12T13:54:15+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "timestamp": "2026-12-12T14:23:43+00:00",
+   "last_traded_at": "2026-12-12T14:23:43+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1892,26 +1892,26 @@
    "last": 252.7749868207,
    "volume": 0.1654433975,
    "converted_last": {
-    "btc": 0.00528057,
-    "eth": 0.17180347,
+    "btc": 0.00525262,
+    "eth": 0.1715683,
     "usd": 252.8
    },
    "converted_volume": {
-    "btc": 0.00087364,
-    "eth": 0.02842375,
+    "btc": 0.00086901,
+    "eth": 0.02838484,
     "usd": 41.82
    },
    "bid_ask_spread_percentage": 1.02087,
    "timestamp": "2026-12-12T11:51:07+00:00",
    "last_traded_at": "2026-12-12T11:51:07+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -1925,26 +1925,26 @@
    "last": 252.7013217491,
    "volume": 0.1033133628,
    "converted_last": {
-    "btc": 0.00527903,
-    "eth": 0.1717534,
-    "usd": 252.73
+    "btc": 0.00525109,
+    "eth": 0.1715183,
+    "usd": 252.72
    },
    "converted_volume": {
-    "btc": 0.00054539,
-    "eth": 0.01774442,
+    "btc": 0.00054251,
+    "eth": 0.01772013,
     "usd": 26.11
    },
    "bid_ask_spread_percentage": 0.776799,
    "timestamp": "2026-12-12T12:22:13+00:00",
    "last_traded_at": "2026-12-12T12:22:13+00:00",
-   "last_fetch_at": "2026-12-12T14:02:50+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0XB200000000000000000000D9192B6B456483C2E8",
@@ -1959,12 +1959,12 @@
    "volume": 5000.0,
    "converted_last": {
     "btc": 8.273e-08,
-    "eth": 2.66e-06,
+    "eth": 2.65e-06,
     "usd": 0.0039096
    },
    "converted_volume": {
     "btc": 0.00041365,
-    "eth": 0.01328488,
+    "eth": 0.01326677,
     "usd": 19.55
    },
    "bid_ask_spread_percentage": null,
@@ -1977,7 +1977,7 @@
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "0XB200000000000000000000D9192B6B456483C2E8",
@@ -1992,12 +1992,12 @@
    "volume": 0.05859642,
    "converted_last": {
     "btc": 0.00533677,
-    "eth": 0.17188041,
+    "eth": 0.17164614,
     "usd": 252.91
    },
    "converted_volume": {
     "btc": 0.00031272,
-    "eth": 0.01007158,
+    "eth": 0.01005785,
     "usd": 14.82
    },
    "bid_ask_spread_percentage": 2.555828,
@@ -2010,7 +2010,7 @@
    "token_info_url": null,
    "coin_id": "amazon-coinbase-tokenized-stock",
    "target_coin_id": "ethereum",
-   "coin_mcap_usd": 2979130.4858685457
+   "coin_mcap_usd": 2984628.067462703
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -2021,29 +2021,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22300/small/rialto.png?1783481682"
    },
-   "last": 0.9093277200836839,
-   "volume": 0.008780910288612526,
+   "last": 0.9326078784863285,
+   "volume": 0.04800468342649454,
    "converted_last": {
-    "btc": 0.00525671,
-    "eth": 0.17434253,
-    "usd": 256.54
+    "btc": 0.00528973,
+    "eth": 0.17219771,
+    "usd": 253.73
    },
    "converted_volume": {
-    "btc": 4.616e-05,
-    "eth": 0.00153089,
-    "usd": 2.25
+    "btc": 0.00025393,
+    "eth": 0.0082663,
+    "usd": 12.18
    },
    "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-09T20:55:45+00:00",
-   "last_traded_at": "2026-12-09T20:55:45+00:00",
-   "last_fetch_at": "2026-12-10T04:55:40+00:00",
+   "timestamp": "2026-12-12T14:32:24+00:00",
+   "last_traded_at": "2026-12-12T14:32:24+00:00",
+   "last_fetch_at": "2026-12-12T14:33:00+00:00",
    "is_anomaly": false,
-   "is_stale": true,
+   "is_stale": false,
    "trade_url": "https://stocks.rialto.xyz/markets",
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "alphabet-class-a-robinhood-tokenized-stock",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "0X12F190A9F9D7D37A250758B26824B97CE941BF54",
@@ -2058,12 +2058,12 @@
    "volume": 0.000596214685537527,
    "converted_last": {
     "btc": 0.00539895,
-    "eth": 0.17360842,
+    "eth": 0.17337179,
     "usd": 255.46
    },
    "converted_volume": {
     "btc": 3.22e-06,
-    "eth": 0.00010351,
+    "eth": 0.00010337,
     "usd": 0.152306
    },
    "bid_ask_spread_percentage": null,
@@ -2076,7 +2076,7 @@
    "token_info_url": null,
    "coin_id": "amazon-robinhood-tokenized-stock",
    "target_coin_id": "global-dollar",
-   "coin_mcap_usd": 2226814.65713967
+   "coin_mcap_usd": 2227542.166682534
   },
   {
    "base": "AMZNW7CWU9L9C7EWZXXTWS2PWQYXBGM2RXG3FLDBJZ9B",
@@ -2091,15 +2091,15 @@
    "volume": 3.1e-05,
    "converted_last": {
     "btc": 0.00570419,
-    "eth": 0.17229887,
+    "eth": 0.17206402,
     "usd": 253.53
    },
    "converted_volume": {
     "btc": 1.7683e-07,
-    "eth": 5.34e-06,
+    "eth": 5.33e-06,
     "usd": 0.00785938
    },
-   "bid_ask_spread_percentage": 9.771299,
+   "bid_ask_spread_percentage": 9.800634,
    "timestamp": "2026-12-06T00:54:13+00:00",
    "last_traded_at": "2026-12-06T00:54:13+00:00",
    "last_fetch_at": "2026-12-06T08:54:10+00:00",
@@ -2109,7 +2109,7 @@
    "token_info_url": null,
    "coin_id": "amazon-backpack-securities",
    "target_coin_id": "wrapped-solana",
-   "coin_mcap_usd": 304189.7767711949
+   "coin_mcap_usd": 304187.8329750277
   }
  ]
 }
