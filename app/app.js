@@ -618,6 +618,77 @@ function renderOverviewChart(rows) {
   drawLineChart(el, hist, "premium_bps", "bps", "#0f2b27", true, null);
 }
 
+/* ---------- exit cost at size: real Jupiter slippage quotes ----------
+   Data: ../data/jupiter-slippage.json (sell side, token -> USDC, Jupiter
+   Swap API v1, slippageBps=50). priceImpactPct is Jupiter's impact vs its
+   route mid, before fees — a point-in-time quote, not a fill guarantee.
+   Gold has no Solana market: impact null, shown as N/A, never a number.
+   The file is optional: if it is missing the section says so instead of
+   breaking the page. */
+let SLIPPAGE = null;
+let SLIP_SIZE = "100000";
+const SLIP_SIZES = { "1000": "$1k", "10000": "$10k", "100000": "$100k" };
+const SLIP_BAR_MAX = 3; // fixed 0–3% bar scale: sizes stay directly comparable
+function fmtSlip(v) { return v == null ? "—" : v.toFixed(3) + "%"; }
+function slipHeadline(size) {
+  const vals = (SLIPPAGE.assets || []).map(a => a.impact_pct && a.impact_pct[size]).filter(v => v != null);
+  if (!vals.length) return null;
+  const lo = Math.min(...vals), hi = Math.max(...vals);
+  const dec = hi >= 1 ? 1 : hi >= 0.1 ? 2 : 3;
+  const tail = size === "100000" ? " in slippage alone" : " in slippage";
+  return `A ${SLIP_SIZES[size]} exit costs ${lo.toFixed(dec)}–${hi.toFixed(dec)}%${tail}`;
+}
+function renderSlippage() {
+  const body = document.getElementById("slippage-body");
+  if (!body) return;
+  const title = document.getElementById("slippage-title");
+  const toggle = document.getElementById("slippage-toggle");
+  const stamp = document.getElementById("slippage-stamp");
+  const sizeTh = document.getElementById("slippage-size-th");
+  if (!SLIPPAGE || !Array.isArray(SLIPPAGE.assets) || !SLIPPAGE.assets.length) {
+    if (title) title.textContent = "Exit cost at size — no slippage data";
+    if (toggle) toggle.hidden = true;
+    body.innerHTML = `<tr><td colspan="4"><p class="na">No slippage data available — <code>data/jupiter-slippage.json</code> was not found. The rest of this page is unaffected.</p></td></tr>`;
+    return;
+  }
+  if (stamp && SLIPPAGE.tested_at_label) {
+    stamp.textContent = `Quoted ${SLIPPAGE.tested_at_label} · sell side, token → USDC, via Jupiter Swap API v1 (slippageBps=50).`;
+  }
+  if (sizeTh) sizeTh.textContent = `Price impact · ${SLIP_SIZES[SLIP_SIZE]}`;
+  const headline = slipHeadline(SLIP_SIZE);
+  if (title && headline) title.textContent = headline;
+  // Sorted by the $100k impact, worst first; an asset with no $100k
+  // impact (Gold: no market) sorts last, never first.
+  const rows = [...SLIPPAGE.assets].sort((a, b) => {
+    const av = a.impact_pct && a.impact_pct["100000"], bv = b.impact_pct && b.impact_pct["100000"];
+    return (bv == null ? -1 : bv) - (av == null ? -1 : av);
+  });
+  body.innerHTML = rows.map(a => {
+    const v = a.impact_pct && a.impact_pct[SLIP_SIZE];
+    const w = v == null ? 0 : Math.min(100, v / SLIP_BAR_MAX * 100);
+    const route = a.route_100k ? esc(a.route_100k) : "—";
+    // The route was quoted at $100k only: at smaller sizes it is shown
+    // muted, never re-labelled as the route for that size.
+    const routeCell = SLIP_SIZE === "100000" || !a.route_100k ? route
+      : `<span class="slip-route-muted" title="Route quoted at $100k only; smaller sizes route differently">${route}</span>`;
+    const impactCell = v == null ? `<span class="na">N/A</span>` : fmtSlip(v);
+    const note = a.note ? ` <span class="na">&mdash; ${esc(a.note)}</span>` : "";
+    return `<tr><td><strong>${esc(a.name)}</strong> <span class="ticker">${esc(a.symbol)}${a.kind ? " · " + esc(a.kind) : ""}</span>${note}</td>
+      <td class="num">${impactCell}</td>
+      <td><div class="bar-track slip-track"><div class="bar-fill bar-neutral" style="width:${w.toFixed(1)}%"></div></div></td>
+      <td>${routeCell}</td></tr>`;
+  }).join("");
+}
+function wireSlippageToggle() {
+  const btns = document.querySelectorAll("#slippage-toggle .slip-btn");
+  if (!btns.length) return;
+  btns.forEach(btn => btn.addEventListener("click", () => {
+    SLIP_SIZE = btn.dataset.size;
+    btns.forEach(b => b.classList.toggle("active", b === btn));
+    renderSlippage();
+  }));
+}
+
 /* ---------- routing ---------- */
 let SNAPSHOT = null, HISTORY = null;
 async function showDetail(id) {
@@ -785,6 +856,9 @@ function renderMarketStatus() {
   renderOverview(SNAPSHOT);
   renderHeroFinding(SNAPSHOT);
   renderOverviewChart(SNAPSHOT);
+  try { SLIPPAGE = await loadJSON("../data/jupiter-slippage.json"); } catch (e) { SLIPPAGE = null; }
+  renderSlippage();
+  wireSlippageToggle();
   renderMarketStatus();
   setInterval(() => { renderMarketStatus(); renderSnapAge(); }, 60000);
   wireShareButtons();
