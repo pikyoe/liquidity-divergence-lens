@@ -1,0 +1,123 @@
+{
+ "tested_at": "2026-12-12T13:03:27Z",
+ "tested_at_label": "12 Dec 2026 ~13:03 UTC (20:03 WIB 12 Dec 2026)",
+ "direction": "sell",
+ "pair": "token -> USDC",
+ "source": "Jupiter Swap API v1 (https://api.jup.ag/swap/v1/quote, slippageBps=50)",
+ "method": "priceImpactPct is Jupiter's computed price impact vs its route mid, before fees. Point-in-time quotes: pool liquidity moves, so slippage moves. Not a fill guarantee.",
+ "sizes_usd": [
+  1000,
+  10000,
+  100000
+ ],
+ "buy_side_check": {
+  "asset": "nvidia",
+  "size_usd": 10000,
+  "direction": "buy (USDC -> NVDAx)",
+  "impact_pct": 0.062,
+  "note": "Buy-side $10k USDC -> NVDAx impact 0.062%, vs 0.065% sell-side."
+ },
+ "assets": [
+  {
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "symbol": "NVDAx",
+   "kind": "Stock",
+   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "impact_pct": {
+    "1000": 0.026,
+    "10000": 0.065,
+    "100000": 0.394
+   },
+   "route_100k": "Raydium CLMM + GoonFi V2"
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "symbol": "TSLAx",
+   "kind": "Stock",
+   "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "impact_pct": {
+    "1000": 0.0,
+    "10000": 0.017,
+    "100000": 1.079
+   },
+   "route_100k": "Raydium CLMM + Meteora DLMM + Whirlpool + GoonFi V2"
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "symbol": "AAPLx",
+   "kind": "Stock",
+   "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+   "impact_pct": {
+    "1000": 0.175,
+    "10000": 0.466,
+    "100000": 2.93
+   },
+   "route_100k": "Raydium CLMM + Whirlpool"
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "symbol": "MSFTx",
+   "kind": "Stock",
+   "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+   "impact_pct": {
+    "1000": 0.254,
+    "10000": 0.671,
+    "100000": 5.403
+   },
+   "route_100k": "Raydium CLMM + BisonFi"
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "symbol": "AMZNx",
+   "kind": "Stock",
+   "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+   "impact_pct": {
+    "1000": 0.056,
+    "10000": 0.204,
+    "100000": 2.373
+   },
+   "route_100k": "Raydium CLMM + Whirlpool + Byreal"
+  },
+  {
+   "id": "alphabet-class-a",
+   "name": "Alphabet",
+   "symbol": "GOOGLx",
+   "kind": "Stock",
+   "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+   "impact_pct": {
+    "1000": 0.024,
+    "10000": 0.259,
+    "100000": 1.703
+   },
+   "route_100k": "Raydium CLMM + Whirlpool + Byreal"
+  },
+  {
+   "id": "meta-platforms",
+   "name": "Meta",
+   "symbol": "METAx",
+   "kind": "Stock",
+   "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+   "impact_pct": {
+    "1000": 0.203,
+    "10000": 0.4,
+    "100000": 2.703
+   },
+   "route_100k": "Raydium CLMM + Whirlpool"
+  },
+  {
+   "id": "gold",
+   "name": "Gold",
+   "symbol": "XAU",
+   "kind": "Commodity",
+   "mint": null,
+   "impact_pct": null,
+   "route_100k": null,
+   "note": "No Solana market \u2014 no test possible"
+  }
+ ]
+}
