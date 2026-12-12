@@ -325,3 +325,13 @@ footer { border-top: 1px solid var(--rule); margin: 36px 0 40px; padding-top: 16
 .btn:hover { background: var(--teal-ink); color: var(--paper); }
 .share-status { color: var(--muted); font-size: 14px; }
 .chart .na { color: var(--muted); font-size: 15px; padding: 24px 0; }
+
+/* ---------- exit cost at size (section 08): real Jupiter slippage ----------
+   Same language as the rest: cream paper, dark teal ink, hairline rules,
+   tabular monospace numerics. Bars are neutral ink — magnitude is not a
+   venue — on the fixed 0–3% scale. */
+.slip-toggle { display: flex; gap: 8px; margin: 0 0 14px; flex-wrap: wrap; }
+.slip-btn.active { background: var(--teal-ink); color: var(--paper); }
+.slip-track { width: 170px; min-width: 120px; margin: 3px 0; }
+.slip-route-muted { color: var(--muted); }
+#slippage-table td .bar-track { vertical-align: middle; }
