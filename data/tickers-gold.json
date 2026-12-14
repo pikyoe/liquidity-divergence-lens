@@ -10,29 +10,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/25/small/htx.png?1721712842"
    },
-   "last": 3668.09,
-   "volume": 4974.635532945215,
+   "last": 3673.37,
+   "volume": 5077.509819945216,
    "converted_last": {
-    "btc": 0.07824387,
-    "eth": 2.525418,
-    "usd": 3666.23
+    "btc": 0.07820486,
+    "eth": 2.528134,
+    "usd": 3671.13
    },
    "converted_volume": {
-    "btc": 389.235,
-    "eth": 12563,
-    "usd": 18238165
+    "btc": 397.086,
+    "eth": 12837,
+    "usd": 18640184
    },
-   "bid_ask_spread_percentage": 0.131367,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.161084,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.huobi.com/en-us/exchange/xaut_usdt",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
+   },
+   "last": 3669.67,
+   "volume": 2606.5913,
+   "converted_last": {
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
+   },
+   "converted_volume": {
+    "btc": 203.643,
+    "eth": 6583,
+    "usd": 9559489
+   },
+   "bid_ask_spread_percentage": 0.010273,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/PAXG_USDT",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -43,62 +76,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 3666.32,
-   "volume": 2528.2484,
+   "last": 3673.89,
+   "volume": 2586.1582,
    "converted_last": {
-    "btc": 0.07820611,
-    "eth": 2.524199,
-    "usd": 3664.46
+    "btc": 0.07821593,
+    "eth": 2.528492,
+    "usd": 3671.65
    },
    "converted_volume": {
-    "btc": 197.724,
-    "eth": 6382,
-    "usd": 9264671
+    "btc": 202.279,
+    "eth": 6539,
+    "usd": 9495459
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/XAUT_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "Binance",
-    "identifier": "binance",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
-   },
-   "last": 3662.82,
-   "volume": 2438.9404,
-   "converted_last": {
-    "btc": 0.07813145,
-    "eth": 2.52179,
-    "usd": 3660.96
-   },
-   "converted_volume": {
-    "btc": 190.558,
-    "eth": 6150,
-    "usd": 8928873
-   },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/PAXG_USDT",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -109,29 +109,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1345/small/hotcoin.png?1756783952"
    },
-   "last": 3662.58,
-   "volume": 2387.117,
+   "last": 3669.67,
+   "volume": 2373.3654,
    "converted_last": {
-    "btc": 0.07812633,
-    "eth": 2.521624,
-    "usd": 3660.72
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 186.497,
-    "eth": 6019,
-    "usd": 8738577
+    "btc": 185.422,
+    "eth": 5994,
+    "usd": 8704150
    },
-   "bid_ask_spread_percentage": 0.010819,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010818,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.hotcoin.com/currencyExchange/paxg_usdt",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -142,28 +142,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/837/small/btzlogo200x200_darkgreen.png?1706864859"
    },
-   "last": 124683.0,
-   "volume": 1881.1037,
+   "last": 124803.0,
+   "volume": 1998.2507,
    "converted_last": {
-    "btc": 0.07822625,
-    "eth": 2.522284,
-    "usd": 3661.68
+    "btc": 0.0782366,
+    "eth": 2.524908,
+    "usd": 3666.44
    },
    "converted_volume": {
-    "btc": 147.152,
-    "eth": 4745,
-    "usd": 6888005
+    "btc": 156.336,
+    "eth": 5045,
+    "usd": 7326472
    },
-   "bid_ask_spread_percentage": 0.42655,
-   "timestamp": "2026-12-14T10:59:25+00:00",
-   "last_traded_at": "2026-12-14T10:59:25+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.426414,
+   "timestamp": "2026-12-14T11:31:43+00:00",
+   "last_traded_at": "2026-12-14T11:31:43+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://trade.bitazza.com/gl/exchange",
    "token_info_url": null,
    "coin_id": "pax-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -174,62 +174,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
-   "last": 3663.09,
-   "volume": 1496.4143,
+   "last": 3669.67,
+   "volume": 1598.1791,
    "converted_last": {
-    "btc": 0.07813721,
-    "eth": 2.521975,
-    "usd": 3661.23
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 116.926,
-    "eth": 3774,
-    "usd": 5478723
+    "btc": 124.859,
+    "eth": 4036,
+    "usd": 5861209
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xt.com/trade/paxg_usdt",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Hotcoin",
-    "identifier": "hotcoin_global",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1345/small/hotcoin.png?1756783952"
-   },
-   "last": 3667.4,
-   "volume": 1476.1324,
-   "converted_last": {
-    "btc": 0.07822915,
-    "eth": 2.524943,
-    "usd": 3665.54
-   },
-   "converted_volume": {
-    "btc": 115.477,
-    "eth": 3727,
-    "usd": 5410825
-   },
-   "bid_ask_spread_percentage": 0.010818,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/currencyExchange/xaut_usdt",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
@@ -240,29 +207,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/665/small/uniswap-v3.png?1706864608"
    },
-   "last": 0.9991044984,
-   "volume": 1440.2718484752,
+   "last": 0.9990396702,
+   "volume": 1473.7049917742,
    "converted_last": {
-    "btc": 0.07809048,
-    "eth": 2.522259,
-    "usd": 3661.65
+    "btc": 0.07822433,
+    "eth": 2.525789,
+    "usd": 3667.72
    },
    "converted_volume": {
-    "btc": 112.472,
-    "eth": 3633,
-    "usd": 5273766
+    "btc": 115.28,
+    "eth": 3722,
+    "usd": 5405139
    },
    "bid_ask_spread_percentage": 0.602746,
-   "timestamp": "2026-12-14T11:00:39+00:00",
-   "last_traded_at": "2026-12-14T11:00:39+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:45+00:00",
+   "last_traded_at": "2026-12-14T11:31:45+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1345/small/hotcoin.png?1756783952"
+   },
+   "last": 3673.56,
+   "volume": 1471.915,
+   "converted_last": {
+    "btc": 0.07820891,
+    "eth": 2.528265,
+    "usd": 3671.32
+   },
+   "converted_volume": {
+    "btc": 115.117,
+    "eth": 3721,
+    "usd": 5403867
+   },
+   "bid_ask_spread_percentage": 0.010817,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/currencyExchange/xaut_usdt",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -273,29 +273,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/12/small/BTCC-LogoOnly_200x200.png?1722494798"
    },
-   "last": 3662.52,
-   "volume": 1211.1727,
+   "last": 3667.78,
+   "volume": 1295.4539,
    "converted_last": {
-    "btc": 0.07812505,
-    "eth": 2.521583,
-    "usd": 3660.66
+    "btc": 0.07808585,
+    "eth": 2.524287,
+    "usd": 3665.54
    },
    "converted_volume": {
-    "btc": 94.623,
-    "eth": 3054,
-    "usd": 4433697
+    "btc": 101.157,
+    "eth": 3270,
+    "usd": 4748539
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:01:58+00:00",
-   "last_traded_at": "2026-12-14T11:01:58+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:47+00:00",
+   "last_traded_at": "2026-12-14T11:31:47+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.btcc.com/en-US/spot/PAXGUSDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -306,29 +306,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
    },
-   "last": 3662.57,
-   "volume": 1125.3529,
+   "last": 3669.67,
+   "volume": 1201.1149,
    "converted_last": {
-    "btc": 0.07812612,
-    "eth": 2.521617,
-    "usd": 3660.71
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 87.919,
-    "eth": 2838,
-    "usd": 4119595
+    "btc": 93.838,
+    "eth": 3034,
+    "usd": 4405004
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:57+00:00",
+   "last_traded_at": "2026-12-14T11:32:57+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.toobit.com/en-US/spot/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -339,29 +339,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 3666.7,
-   "volume": 1016.77673,
+   "last": 3674.57,
+   "volume": 1062.30062,
    "converted_last": {
-    "btc": 0.07821422,
-    "eth": 2.524461,
-    "usd": 3664.84
+    "btc": 0.07823041,
+    "eth": 2.52896,
+    "usd": 3672.33
    },
    "converted_volume": {
-    "btc": 79.526,
-    "eth": 2567,
-    "usd": 3726326
+    "btc": 83.104,
+    "eth": 2687,
+    "usd": 3901115
    },
-   "bid_ask_spread_percentage": 0.059974,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012523,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/XAUT_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -372,29 +372,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/96/small/WeChat_Image_20220117220452.png?1706864283"
    },
-   "last": 3665.9,
-   "volume": 941.95547,
+   "last": 3672.0,
+   "volume": 936.227099,
    "converted_last": {
-    "btc": 0.07819715,
-    "eth": 2.52391,
-    "usd": 3664.04
+    "btc": 0.07817569,
+    "eth": 2.527191,
+    "usd": 3669.76
    },
    "converted_volume": {
-    "btc": 73.658,
-    "eth": 2377,
-    "usd": 3451365
+    "btc": 73.19,
+    "eth": 2366,
+    "usd": 3435727
    },
    "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:01:55+00:00",
-   "last_traded_at": "2026-12-14T11:01:55+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:44+00:00",
+   "last_traded_at": "2026-12-14T11:31:44+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.okx.com/trade-spot/xaut-usdt",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -405,29 +405,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
    },
-   "last": 3667.38,
-   "volume": 926.082,
+   "last": 3673.0,
+   "volume": 922.2277,
    "converted_last": {
-    "btc": 0.07822872,
-    "eth": 2.524929,
-    "usd": 3665.52
+    "btc": 0.07819698,
+    "eth": 2.527879,
+    "usd": 3670.76
    },
    "converted_volume": {
-    "btc": 72.446,
-    "eth": 2338,
-    "usd": 3394574
+    "btc": 72.115,
+    "eth": 2331,
+    "usd": 3385274
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitget.com/en/spot/XAUTUSDT_SPBL",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -438,29 +438,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/404/small/xt_logo_%E7%BB%BF.png?1761205934"
    },
-   "last": 3666.6,
-   "volume": 855.7201,
+   "last": 3673.5,
+   "volume": 846.7929,
    "converted_last": {
-    "btc": 0.07821208,
-    "eth": 2.524392,
-    "usd": 3664.74
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
    },
    "converted_volume": {
-    "btc": 66.928,
-    "eth": 2160,
-    "usd": 3135994
+    "btc": 66.226,
+    "eth": 2141,
+    "usd": 3108794
    },
-   "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012722,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.xt.com/trade/xaut_usdt",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -471,95 +471,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1272/small/Subtract.png?1706865272"
    },
-   "last": 3667.01,
-   "volume": 760.8248,
+   "last": 3673.5,
+   "volume": 778.718,
    "converted_last": {
-    "btc": 0.07822083,
-    "eth": 2.524674,
-    "usd": 3665.15
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
    },
    "converted_volume": {
-    "btc": 59.512,
-    "eth": 1921,
-    "usd": 2788539
+    "btc": 60.902,
+    "eth": 1969,
+    "usd": 2858874
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010817,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.orangex.com/spot/XAUT-USDT-SPOT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Tapbit",
-    "identifier": "tapbit",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1374/small/512.png?1755061400"
-   },
-   "last": 3667.5,
-   "volume": 734.097,
-   "converted_last": {
-    "btc": 0.07823128,
-    "eth": 2.525012,
-    "usd": 3665.64
-   },
-   "converted_volume": {
-    "btc": 57.429,
-    "eth": 1854,
-    "usd": 2690937
-   },
-   "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.tapbit.com/spot/exchange/XAUt_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "BitDelta",
-    "identifier": "bitdelta",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1317/small/BD_icon_200x200.png?1750403938"
-   },
-   "last": 3666.91,
-   "volume": 718.362,
-   "converted_last": {
-    "btc": 0.0782187,
-    "eth": 2.524605,
-    "usd": 3665.05
-   },
-   "converted_volume": {
-    "btc": 56.189,
-    "eth": 1814,
-    "usd": 2632834
-   },
-   "bid_ask_spread_percentage": -0.510764,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://bitdelta.com/en/trade/XAUT_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -570,29 +504,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11731/small/logo_200_200_2.png?1755659673"
    },
-   "last": 3663.66,
-   "volume": 713.0686,
+   "last": 3668.28,
+   "volume": 764.8296,
    "converted_last": {
-    "btc": 0.07814937,
-    "eth": 2.522368,
-    "usd": 3661.8
+    "btc": 0.0780965,
+    "eth": 2.524631,
+    "usd": 3666.04
    },
    "converted_volume": {
-    "btc": 55.726,
-    "eth": 1799,
-    "usd": 2611117
+    "btc": 59.731,
+    "eth": 1931,
+    "usd": 2803896
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.ourbit.com/exchange/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Tapbit",
+    "identifier": "tapbit",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1374/small/512.png?1755061400"
+   },
+   "last": 3673.5,
+   "volume": 749.925,
+   "converted_last": {
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
+   },
+   "converted_volume": {
+    "btc": 58.65,
+    "eth": 1896,
+    "usd": 2753167
+   },
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tapbit.com/spot/exchange/XAUt_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "BitDelta",
+    "identifier": "bitdelta",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1317/small/BD_icon_200x200.png?1750403938"
+   },
+   "last": 3672.58,
+   "volume": 703.2833,
+   "converted_last": {
+    "btc": 0.07818804,
+    "eth": 2.52759,
+    "usd": 3670.34
+   },
+   "converted_volume": {
+    "btc": 54.988,
+    "eth": 1778,
+    "usd": 2581287
+   },
+   "bid_ask_spread_percentage": -0.669777,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitdelta.com/en/trade/XAUT_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -603,29 +603,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 3662.74,
-   "volume": 648.7748,
+   "last": 3669.86,
+   "volume": 679.574,
    "converted_last": {
-    "btc": 0.07812975,
-    "eth": 2.521734,
-    "usd": 3660.88
+    "btc": 0.07813013,
+    "eth": 2.525718,
+    "usd": 3667.62
    },
    "converted_volume": {
-    "btc": 50.689,
-    "eth": 1636,
-    "usd": 2375089
+    "btc": 53.095,
+    "eth": 1716,
+    "usd": 2492419
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:58+00:00",
+   "last_traded_at": "2026-12-14T11:32:58+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/paxg_usdt",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -636,29 +636,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
    },
-   "last": 3666.0,
-   "volume": 569.0807,
+   "last": 3672.28,
+   "volume": 584.0696,
    "converted_last": {
-    "btc": 0.07819928,
-    "eth": 2.523979,
-    "usd": 3664.14
+    "btc": 0.07818166,
+    "eth": 2.527384,
+    "usd": 3670.04
    },
    "converted_volume": {
-    "btc": 44.501704,
-    "eth": 1436,
-    "usd": 2085193
+    "btc": 45.663528,
+    "eth": 1476,
+    "usd": 2143557
    },
-   "bid_ask_spread_percentage": 0.092147,
-   "timestamp": "2026-12-14T11:01:15+00:00",
-   "last_traded_at": "2026-12-14T11:01:15+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.091891,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.biconomy.com/exchange?coin=XAUT_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -669,29 +669,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1645/small/blofin_logo.jpeg?1718852326"
    },
-   "last": 3669.57,
-   "volume": 493.6827,
+   "last": 3672.74,
+   "volume": 513.6613,
    "converted_last": {
-    "btc": 0.07827544,
-    "eth": 2.526437,
-    "usd": 3667.71
+    "btc": 0.07819145,
+    "eth": 2.5277,
+    "usd": 3670.5
    },
    "converted_volume": {
-    "btc": 38.643229,
-    "eth": 1247,
-    "usd": 1810685
+    "btc": 40.163921,
+    "eth": 1298,
+    "usd": 1885393
    },
-   "bid_ask_spread_percentage": 0.063768,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.092302,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://blofin.com/spot/XAUT-USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -702,29 +702,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/118/small/LBank_200_200.png?1757347528"
    },
-   "last": 3666.8,
-   "volume": 454.2589,
+   "last": 3673.5,
+   "volume": 461.3426,
    "converted_last": {
-    "btc": 0.07821635,
-    "eth": 2.52453,
-    "usd": 3664.94
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
    },
    "converted_volume": {
-    "btc": 35.530473,
-    "eth": 1147,
-    "usd": 1664833
+    "btc": 36.080511,
+    "eth": 1166,
+    "usd": 1693707
    },
-   "bid_ask_spread_percentage": 0.015453,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:58+00:00",
+   "last_traded_at": "2026-12-14T11:32:58+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.lbank.com/trade/xaut_usdt",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -735,29 +735,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11852/small/Copy_of_GRXCHAIN.io_%28512_x_512_px%29.png?1754622658"
    },
-   "last": 3665.65,
-   "volume": 452.1251,
+   "last": 3666.47,
+   "volume": 458.9723,
    "converted_last": {
-    "btc": 0.07819182,
-    "eth": 2.523738,
-    "usd": 3663.79
+    "btc": 0.07805796,
+    "eth": 2.523385,
+    "usd": 3664.23
    },
    "converted_volume": {
-    "btc": 35.352484,
-    "eth": 1141,
-    "usd": 1656493
+    "btc": 35.826442,
+    "eth": 1158,
+    "usd": 1681781
    },
-   "bid_ask_spread_percentage": 0.018466,
-   "timestamp": "2026-12-14T11:02:35+00:00",
-   "last_traded_at": "2026-12-14T11:02:35+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.014635,
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.grovex.io/en_US/trade/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -768,29 +768,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
    },
-   "last": 3667.43,
-   "volume": 451.38132,
+   "last": 3673.5,
+   "volume": 455.65498,
    "converted_last": {
-    "btc": 0.07822979,
-    "eth": 2.524963,
-    "usd": 3665.57
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
    },
    "converted_volume": {
-    "btc": 35.311465,
-    "eth": 1140,
-    "usd": 1654571
+    "btc": 35.635695,
+    "eth": 1152,
+    "usd": 1672827
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bybit.com/trade/spot/XAUT/USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -801,62 +801,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/564/small/phemex-exchange-new-logo.png?1763018222"
    },
-   "last": 3669.5,
-   "volume": 441.0043,
+   "last": 3676.5,
+   "volume": 446.0306,
    "converted_last": {
-    "btc": 0.07827394,
-    "eth": 2.526389,
-    "usd": 3667.64
+    "btc": 0.0782715,
+    "eth": 2.530288,
+    "usd": 3674.26
    },
    "converted_volume": {
-    "btc": 34.519146,
-    "eth": 1114,
-    "usd": 1617445
+    "btc": 34.911483,
+    "eth": 1129,
+    "usd": 1638830
    },
-   "bid_ask_spread_percentage": 0.245151,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.163243,
+   "timestamp": "2026-12-14T11:32:58+00:00",
+   "last_traded_at": "2026-12-14T11:32:58+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://phemex.com/trade/XAUT-USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Deepcoin",
-    "identifier": "deepcoin",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1005/small/deepcoin.jpeg?1706864992"
-   },
-   "last": 3666.5,
-   "volume": 412.216,
-   "converted_last": {
-    "btc": 0.07820995,
-    "eth": 2.524323,
-    "usd": 3664.64
-   },
-   "converted_volume": {
-    "btc": 32.239393,
-    "eth": 1041,
-    "usd": 1510624
-   },
-   "bid_ask_spread_percentage": 0.012728,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=XAUT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -867,29 +834,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/787/small/logo.png?1706864819"
    },
-   "last": 3662.57,
-   "volume": 398.1074,
+   "last": 3668.1532,
+   "volume": 422.4951,
    "converted_last": {
-    "btc": 0.07812612,
-    "eth": 2.521617,
-    "usd": 3660.71
+    "btc": 0.0780938,
+    "eth": 2.524544,
+    "usd": 3665.91
    },
    "converted_volume": {
-    "btc": 31.102586,
-    "eth": 1004,
-    "usd": 1457357
+    "btc": 32.994247,
+    "eth": 1067,
+    "usd": 1548830
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://dashboard.azbit.com/exchange/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Deepcoin",
+    "identifier": "deepcoin",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1005/small/deepcoin.jpeg?1706864992"
+   },
+   "last": 3673.5,
+   "volume": 411.05,
+   "converted_last": {
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
+   },
+   "converted_volume": {
+    "btc": 32.147246,
+    "eth": 1039,
+    "usd": 1509070
+   },
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=XAUT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -900,95 +900,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 3660.8,
-   "volume": 388.6747,
+   "last": 3667.41,
+   "volume": 398.9975,
    "converted_last": {
-    "btc": 0.07808836,
-    "eth": 2.520399,
-    "usd": 3658.95
+    "btc": 0.07807797,
+    "eth": 2.524032,
+    "usd": 3665.17
    },
    "converted_volume": {
-    "btc": 30.350971,
-    "eth": 979.615,
-    "usd": 1422139
+    "btc": 31.152917,
+    "eth": 1007,
+    "usd": 1462394
    },
-   "bid_ask_spread_percentage": 0.090036,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.074951,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Hibt",
-    "identifier": "hibt",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11765/small/1000125652.jpg?1732085736"
-   },
-   "last": 3666.6,
-   "volume": 378.60968999999983,
-   "converted_last": {
-    "btc": 0.07821208,
-    "eth": 2.524392,
-    "usd": 3664.74
-   },
-   "converted_volume": {
-    "btc": 29.611853,
-    "eth": 955.759,
-    "usd": 1387507
-   },
-   "bid_ask_spread_percentage": 0.010907,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://hibt.com/trade/XAUT-USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Toobit",
-    "identifier": "toobit",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
-   },
-   "last": 3666.5,
-   "volume": 367.710697,
-   "converted_last": {
-    "btc": 0.07820995,
-    "eth": 2.524323,
-    "usd": 3664.64
-   },
-   "converted_volume": {
-    "btc": 28.758635,
-    "eth": 928.221,
-    "usd": 1347528
-   },
-   "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/XAUT_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -999,29 +933,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11765/small/1000125652.jpg?1732085736"
    },
-   "last": 3662.58,
-   "volume": 364.458885,
+   "last": 3669.67,
+   "volume": 388.25512499999985,
    "converted_last": {
-    "btc": 0.07812633,
-    "eth": 2.521624,
-    "usd": 3660.72
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 28.473836,
-    "eth": 919.028,
-    "usd": 1334183
+    "btc": 30.332855,
+    "eth": 980.572,
+    "usd": 1423898
    },
-   "bid_ask_spread_percentage": 0.100431,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.100289,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://hibt.com/trade/PAXG-USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11765/small/1000125652.jpg?1732085736"
+   },
+   "last": 3673.7,
+   "volume": 385.9331999999998,
+   "converted_last": {
+    "btc": 0.07821189,
+    "eth": 2.528361,
+    "usd": 3671.46
+   },
+   "converted_volume": {
+    "btc": 30.184564,
+    "eth": 975.778,
+    "usd": 1416937
+   },
+   "bid_ask_spread_percentage": 0.010891,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/XAUT-USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1139/small/Toobit_logo400X400.png?1706865157"
+   },
+   "last": 3673.6,
+   "volume": 366.433399,
+   "converted_last": {
+    "btc": 0.07820976,
+    "eth": 2.528292,
+    "usd": 3671.36
+   },
+   "converted_volume": {
+    "btc": 28.658667,
+    "eth": 926.451,
+    "usd": 1345308
+   },
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:57+00:00",
+   "last_traded_at": "2026-12-14T11:32:57+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/XAUT_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "GOLD(XAUT)",
@@ -1032,29 +1032,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 3666.45,
-   "volume": 350.00451,
+   "last": 3674.09,
+   "volume": 352.36441,
    "converted_last": {
-    "btc": 0.07820888,
-    "eth": 2.524289,
-    "usd": 3664.59
+    "btc": 0.07822019,
+    "eth": 2.528629,
+    "usd": 3671.85
    },
    "converted_volume": {
-    "btc": 27.373462,
-    "eth": 883.512,
-    "usd": 1282624
+    "btc": 27.562011,
+    "eth": 890.999,
+    "usd": 1293828
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.011634,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/GOLD(XAUT)_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
+   },
+   "last": 3668.54,
+   "volume": 325.412,
+   "converted_last": {
+    "btc": 0.07810203,
+    "eth": 2.52481,
+    "usd": 3666.3
+   },
+   "converted_volume": {
+    "btc": 25.415338,
+    "eth": 821.603,
+    "usd": 1193058
+   },
+   "bid_ask_spread_percentage": 0.020448,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/front/market",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "Coinstore",
+    "identifier": "coinstore",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/747/small/CS_New_Logo_Pink.png?1751613895"
+   },
+   "last": 3669.06,
+   "volume": 324.8378,
+   "converted_last": {
+    "btc": 0.0781131,
+    "eth": 2.525168,
+    "usd": 3666.82
+   },
+   "converted_volume": {
+    "btc": 25.374088,
+    "eth": 820.27,
+    "usd": 1191122
+   },
+   "bid_ask_spread_percentage": 0.02072,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinstore.com/#/spot/PAXGUSDT",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1066,28 +1132,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/1144/small/deribit-spot.jpg?1756737820"
    },
    "last": 3672.0,
-   "volume": 325.42391,
+   "volume": 324.56032,
    "converted_last": {
-    "btc": 0.07832727,
-    "eth": 2.52811,
-    "usd": 3670.14
+    "btc": 0.07817569,
+    "eth": 2.527191,
+    "usd": 3669.76
    },
    "converted_volume": {
-    "btc": 25.489567,
-    "eth": 822.707,
-    "usd": 1194351
+    "btc": 25.372728,
+    "eth": 820.226,
+    "usd": 1191058
    },
-   "bid_ask_spread_percentage": 0.02896,
-   "timestamp": "2026-12-14T10:55:14+00:00",
-   "last_traded_at": "2026-12-14T10:55:14+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": true,
+   "bid_ask_spread_percentage": 0.028643,
+   "timestamp": "2026-12-14T11:16:06+00:00",
+   "last_traded_at": "2026-12-14T11:16:06+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.deribit.com/spot/PAXG_USDC",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1098,94 +1164,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/23/small/Coinbase_Coin_Primary.png?1706864258"
    },
-   "last": 3661.78,
-   "volume": 323.98808,
+   "last": 3665.88,
+   "volume": 324.70145,
    "converted_last": {
-    "btc": 0.07826799,
-    "eth": 2.52363,
-    "usd": 3663.64
+    "btc": 0.07827239,
+    "eth": 2.526063,
+    "usd": 3668.12
    },
    "converted_volume": {
-    "btc": 25.357895,
-    "eth": 817.626,
-    "usd": 1186974
+    "btc": 25.415158,
+    "eth": 820.216,
+    "usd": 1191044
    },
-   "bid_ask_spread_percentage": 0.036321,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.044732,
+   "timestamp": "2026-12-14T11:31:43+00:00",
+   "last_traded_at": "2026-12-14T11:31:43+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.coinbase.com/trade/PAXG-USD",
    "token_info_url": null,
    "coin_id": "pax-gold",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "CoinW",
-    "identifier": "coinw",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
-   },
-   "last": 3663.52,
-   "volume": 304.916,
-   "converted_last": {
-    "btc": 0.07814638,
-    "eth": 2.522271,
-    "usd": 3661.66
-   },
-   "converted_volume": {
-    "btc": 23.828083,
-    "eth": 769.081,
-    "usd": 1116500
-   },
-   "bid_ask_spread_percentage": 0.011911,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.coinw.com/front/market",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "Coinstore",
-    "identifier": "coinstore",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/747/small/CS_New_Logo_Pink.png?1751613895"
-   },
-   "last": 3663.4,
-   "volume": 303.8672,
-   "converted_last": {
-    "btc": 0.07814382,
-    "eth": 2.522189,
-    "usd": 3661.54
-   },
-   "converted_volume": {
-    "btc": 23.745345,
-    "eth": 766.41,
-    "usd": 1112623
-   },
-   "bid_ask_spread_percentage": 0.020479,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.coinstore.com/#/spot/PAXGUSDT",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1196,29 +1196,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/61/small/kucoin.png?1706864282"
    },
-   "last": 3664.15,
-   "volume": 295.0378,
+   "last": 3667.87,
+   "volume": 299.5284,
    "converted_last": {
-    "btc": 0.07815982,
-    "eth": 2.522705,
-    "usd": 3662.29
+    "btc": 0.07808777,
+    "eth": 2.524349,
+    "usd": 3665.63
    },
    "converted_volume": {
-    "btc": 23.060102,
-    "eth": 744.293,
-    "usd": 1080515
+    "btc": 23.389504,
+    "eth": 756.114,
+    "usd": 1097960
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:14+00:00",
+   "last_traded_at": "2026-12-14T11:31:14+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kucoin.com/trade/PAXG-USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1229,29 +1229,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/564/small/phemex-exchange-new-logo.png?1763018222"
    },
-   "last": 3659.75,
-   "volume": 291.58317,
+   "last": 3664.67,
+   "volume": 294.72734,
    "converted_last": {
-    "btc": 0.07806597,
-    "eth": 2.519676,
-    "usd": 3657.9
+    "btc": 0.07801964,
+    "eth": 2.522146,
+    "usd": 3662.43
    },
    "converted_volume": {
-    "btc": 22.762722,
-    "eth": 734.695,
-    "usd": 1066581
+    "btc": 22.994521,
+    "eth": 743.345,
+    "usd": 1079419
    },
-   "bid_ask_spread_percentage": 0.215483,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.232366,
+   "timestamp": "2026-12-14T11:32:58+00:00",
+   "last_traded_at": "2026-12-14T11:32:58+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://phemex.com/trade/PAXG-USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1262,28 +1262,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/29/small/kraken.jpg?1706864265"
    },
-   "last": 3661.21,
-   "volume": 274.19329496,
+   "last": 3664.06,
+   "volume": 280.41879774,
    "converted_last": {
-    "btc": 0.0782558,
-    "eth": 2.523237,
-    "usd": 3663.07
+    "btc": 0.07823353,
+    "eth": 2.524809,
+    "usd": 3666.3
    },
    "converted_volume": {
-    "btc": 21.457217,
-    "eth": 691.855,
-    "usd": 1004388
+    "btc": 21.938152,
+    "eth": 708.004,
+    "usd": 1028099
    },
-   "bid_ask_spread_percentage": 0.011093,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.016096,
+   "timestamp": "2026-12-14T11:31:46+00:00",
+   "last_traded_at": "2026-12-14T11:31:46+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://pro.kraken.com/app/trade/paxg-usd",
    "token_info_url": null,
    "coin_id": "pax-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1294,29 +1294,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/254/small/unnamed_%281%29.png?1706864350"
    },
-   "last": 3662.58,
-   "volume": 258.52905,
+   "last": 3669.67,
+   "volume": 277.24134,
    "converted_last": {
-    "btc": 0.07812633,
-    "eth": 2.521624,
-    "usd": 3660.72
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 20.197927,
-    "eth": 651.913,
-    "usd": 946404
+    "btc": 21.659782,
+    "eth": 700.197,
+    "usd": 1016763
    },
-   "bid_ask_spread_percentage": 0.103124,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.102457,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitrue.com/trade/paxg_usdt",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "0X21CAEF8A43163EEA865BAEE23B9C2E327696A3BF",
@@ -1327,29 +1327,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1111/small/pancakeswap.jpeg?1706865132"
    },
-   "last": 3662.8208221145,
-   "volume": 254.958679,
+   "last": 3674.502943435,
+   "volume": 255.668115,
    "converted_last": {
-    "btc": 0.07823917,
-    "eth": 2.521423,
-    "usd": 3660.43
+    "btc": 0.07839783,
+    "eth": 2.528566,
+    "usd": 3671.76
    },
    "converted_volume": {
-    "btc": 19.947755,
-    "eth": 642.859,
-    "usd": 933259
+    "btc": 20.043826,
+    "eth": 646.474,
+    "usd": 938751
    },
    "bid_ask_spread_percentage": 0.6029,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tether-gold-tokens",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
-   "coin_mcap_usd": 105114402.05519292
+   "coin_mcap_usd": 105349385.15124635
   },
   {
    "base": "XAUT",
@@ -1360,29 +1360,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1345/small/hotcoin.png?1756783952"
    },
-   "last": 3665.45,
-   "volume": 249.5138,
+   "last": 3671.35,
+   "volume": 248.7914,
    "converted_last": {
-    "btc": 0.07818755,
-    "eth": 2.5236,
-    "usd": 3663.59
+    "btc": 0.07816186,
+    "eth": 2.526744,
+    "usd": 3669.11
    },
    "converted_volume": {
-    "btc": 19.508873,
-    "eth": 629.673,
-    "usd": 914117
+    "btc": 19.445998,
+    "eth": 628.632,
+    "usd": 912843
    },
-   "bid_ask_spread_percentage": 0.15951,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.157086,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.hotcoin.com/currencyExchange/xaut_usdc",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -1393,29 +1393,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 75.564,
-   "volume": 231.585,
+   "last": 75.673,
+   "volume": 239.9,
    "converted_last": {
-    "btc": 0.07814344,
-    "eth": 2.52397,
-    "usd": 3664.13
+    "btc": 0.07828458,
+    "eth": 2.527734,
+    "usd": 3670.55
    },
    "converted_volume": {
-    "btc": 18.096849,
-    "eth": 584.514,
-    "usd": 848558
+    "btc": 18.780471,
+    "eth": 606.403,
+    "usd": 880564
    },
-   "bid_ask_spread_percentage": 0.08596,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.047567,
+   "timestamp": "2026-12-14T11:31:15+00:00",
+   "last_traded_at": "2026-12-14T11:31:15+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/XAUT_WBT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "whitebit",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -1426,62 +1426,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1172/small/coinw_new_logo.png?1713879109"
    },
-   "last": 3666.14,
-   "volume": 225.6925,
+   "last": 3670.9,
+   "volume": 226.329,
    "converted_last": {
-    "btc": 0.07820227,
-    "eth": 2.524075,
-    "usd": 3664.28
+    "btc": 0.07815228,
+    "eth": 2.526434,
+    "usd": 3668.66
    },
    "converted_volume": {
-    "btc": 17.649666,
-    "eth": 569.665,
-    "usd": 827001
+    "btc": 17.688126,
+    "eth": 571.805,
+    "usd": 830324
    },
-   "bid_ask_spread_percentage": 0.103019,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.102867,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.coinw.com/front/market",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Gate",
-    "identifier": "gate",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
-   },
-   "last": 3667.22,
-   "volume": 222.8253,
-   "converted_last": {
-    "btc": 0.07822531,
-    "eth": 2.524819,
-    "usd": 3665.36
-   },
-   "converted_volume": {
-    "btc": 17.430578,
-    "eth": 562.594,
-    "usd": 816735
-   },
-   "bid_ask_spread_percentage": 0.012181,
-   "timestamp": "2026-12-14T11:02:35+00:00",
-   "last_traded_at": "2026-12-14T11:02:35+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://gate.io/trade/XAUT_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -1492,29 +1459,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/4/small/BItfinex.png?1706864245"
    },
-   "last": 3666.3,
-   "volume": 222.69716597,
+   "last": 3672.8,
+   "volume": 224.10986759,
    "converted_last": {
-    "btc": 0.07820568,
-    "eth": 2.524185,
-    "usd": 3664.44
+    "btc": 0.07819273,
+    "eth": 2.527742,
+    "usd": 3670.56
    },
    "converted_volume": {
-    "btc": 17.416184,
-    "eth": 562.129,
-    "usd": 816061
+    "btc": 17.523761,
+    "eth": 566.492,
+    "usd": 822608
    },
-   "bid_ask_spread_percentage": 0.081811,
-   "timestamp": "2026-12-14T11:01:57+00:00",
-   "last_traded_at": "2026-12-14T11:01:57+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.081655,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://trading.bitfinex.com/t/XAUT:UST?type=exchange",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
+   },
+   "last": 3673.81,
+   "volume": 223.3851,
+   "converted_last": {
+    "btc": 0.07821423,
+    "eth": 2.528437,
+    "usd": 3671.57
+   },
+   "converted_volume": {
+    "btc": 17.471893,
+    "eth": 564.815,
+    "usd": 820173
+   },
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://gate.io/trade/XAUT_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -1525,29 +1525,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11731/small/logo_200_200_2.png?1755659673"
    },
-   "last": 3667.4,
-   "volume": 217.6019,
+   "last": 3672.3,
+   "volume": 219.8064,
    "converted_last": {
-    "btc": 0.07822915,
-    "eth": 2.524943,
-    "usd": 3665.54
+    "btc": 0.07818208,
+    "eth": 2.527398,
+    "usd": 3670.06
    },
    "converted_volume": {
-    "btc": 17.022811,
-    "eth": 549.432,
-    "usd": 797629
+    "btc": 17.184922,
+    "eth": 555.538,
+    "usd": 806702
    },
-   "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.ourbit.com/exchange/XAUT_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -1561,26 +1561,26 @@
    "last": 0.078097,
    "volume": 200.3378,
    "converted_last": {
-    "btc": 0.07817641,
-    "eth": 2.520678,
-    "usd": 3659.35
+    "btc": 0.07822852,
+    "eth": 2.524647,
+    "usd": 3666.06
    },
    "converted_volume": {
-    "btc": 15.661691,
-    "eth": 504.987,
-    "usd": 733106
+    "btc": 15.67213,
+    "eth": 505.782,
+    "usd": 734451
    },
-   "bid_ask_spread_percentage": 0.240268,
+   "bid_ask_spread_percentage": 0.228789,
    "timestamp": "2026-12-14T10:43:16+00:00",
    "last_traded_at": "2026-12-14T10:43:16+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kucoin.com/trade/PAXG-BTC",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "bitcoin",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1591,29 +1591,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 3655.62,
-   "volume": 189.6788,
+   "last": 3671.16,
+   "volume": 195.6822,
    "converted_last": {
-    "btc": 0.07797787,
-    "eth": 2.516832,
-    "usd": 3653.77
+    "btc": 0.07815781,
+    "eth": 2.526613,
+    "usd": 3668.92
    },
    "converted_volume": {
-    "btc": 14.790749,
-    "eth": 477.39,
-    "usd": 693042
+    "btc": 15.294092,
+    "eth": 494.413,
+    "usd": 717942
    },
-   "bid_ask_spread_percentage": 0.229425,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.209293,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/PAXG_USDC",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "CGO",
@@ -1624,29 +1624,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/254/small/unnamed_%281%29.png?1706864350"
    },
-   "last": 118.55,
-   "volume": 5438.77,
+   "last": 118.64,
+   "volume": 5476.8,
    "converted_last": {
-    "btc": 0.00252878,
-    "eth": 0.08161967,
-    "usd": 118.49
+    "btc": 0.00252581,
+    "eth": 0.08165195,
+    "usd": 118.57
    },
    "converted_volume": {
-    "btc": 13.753479,
-    "eth": 443.911,
-    "usd": 644439
+    "btc": 13.833341,
+    "eth": 447.191,
+    "usd": 649371
    },
-   "bid_ask_spread_percentage": 0.05059,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.218855,
+   "timestamp": "2026-12-14T11:32:14+00:00",
+   "last_traded_at": "2026-12-14T11:32:14+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitrue.com/trade/cgo_usdt",
    "token_info_url": null,
    "coin_id": "comtech-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2843744.9795503006
+   "coin_mcap_usd": 2845338.355735097
   },
   {
    "base": "XAUT",
@@ -1657,95 +1657,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 3660.29,
-   "volume": 156.59091,
+   "last": 3674.18,
+   "volume": 162.05189,
    "converted_last": {
-    "btc": 0.07807749,
-    "eth": 2.520048,
-    "usd": 3658.44
+    "btc": 0.07822211,
+    "eth": 2.528691,
+    "usd": 3671.94
    },
    "converted_volume": {
-    "btc": 12.226224,
-    "eth": 394.617,
-    "usd": 572878
+    "btc": 12.67604,
+    "eth": 409.779,
+    "usd": 595044
    },
-   "bid_ask_spread_percentage": 0.198979,
-   "timestamp": "2026-12-14T10:59:58+00:00",
-   "last_traded_at": "2026-12-14T10:59:58+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.147266,
+   "timestamp": "2026-12-14T11:28:33+00:00",
+   "last_traded_at": "2026-12-14T11:28:33+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/XAUT_USDC",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDC",
-   "market": {
-    "name": "Tapbit",
-    "identifier": "tapbit",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1374/small/512.png?1755061400"
-   },
-   "last": 3667.5,
-   "volume": 151.975,
-   "converted_last": {
-    "btc": 0.07823128,
-    "eth": 2.525012,
-    "usd": 3665.64
-   },
-   "converted_volume": {
-    "btc": 11.889199,
-    "eth": 383.739,
-    "usd": 557086
-   },
-   "bid_ask_spread_percentage": 0.242487,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.tapbit.com/spot/exchange/XAUT_USDC",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "bitcastle",
-    "identifier": "bitcastle",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1341/small/bitcastle_logo.png?1706865343"
-   },
-   "last": 3666.32,
-   "volume": 150.4049,
-   "converted_last": {
-    "btc": 0.07820611,
-    "eth": 2.524199,
-    "usd": 3664.46
-   },
-   "converted_volume": {
-    "btc": 11.762582,
-    "eth": 379.652,
-    "usd": 551153
-   },
-   "bid_ask_spread_percentage": 0.017365,
-   "timestamp": "2026-12-14T11:02:37+00:00",
-   "last_traded_at": "2026-12-14T11:02:37+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://bitcastle.io/en/exchange/XAUT_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -1756,29 +1690,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
    },
-   "last": 3663.65,
-   "volume": 147.64858,
+   "last": 3668.28,
+   "volume": 158.11908,
    "converted_last": {
-    "btc": 0.07814916,
-    "eth": 2.522361,
-    "usd": 3661.79
+    "btc": 0.0780965,
+    "eth": 2.524631,
+    "usd": 3666.04
    },
    "converted_volume": {
-    "btc": 11.538612,
-    "eth": 372.423,
-    "usd": 540659
+    "btc": 12.348546,
+    "eth": 399.192,
+    "usd": 579671
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kcex.com/exchange/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDC",
+   "market": {
+    "name": "Tapbit",
+    "identifier": "tapbit",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1374/small/512.png?1755061400"
+   },
+   "last": 3673.5,
+   "volume": 155.6,
+   "converted_last": {
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
+   },
+   "converted_volume": {
+    "btc": 12.169107,
+    "eth": 393.392,
+    "usd": 571248
+   },
+   "bid_ask_spread_percentage": 0.242071,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tapbit.com/spot/exchange/XAUT_USDC",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "bitcastle",
+    "identifier": "bitcastle",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1341/small/bitcastle_logo.png?1706865343"
+   },
+   "last": 3673.88,
+   "volume": 154.8927,
+   "converted_last": {
+    "btc": 0.07821572,
+    "eth": 2.528485,
+    "usd": 3671.64
+   },
+   "converted_volume": {
+    "btc": 12.115044,
+    "eth": 391.644,
+    "usd": 568710
+   },
+   "bid_ask_spread_percentage": 0.018169,
+   "timestamp": "2026-12-14T11:33:00+00:00",
+   "last_traded_at": "2026-12-14T11:33:00+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitcastle.io/en/exchange/XAUT_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -1789,29 +1789,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/96/small/WeChat_Image_20220117220452.png?1706864283"
    },
-   "last": 3663.0,
-   "volume": 145.956987,
+   "last": 3668.7,
+   "volume": 141.416416,
    "converted_last": {
-    "btc": 0.07813529,
-    "eth": 2.521913,
-    "usd": 3661.14
+    "btc": 0.07810544,
+    "eth": 2.52492,
+    "usd": 3666.46
    },
    "converted_volume": {
-    "btc": 11.404392,
-    "eth": 368.091,
-    "usd": 534370
+    "btc": 11.045391,
+    "eth": 357.065,
+    "usd": 518498
    },
    "bid_ask_spread_percentage": 0.018183,
-   "timestamp": "2026-12-14T11:01:17+00:00",
-   "last_traded_at": "2026-12-14T11:01:17+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:44+00:00",
+   "last_traded_at": "2026-12-14T11:31:44+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.okx.com/trade-spot/paxg-usdt",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "GOLD(PAXG)",
@@ -1822,62 +1822,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
    },
-   "last": 3664.55,
-   "volume": 140.47516,
+   "last": 3670.06,
+   "volume": 140.37273,
    "converted_last": {
-    "btc": 0.07816836,
-    "eth": 2.522981,
-    "usd": 3662.69
+    "btc": 0.07813439,
+    "eth": 2.525856,
+    "usd": 3667.82
    },
    "converted_volume": {
-    "btc": 10.980712,
-    "eth": 354.416,
-    "usd": 514517
+    "btc": 10.967938,
+    "eth": 354.561,
+    "usd": 514862
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.mexc.com/exchange/GOLD(PAXG)_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "DigiFinex",
-    "identifier": "digifinex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/225/small/DF_logo.png?1706864334"
-   },
-   "last": 3666.73,
-   "volume": 137.3068,
-   "converted_last": {
-    "btc": 0.07821486,
-    "eth": 2.524481,
-    "usd": 3664.87
-   },
-   "converted_volume": {
-    "btc": 10.739432,
-    "eth": 346.628,
-    "usd": 503212
-   },
-   "bid_ask_spread_percentage": 0.162383,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/xaut",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1888,28 +1855,61 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1611/small/niza-200x200.png?1716952078"
    },
-   "last": 3661.21,
-   "volume": 137.09664748,
+   "last": 3664.06,
+   "volume": 140.20939887,
    "converted_last": {
-    "btc": 0.0782558,
-    "eth": 2.523237,
-    "usd": 3663.07
+    "btc": 0.07823353,
+    "eth": 2.524809,
+    "usd": 3666.3
    },
    "converted_volume": {
-    "btc": 10.728608,
-    "eth": 345.927,
-    "usd": 502194
+    "btc": 10.969076,
+    "eth": 354.002,
+    "usd": 514050
    },
-   "bid_ask_spread_percentage": 0.010546,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.018731,
+   "timestamp": "2026-12-14T11:31:46+00:00",
+   "last_traded_at": "2026-12-14T11:31:46+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://trade.niza.io/trade/paxg-usd",
    "token_info_url": null,
    "coin_id": "pax-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "DigiFinex",
+    "identifier": "digifinex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/225/small/DF_logo.png?1706864334"
+   },
+   "last": 3674.87,
+   "volume": 136.8773,
+   "converted_last": {
+    "btc": 0.0782368,
+    "eth": 2.529166,
+    "usd": 3672.63
+   },
+   "converted_volume": {
+    "btc": 10.708841,
+    "eth": 346.185,
+    "usd": 502699
+   },
+   "bid_ask_spread_percentage": 0.162688,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/xaut",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -1920,29 +1920,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/11948/small/zoomex.png?1747987100"
    },
-   "last": 3667.43,
-   "volume": 135.4144,
+   "last": 3673.5,
+   "volume": 136.69649,
    "converted_last": {
-    "btc": 0.07822979,
-    "eth": 2.524963,
-    "usd": 3665.57
+    "btc": 0.07820763,
+    "eth": 2.528223,
+    "usd": 3671.26
    },
    "converted_volume": {
-    "btc": 10.59344,
-    "eth": 341.916,
-    "usd": 496371
+    "btc": 10.690708,
+    "eth": 345.599,
+    "usd": 501848
    },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.zoomex.com/trade/spot/XAUT/USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -1953,29 +1953,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22200/small/bitbaby_transparent_200x200.png?1769586370"
    },
-   "last": 3663.65,
-   "volume": 118.9017,
+   "last": 3669.67,
+   "volume": 127.872,
    "converted_last": {
-    "btc": 0.07814916,
-    "eth": 2.522361,
-    "usd": 3661.79
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 9.292068,
-    "eth": 299.913,
-    "usd": 435394
+    "btc": 9.990139,
+    "eth": 322.952,
+    "usd": 468962
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitbaby.com/en-us/spot/PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -1986,127 +1986,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1026/small/pionex.png?1706865056"
    },
-   "last": 3662.57,
-   "volume": 117.992131,
+   "last": 3669.67,
+   "volume": 125.655072,
    "converted_last": {
-    "btc": 0.07812612,
-    "eth": 2.521617,
-    "usd": 3660.71
+    "btc": 0.07812609,
+    "eth": 2.525587,
+    "usd": 3667.43
    },
    "converted_volume": {
-    "btc": 9.218267,
-    "eth": 297.531,
-    "usd": 431935
+    "btc": 9.816939,
+    "eth": 317.353,
+    "usd": 460831
    },
-   "bid_ask_spread_percentage": 0.019556,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010273,
+   "timestamp": "2026-12-14T11:32:57+00:00",
+   "last_traded_at": "2026-12-14T11:32:57+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.pionex.com/en/trade/PAXG_USDT/Bot",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "WBT",
-   "market": {
-    "name": "WhiteBIT",
-    "identifier": "whitebit",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
-   },
-   "last": 75.469,
-   "volume": 116.387,
-   "converted_last": {
-    "btc": 0.0780452,
-    "eth": 2.520797,
-    "usd": 3659.52
-   },
-   "converted_volume": {
-    "btc": 9.083447,
-    "eth": 293.388,
-    "usd": 425921
-   },
-   "bid_ask_spread_percentage": 0.1178,
-   "timestamp": "2026-12-14T11:01:15+00:00",
-   "last_traded_at": "2026-12-14T11:01:15+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/PAXG_WBT",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "whitebit",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "TRY",
-   "market": {
-    "name": "Binance",
-    "identifier": "binance",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
-   },
-   "last": 187583.0,
-   "volume": 114.7532,
-   "converted_last": {
-    "btc": 0.07826039,
-    "eth": 2.523385,
-    "usd": 3663.28
-   },
-   "converted_volume": {
-    "btc": 8.980631,
-    "eth": 289.567,
-    "usd": 420373
-   },
-   "bid_ask_spread_percentage": 0.017463,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/XAUT_TRY",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
-   "target": "0X68749665FF8D2D112FA859AA293F07A622782F38",
-   "market": {
-    "name": "Fluid (Ethereum)",
-    "identifier": "fluid",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11940/small/fluid.png?1764228207"
-   },
-   "last": 0.998815,
-   "volume": 112.9638731921,
-   "converted_last": {
-    "btc": 0.07806785,
-    "eth": 2.521529,
-    "usd": 3660.59
-   },
-   "converted_volume": {
-    "btc": 8.818847,
-    "eth": 284.842,
-    "usd": 413514
-   },
-   "bid_ask_spread_percentage": 0.602879,
-   "timestamp": "2026-12-14T10:48:13+00:00",
-   "last_traded_at": "2026-12-14T10:48:13+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -2117,95 +2019,127 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/21985/small/Official_BitKan_Logo_%28For_CoinGecko_Exchange_Listing%29.png?1750910878"
    },
-   "last": 3666.0,
-   "volume": 110.989204,
+   "last": 3673.0,
+   "volume": 122.908421,
    "converted_last": {
-    "btc": 0.07819928,
-    "eth": 2.523979,
-    "usd": 3664.14
+    "btc": 0.07819698,
+    "eth": 2.527879,
+    "usd": 3670.76
    },
    "converted_volume": {
-    "btc": 8.679276,
-    "eth": 280.134,
-    "usd": 406680
+    "btc": 9.611068,
+    "eth": 310.698,
+    "usd": 451167
    },
-   "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:30:42+00:00",
+   "last_traded_at": "2026-12-14T11:30:42+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bitkan.com/trade/XAUT-USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
-   "base": "XAUM",
-   "target": "USDT",
+   "base": "XAUT",
+   "target": "TRY",
    "market": {
-    "name": "KuCoin",
-    "identifier": "kucoin",
+    "name": "Binance",
+    "identifier": "binance",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/61/small/kucoin.png?1706864282"
+    "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 3681.82,
-   "volume": 107.2484,
+   "last": 187862.0,
+   "volume": 117.2971,
    "converted_last": {
-    "btc": 0.07853674,
-    "eth": 2.534871,
-    "usd": 3679.95
+    "btc": 0.07831777,
+    "eth": 2.527527,
+    "usd": 3670.25
    },
    "converted_volume": {
-    "btc": 8.42294,
-    "eth": 271.861,
-    "usd": 394669
+    "btc": 9.186447,
+    "eth": 296.472,
+    "usd": 430509
    },
-   "bid_ask_spread_percentage": 0.237032,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.017987,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/XAUM-USDT",
-   "token_info_url": null,
-   "coin_id": "matrixdock-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 63927237.412882745
-  },
-  {
-   "base": "GOLD(XAUT)",
-   "target": "USD1",
-   "market": {
-    "name": "MEXC",
-    "identifier": "mxc",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
-   },
-   "last": 3668.0,
-   "volume": 105.26244,
-   "converted_last": {
-    "btc": 0.07815038,
-    "eth": 2.524194,
-    "usd": 3664.46
-   },
-   "converted_volume": {
-    "btc": 8.226299,
-    "eth": 265.703,
-    "usd": 385729
-   },
-   "bid_ask_spread_percentage": 0.103514,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/GOLD(XAUT)_USD1",
+   "trade_url": "https://www.binance.com/en/trade/XAUT_TRY",
    "token_info_url": null,
    "coin_id": "tether-gold",
-   "target_coin_id": "usd1-wlfi",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "PAXG",
+   "target": "WBT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
+   },
+   "last": 75.471,
+   "volume": 117.593,
+   "converted_last": {
+    "btc": 0.07807561,
+    "eth": 2.520987,
+    "usd": 3660.75
+   },
+   "converted_volume": {
+    "btc": 9.181145,
+    "eth": 296.45,
+    "usd": 430478
+   },
+   "bid_ask_spread_percentage": 0.107153,
+   "timestamp": "2026-12-14T11:29:04+00:00",
+   "last_traded_at": "2026-12-14T11:29:04+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/PAXG_WBT",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "whitebit",
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
+   "target": "0X68749665FF8D2D112FA859AA293F07A622782F38",
+   "market": {
+    "name": "Fluid (Ethereum)",
+    "identifier": "fluid",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11940/small/fluid.png?1764228207"
+   },
+   "last": 0.9992391492,
+   "volume": 114.9793156431,
+   "converted_last": {
+    "btc": 0.07823995,
+    "eth": 2.526293,
+    "usd": 3668.45
+   },
+   "converted_volume": {
+    "btc": 8.995976,
+    "eth": 290.471,
+    "usd": 421796
+   },
+   "bid_ask_spread_percentage": 0.602881,
+   "timestamp": "2026-12-14T11:03:24+00:00",
+   "last_traded_at": "2026-12-14T11:03:24+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether-gold",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -2216,29 +2150,95 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
    },
-   "last": 3662.17,
-   "volume": 105.0057,
+   "last": 3668.27,
+   "volume": 110.0572,
    "converted_last": {
-    "btc": 0.07811759,
-    "eth": 2.521342,
-    "usd": 3660.31
+    "btc": 0.07809628,
+    "eth": 2.524624,
+    "usd": 3666.03
    },
    "converted_volume": {
-    "btc": 8.202792,
-    "eth": 264.755,
-    "usd": 384354
+    "btc": 8.595058,
+    "eth": 277.853,
+    "usd": 403473
    },
-   "bid_ask_spread_percentage": 0.012184,
-   "timestamp": "2026-12-14T11:01:15+00:00",
-   "last_traded_at": "2026-12-14T11:01:15+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.011911,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.biconomy.com/exchange?coin=PAXG_USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "GOLD(XAUT)",
+   "target": "USD1",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/409/small/164286be-32a5-4b58-978c-d072eea00eb9.jpeg?1775619316"
+   },
+   "last": 3674.9,
+   "volume": 106.05197,
+   "converted_last": {
+    "btc": 0.07829354,
+    "eth": 2.528024,
+    "usd": 3670.97
+   },
+   "converted_volume": {
+    "btc": 8.303185,
+    "eth": 268.102,
+    "usd": 389313
+   },
+   "bid_ask_spread_percentage": 0.103554,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/GOLD(XAUT)_USD1",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "usd1-wlfi",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUM",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/61/small/kucoin.png?1706864282"
+   },
+   "last": 3686.49,
+   "volume": 105.3472,
+   "converted_last": {
+    "btc": 0.07848418,
+    "eth": 2.537164,
+    "usd": 3684.24
+   },
+   "converted_volume": {
+    "btc": 8.268089,
+    "eth": 267.283,
+    "usd": 388124
+   },
+   "bid_ask_spread_percentage": 0.231097,
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/XAUM-USDT",
+   "token_info_url": null,
+   "coin_id": "matrixdock-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 63993353.783160016
   },
   {
    "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
@@ -2249,29 +2249,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/665/small/uniswap-v3.png?1706864608"
    },
-   "last": 3659.6370154989,
-   "volume": 102.514885889,
+   "last": 3663.9592169769,
+   "volume": 103.7716554626,
    "converted_last": {
-    "btc": 0.07806356,
-    "eth": 2.519598,
-    "usd": 3657.78
+    "btc": 0.07800451,
+    "eth": 2.521657,
+    "usd": 3661.72
    },
    "converted_volume": {
-    "btc": 8.002677,
-    "eth": 258.296,
-    "usd": 374977
+    "btc": 8.094657,
+    "eth": 261.677,
+    "usd": 379983
    },
    "bid_ask_spread_percentage": 0.602836,
-   "timestamp": "2026-12-14T11:00:39+00:00",
-   "last_traded_at": "2026-12-14T11:00:39+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:23:18+00:00",
+   "last_traded_at": "2026-12-14T11:23:18+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -2282,95 +2282,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/61/small/kucoin.png?1706864282"
    },
-   "last": 3668.51,
-   "volume": 99.3554,
+   "last": 3672.59,
+   "volume": 98.0408,
    "converted_last": {
-    "btc": 0.07825283,
-    "eth": 2.525707,
-    "usd": 3666.65
+    "btc": 0.07818826,
+    "eth": 2.527597,
+    "usd": 3670.35
    },
    "converted_volume": {
-    "btc": 7.774841,
-    "eth": 250.943,
-    "usd": 364302
+    "btc": 7.665639,
+    "eth": 247.808,
+    "usd": 359844
    },
-   "bid_ask_spread_percentage": 0.014363,
-   "timestamp": "2026-12-14T10:58:16+00:00",
-   "last_traded_at": "2026-12-14T10:58:16+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.011164,
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.kucoin.com/trade/XAUT-USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "Gate",
-    "identifier": "gate",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
-   },
-   "last": 3663.13,
-   "volume": 89.556,
-   "converted_last": {
-    "btc": 0.07813807,
-    "eth": 2.522003,
-    "usd": 3661.27
-   },
-   "converted_volume": {
-    "btc": 6.997733,
-    "eth": 225.86,
-    "usd": 327889
-   },
-   "bid_ask_spread_percentage": 0.010546,
-   "timestamp": "2026-12-14T10:59:27+00:00",
-   "last_traded_at": "2026-12-14T10:59:27+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://gate.io/trade/PAXG_USDT",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Bitunix",
-    "identifier": "bitunix",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1185/small/APP_icon_1024.png?1706865197"
-   },
-   "last": 3667.6,
-   "volume": 88.454825,
-   "converted_last": {
-    "btc": 0.07823341,
-    "eth": 2.52508,
-    "usd": 3665.74
-   },
-   "converted_volume": {
-    "btc": 6.920123,
-    "eth": 223.356,
-    "usd": 324253
-   },
-   "bid_ask_spread_percentage": 0.012727,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade?symbol=XAUTUSDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -2381,61 +2315,94 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 187408.0,
-   "volume": 88.3819,
+   "last": 187614.0,
+   "volume": 97.1838,
    "converted_last": {
-    "btc": 0.07818738,
-    "eth": 2.521031,
-    "usd": 3659.86
+    "btc": 0.07821438,
+    "eth": 2.524191,
+    "usd": 3665.4
    },
    "converted_volume": {
-    "btc": 6.91035,
-    "eth": 222.814,
-    "usd": 323466
+    "btc": 7.601171,
+    "eth": 245.31,
+    "usd": 356218
    },
-   "bid_ask_spread_percentage": 0.026673,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.022914,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/PAXG_TRY",
    "token_info_url": null,
    "coin_id": "pax-gold",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   },
   {
-   "base": "0X68749665FF8D2D112FA859AA293F07A622782F38",
-   "target": "0XDAC17F958D2EE523A2206206994597C13D831EC7",
+   "base": "PAXG",
+   "target": "USDT",
    "market": {
-    "name": "Aero Slipstream (Ethereum)",
-    "identifier": "aero-slipstream-ethereum",
+    "name": "Gate",
+    "identifier": "gate",
     "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22392/small/open-uri20261023-4533-lvwou9.?1792721935"
+    "logo": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
    },
-   "last": 3666.0133801418,
-   "volume": 87.896423,
+   "last": 3668.15,
+   "volume": 90.941,
    "converted_last": {
-    "btc": 0.07819957,
-    "eth": 2.523988,
-    "usd": 3664.16
+    "btc": 0.07809373,
+    "eth": 2.524541,
+    "usd": 3665.91
    },
    "converted_volume": {
-    "btc": 6.873463,
-    "eth": 221.85,
-    "usd": 322066
+    "btc": 7.101922,
+    "eth": 229.584,
+    "usd": 333382
    },
-   "bid_ask_spread_percentage": 0.603548,
-   "timestamp": "2026-12-14T11:00:41+00:00",
-   "last_traded_at": "2026-12-14T11:00:41+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010273,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
+   "trade_url": "https://gate.io/trade/PAXG_USDT",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1185/small/APP_icon_1024.png?1706865197"
+   },
+   "last": 3672.5,
+   "volume": 89.236252,
+   "converted_last": {
+    "btc": 0.07818634,
+    "eth": 2.527535,
+    "usd": 3670.26
+   },
+   "converted_volume": {
+    "btc": 6.977056,
+    "eth": 225.548,
+    "usd": 327520
+   },
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade?symbol=XAUTUSDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -2446,29 +2413,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/22209/small/logo_transparent_200x200.png?1770865338"
    },
-   "last": 3666.52,
-   "volume": 86.0203932,
+   "last": 3673.48,
+   "volume": 86.6859089,
    "converted_last": {
-    "btc": 0.07821038,
-    "eth": 2.524337,
-    "usd": 3664.66
+    "btc": 0.0782072,
+    "eth": 2.52821,
+    "usd": 3671.24
    },
    "converted_volume": {
-    "btc": 6.727687,
-    "eth": 217.144,
-    "usd": 315236
+    "btc": 6.779462,
+    "eth": 219.16,
+    "usd": 318245
    },
-   "bid_ask_spread_percentage": 0.012728,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.012723,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.aivora.com/en-us/spot/XAUT_USDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -2479,29 +2446,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/37/small/poloniex.png?1706864269"
    },
-   "last": 3706.86,
-   "volume": 84.639683,
+   "last": 3657.82,
+   "volume": 84.672473,
    "converted_last": {
-    "btc": 0.07907087,
-    "eth": 2.55211,
-    "usd": 3704.98
+    "btc": 0.07787381,
+    "eth": 2.517432,
+    "usd": 3655.59
    },
    "converted_volume": {
-    "btc": 6.692533,
-    "eth": 216.01,
-    "usd": 313588
+    "btc": 6.593768,
+    "eth": 213.157,
+    "usd": 309528
    },
    "bid_ask_spread_percentage": 4.801316,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": true,
+   "timestamp": "2026-12-14T11:32:58+00:00",
+   "last_traded_at": "2026-12-14T11:32:58+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://poloniex.com/trade/PAXG_USDT/?type=spot",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "0X68749665FF8D2D112FA859AA293F07A622782F38",
+   "target": "0XDAC17F958D2EE523A2206206994597C13D831EC7",
+   "market": {
+    "name": "Aero Slipstream (Ethereum)",
+    "identifier": "aero-slipstream-ethereum",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22392/small/open-uri20261023-4533-lvwou9.?1792721935"
+   },
+   "last": 3676.3251670379,
+   "volume": 82.702521,
+   "converted_last": {
+    "btc": 0.07826778,
+    "eth": 2.530168,
+    "usd": 3674.08
+   },
+   "converted_volume": {
+    "btc": 6.472942,
+    "eth": 209.251,
+    "usd": 303856
+   },
+   "bid_ask_spread_percentage": 0.603553,
+   "timestamp": "2026-12-14T11:32:54+00:00",
+   "last_traded_at": "2026-12-14T11:32:54+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -2512,29 +2512,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/812/small/YtFwQwJr_400x400.jpg?1706864837"
    },
-   "last": 3669.77,
-   "volume": 80.651256,
+   "last": 3670.12,
+   "volume": 80.937446,
    "converted_last": {
-    "btc": 0.0782797,
-    "eth": 2.526574,
-    "usd": 3667.91
+    "btc": 0.07813567,
+    "eth": 2.525897,
+    "usd": 3667.88
    },
    "converted_volume": {
-    "btc": 6.313356,
-    "eth": 203.771,
-    "usd": 295822
+    "btc": 6.324102,
+    "eth": 204.44,
+    "usd": 296869
    },
-   "bid_ask_spread_percentage": 0.010082,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.010545,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bingx.com/en-us/spot/XAUTUSDT",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -2545,29 +2545,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/254/small/unnamed_%281%29.png?1706864350"
    },
-   "last": 3671.82,
-   "volume": 78.72165,
+   "last": 3679.4,
+   "volume": 80.3424,
    "converted_last": {
-    "btc": 0.07832343,
-    "eth": 2.527986,
-    "usd": 3669.96
+    "btc": 0.07833324,
+    "eth": 2.532284,
+    "usd": 3677.15
    },
    "converted_volume": {
-    "btc": 6.16575,
-    "eth": 199.007,
-    "usd": 288905
+    "btc": 6.29348,
+    "eth": 203.45,
+    "usd": 295431
    },
-   "bid_ask_spread_percentage": 0.474248,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.463999,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitrue.com/trade/xaut_usdt",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "XAUT",
@@ -2578,29 +2578,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/254/small/unnamed_%281%29.png?1706864350"
    },
-   "last": 4734.97,
-   "volume": 78.31275,
+   "last": 4736.32,
+   "volume": 79.95795,
    "converted_last": {
-    "btc": 0.07828104,
-    "eth": 2.528415,
-    "usd": 3670.58
+    "btc": 0.07841057,
+    "eth": 2.531802,
+    "usd": 3676.45
    },
    "converted_volume": {
-    "btc": 6.130404,
-    "eth": 198.007,
-    "usd": 287453
+    "btc": 6.269548,
+    "eth": 202.438,
+    "usd": 293962
    },
-   "bid_ask_spread_percentage": 0.474224,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.46108,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitrue.com/trade/xaut_xrp",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "ripple",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "DigiFinex",
+    "identifier": "digifinex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/225/small/DF_logo.png?1706864334"
+   },
+   "last": 3670.5506,
+   "volume": 79.0198,
+   "converted_last": {
+    "btc": 0.07814484,
+    "eth": 2.526194,
+    "usd": 3668.31
+   },
+   "converted_volume": {
+    "btc": 6.174989,
+    "eth": 199.619,
+    "usd": 289869
+   },
+   "bid_ask_spread_percentage": 0.04826,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/paxg",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
@@ -2614,124 +2647,26 @@
    "last": 0.9939937239,
    "volume": 74.4505618796,
    "converted_last": {
-    "btc": 0.07816672,
-    "eth": 2.524698,
-    "usd": 3665.19
+    "btc": 0.07818464,
+    "eth": 2.524565,
+    "usd": 3665.94
    },
    "converted_volume": {
-    "btc": 5.819556,
-    "eth": 187.965,
-    "usd": 272875
+    "btc": 5.82089,
+    "eth": 187.955,
+    "usd": 272932
    },
    "bid_ask_spread_percentage": 0.602987,
    "timestamp": "2026-12-14T10:12:48+00:00",
    "last_traded_at": "2026-12-14T10:12:48+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "paxgy",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "DigiFinex",
-    "identifier": "digifinex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/225/small/DF_logo.png?1706864334"
-   },
-   "last": 3663.3317,
-   "volume": 73.9786,
-   "converted_last": {
-    "btc": 0.07814237,
-    "eth": 2.522142,
-    "usd": 3661.48
-   },
-   "converted_volume": {
-    "btc": 5.780863,
-    "eth": 186.585,
-    "usd": 270871
-   },
-   "bid_ask_spread_percentage": 0.04826,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/paxg",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "Bitget",
-    "identifier": "bitget",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
-   },
-   "last": 3663.85,
-   "volume": 69.929,
-   "converted_last": {
-    "btc": 0.07815342,
-    "eth": 2.522499,
-    "usd": 3661.99
-   },
-   "converted_volume": {
-    "btc": 5.465191,
-    "eth": 176.396,
-    "usd": 256080
-   },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.bitget.com/en/spot/PAXGUSDT_SPBL",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USD",
-   "market": {
-    "name": "Bitfinex",
-    "identifier": "bitfinex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/4/small/BItfinex.png?1706864245"
-   },
-   "last": 3668.7,
-   "volume": 67.33061087,
-   "converted_last": {
-    "btc": 0.0784159,
-    "eth": 2.528399,
-    "usd": 3670.56
-   },
-   "converted_volume": {
-    "btc": 5.27979,
-    "eth": 170.239,
-    "usd": 247141
-   },
-   "bid_ask_spread_percentage": 0.081744,
-   "timestamp": "2026-12-14T10:57:03+00:00",
-   "last_traded_at": "2026-12-14T10:57:03+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://trading.bitfinex.com/t/XAUT:USD?type=exchange",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -2742,29 +2677,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1185/small/APP_icon_1024.png?1706865197"
    },
-   "last": 3664.2,
-   "volume": 67.0505,
+   "last": 3669.25,
+   "volume": 70.4812,
    "converted_last": {
-    "btc": 0.07816089,
-    "eth": 2.52274,
-    "usd": 3662.34
+    "btc": 0.07811715,
+    "eth": 2.525298,
+    "usd": 3667.01
    },
    "converted_volume": {
-    "btc": 5.240727,
-    "eth": 169.151,
-    "usd": 245562
+    "btc": 5.50579,
+    "eth": 177.986,
+    "usd": 258455
    },
    "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.bitunix.com/spot-trade?symbol=PAXGUSDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
+   },
+   "last": 3669.68,
+   "volume": 69.4426,
+   "converted_last": {
+    "btc": 0.0781263,
+    "eth": 2.525594,
+    "usd": 3667.44
+   },
+   "converted_volume": {
+    "btc": 5.425294,
+    "eth": 175.384,
+    "usd": 254677
+   },
+   "bid_ask_spread_percentage": 0.010273,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/en/spot/PAXGUSDT_SPBL",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -2775,28 +2743,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 186861.08,
-   "volume": 66.492,
+   "last": 187071.99,
+   "volume": 68.8221,
    "converted_last": {
-    "btc": 0.07795921,
-    "eth": 2.513674,
-    "usd": 3649.18
+    "btc": 0.07798842,
+    "eth": 2.516898,
+    "usd": 3654.81
    },
    "converted_volume": {
-    "btc": 5.183664,
-    "eth": 167.139,
-    "usd": 242641
+    "btc": 5.367327,
+    "eth": 173.218,
+    "usd": 251532
    },
-   "bid_ask_spread_percentage": 0.734642,
-   "timestamp": "2026-12-14T11:01:57+00:00",
-   "last_traded_at": "2026-12-14T11:01:57+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.835147,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/XAUT_TRY",
    "token_info_url": null,
    "coin_id": "tether-gold",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -2807,62 +2775,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/837/small/btzlogo200x200_darkgreen.png?1706864859"
    },
-   "last": 3662.0,
-   "volume": 65.4234,
+   "last": 3667.0,
+   "volume": 65.0426,
    "converted_last": {
-    "btc": 0.07811396,
-    "eth": 2.521225,
-    "usd": 3660.14
+    "btc": 0.07806925,
+    "eth": 2.52375,
+    "usd": 3664.76
    },
    "converted_volume": {
-    "btc": 5.110481,
-    "eth": 164.947,
-    "usd": 239459
+    "btc": 5.077827,
+    "eth": 164.151,
+    "usd": 238366
    },
-   "bid_ask_spread_percentage": 0.0273,
-   "timestamp": "2026-12-14T11:00:40+00:00",
-   "last_traded_at": "2026-12-14T11:00:40+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.027263,
+   "timestamp": "2026-12-14T11:30:08+00:00",
+   "last_traded_at": "2026-12-14T11:30:08+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://trade.bitazza.com/gl/exchange",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "Icrypex",
-    "identifier": "icrypex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/1222/small/X.png?1706865230"
-   },
-   "last": 3668.3,
-   "volume": 64.13558183,
-   "converted_last": {
-    "btc": 0.07824835,
-    "eth": 2.525562,
-    "usd": 3666.44
-   },
-   "converted_volume": {
-    "btc": 5.018503,
-    "eth": 161.978,
-    "usd": 235149
-   },
-   "bid_ask_spread_percentage": 0.103644,
-   "timestamp": "2026-12-14T11:02:31+00:00",
-   "last_traded_at": "2026-12-14T11:02:31+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.icrypex.com/en/trade/spot/XAUTUSDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -2873,29 +2808,94 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/1341/small/bitcastle_logo.png?1706865343"
    },
-   "last": 0.078283,
-   "volume": 63.5471,
+   "last": 0.078239,
+   "volume": 64.8116,
    "converted_last": {
-    "btc": 0.0783626,
-    "eth": 2.526681,
-    "usd": 3668.07
+    "btc": 0.07837076,
+    "eth": 2.529238,
+    "usd": 3672.73
    },
    "converted_volume": {
-    "btc": 4.979716,
-    "eth": 160.563,
-    "usd": 233095
+    "btc": 5.079334,
+    "eth": 163.924,
+    "usd": 238035
    },
-   "bid_ask_spread_percentage": 0.024267,
-   "timestamp": "2026-12-14T11:02:37+00:00",
-   "last_traded_at": "2026-12-14T11:02:37+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.180095,
+   "timestamp": "2026-12-14T11:33:00+00:00",
+   "last_traded_at": "2026-12-14T11:33:00+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://bitcastle.io/en/exchange/XAUT_BTC",
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "bitcoin",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USD",
+   "market": {
+    "name": "Bitfinex",
+    "identifier": "bitfinex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/4/small/BItfinex.png?1706864245"
+   },
+   "last": 3674.0,
+   "volume": 64.16662546,
+   "converted_last": {
+    "btc": 0.07844576,
+    "eth": 2.531658,
+    "usd": 3676.24
+   },
+   "converted_volume": {
+    "btc": 5.0336,
+    "eth": 162.448,
+    "usd": 235892
+   },
+   "bid_ask_spread_percentage": 0.081633,
+   "timestamp": "2026-12-14T11:20:07+00:00",
+   "last_traded_at": "2026-12-14T11:20:07+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trading.bitfinex.com/t/XAUT:USD?type=exchange",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "Icrypex",
+    "identifier": "icrypex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/1222/small/X.png?1706865230"
+   },
+   "last": 3668.5,
+   "volume": 63.90913847,
+   "converted_last": {
+    "btc": 0.07810118,
+    "eth": 2.524782,
+    "usd": 3666.26
+   },
+   "converted_volume": {
+    "btc": 4.991379,
+    "eth": 161.357,
+    "usd": 234308
+   },
+   "bid_ask_spread_percentage": 0.05989,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.icrypex.com/en/trade/spot/XAUTUSDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "0X68749665FF8D2D112FA859AA293F07A622782F38",
@@ -2909,26 +2909,59 @@
    "last": 1.0009777534,
    "volume": 63.311963,
    "converted_last": {
-    "btc": 0.07815845,
-    "eth": 2.524455,
-    "usd": 3664.83
+    "btc": 0.07828028,
+    "eth": 2.527595,
+    "usd": 3670.34
    },
    "converted_volume": {
-    "btc": 4.948365,
-    "eth": 159.828,
-    "usd": 232028
+    "btc": 4.956078,
+    "eth": 160.027,
+    "usd": 232377
    },
    "bid_ask_spread_percentage": 0.605998,
    "timestamp": "2026-12-14T10:54:36+00:00",
    "last_traded_at": "2026-12-14T10:54:36+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "tether-gold",
    "target_coin_id": "pax-gold",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "0XE904AEA5E1B110C9174728FA2EFFC8AED19E98EF",
+   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+   "market": {
+    "name": "Aero Slipstream (Base)",
+    "identifier": "aero-slipstream-base",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
+   },
+   "last": 3666.0224566065,
+   "volume": 61.2637206121,
+   "converted_last": {
+    "btc": 0.07804843,
+    "eth": 2.523077,
+    "usd": 3663.78
+   },
+   "converted_volume": {
+    "btc": 4.781537,
+    "eth": 154.573,
+    "usd": 224457
+   },
+   "bid_ask_spread_percentage": 0.602997,
+   "timestamp": "2026-12-14T11:22:49+00:00",
+   "last_traded_at": "2026-12-14T11:22:49+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
@@ -2940,94 +2973,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/22399/small/data.?1793343897"
    },
    "last": 3655.3156416307,
-   "volume": 59.8288207185,
+   "volume": 59.4684005521,
    "converted_last": {
-    "btc": 0.07797138,
-    "eth": 2.516623,
-    "usd": 3653.46
+    "btc": 0.07782049,
+    "eth": 2.515708,
+    "usd": 3653.08
    },
    "converted_volume": {
-    "btc": 4.664936,
-    "eth": 150.567,
-    "usd": 218582
+    "btc": 4.62786,
+    "eth": 149.605,
+    "usd": 217243
    },
    "bid_ask_spread_percentage": 0.60378,
-   "timestamp": "2026-12-14T10:37:52+00:00",
-   "last_traded_at": "2026-12-14T10:37:52+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
+   "timestamp": "2026-12-14T11:14:06+00:00",
+   "last_traded_at": "2026-12-14T11:14:06+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": true,
    "is_stale": false,
    "trade_url": null,
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "0XE904AEA5E1B110C9174728FA2EFFC8AED19E98EF",
-   "target": "0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
-   "market": {
-    "name": "Aero Slipstream (Base)",
-    "identifier": "aero-slipstream-base",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/22389/small/open-uri20261023-5890-hp7ph9.?1792721835"
-   },
-   "last": 3662.6152574636,
-   "volume": 59.6777569321,
-   "converted_last": {
-    "btc": 0.07812709,
-    "eth": 2.521649,
-    "usd": 3660.76
-   },
-   "converted_volume": {
-    "btc": 4.662449,
-    "eth": 150.486,
-    "usd": 218466
-   },
-   "bid_ask_spread_percentage": 0.602996,
-   "timestamp": "2026-12-14T11:02:34+00:00",
-   "last_traded_at": "2026-12-14T11:02:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "XAUT",
-   "target": "USDT",
-   "market": {
-    "name": "KCEX",
-    "identifier": "kcex",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
-   },
-   "last": 3667.4,
-   "volume": 58.594,
-   "converted_last": {
-    "btc": 0.07822915,
-    "eth": 2.524943,
-    "usd": 3665.54
-   },
-   "converted_volume": {
-    "btc": 4.583759,
-    "eth": 147.946,
-    "usd": 214779
-   },
-   "bid_ask_spread_percentage": 0.010273,
-   "timestamp": "2026-12-14T11:02:33+00:00",
-   "last_traded_at": "2026-12-14T11:02:33+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/XAUT_USDT",
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "XAUT",
@@ -3038,28 +3005,28 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/589/small/h2oMjPp6_400x400.jpg?1706864542"
    },
-   "last": 3664.69,
-   "volume": 57.0098,
+   "last": 3669.93,
+   "volume": 57.0168,
    "converted_last": {
-    "btc": 0.07833019,
-    "eth": 2.525636,
-    "usd": 3666.55
+    "btc": 0.07835886,
+    "eth": 2.528854,
+    "usd": 3672.17
    },
    "converted_volume": {
-    "btc": 4.465588,
-    "eth": 143.986,
-    "usd": 209029
+    "btc": 4.467772,
+    "eth": 144.187,
+    "usd": 209376
    },
-   "bid_ask_spread_percentage": 0.010819,
-   "timestamp": "2026-12-14T11:01:56+00:00",
-   "last_traded_at": "2026-12-14T11:01:56+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.030509,
+   "timestamp": "2026-12-14T11:28:35+00:00",
+   "last_traded_at": "2026-12-14T11:28:35+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://crypto.com/exchange/trade/spot/XAUT_USD",
    "token_info_url": null,
    "coin_id": "tether-gold",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "0X45804880DE22913DAFE09F4980848ECE6ECBAF78",
@@ -3070,29 +3037,62 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/535/small/256x256_Black-1.png?1706864503"
    },
-   "last": 2.5185641583,
-   "volume": 56.0972440638,
+   "last": 2.5224695019,
+   "volume": 56.9836773571,
    "converted_last": {
-    "btc": 0.07808211,
-    "eth": 2.521989,
-    "usd": 3661.25
+    "btc": 0.07820382,
+    "eth": 2.525126,
+    "usd": 3666.76
    },
    "converted_volume": {
-    "btc": 4.380191,
-    "eth": 141.477,
-    "usd": 205386
+    "btc": 4.456341,
+    "eth": 143.891,
+    "usd": 208945
    },
    "bid_ask_spread_percentage": 0.602755,
-   "timestamp": "2026-12-14T10:33:20+00:00",
-   "last_traded_at": "2026-12-14T10:33:20+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:13:42+00:00",
+   "last_traded_at": "2026-12-14T11:13:42+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://app.uniswap.org/#/swap?inputCurrency=0x45804880de22913dafe09f4980848ece6ecbaf78&outputCurrency=0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "weth",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "XAUT",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/11953/small/photo_2025-05-27_02-31-22.jpg?1748284326"
+   },
+   "last": 3672.29,
+   "volume": 56.496,
+   "converted_last": {
+    "btc": 0.07818187,
+    "eth": 2.527391,
+    "usd": 3670.05
+   },
+   "converted_volume": {
+    "btc": 4.416963,
+    "eth": 142.787,
+    "usd": 207343
+   },
+   "bid_ask_spread_percentage": 0.010272,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/XAUT_USDT",
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 2969007623.941587
   },
   {
    "base": "PAXG",
@@ -3103,62 +3103,29 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/418/small/800_800.jpg?1706864419"
    },
-   "last": 0.07803,
-   "volume": 54.1992,
+   "last": 0.07807,
+   "volume": 56.2702,
    "converted_last": {
-    "btc": 0.07810935,
-    "eth": 2.518515,
-    "usd": 3656.21
+    "btc": 0.07820148,
+    "eth": 2.523774,
+    "usd": 3664.8
    },
    "converted_volume": {
-    "btc": 4.233464,
-    "eth": 136.501,
-    "usd": 198164
+    "btc": 4.400413,
+    "eth": 142.013,
+    "usd": 206219
    },
    "bid_ask_spread_percentage": 0.242812,
-   "timestamp": "2026-12-14T10:54:34+00:00",
-   "last_traded_at": "2026-12-14T10:54:34+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "timestamp": "2026-12-14T11:31:15+00:00",
+   "last_traded_at": "2026-12-14T11:31:15+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://whitebit.com/trade/PAXG_BTC",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "bitcoin",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "0X68749665FF8D2D112FA859AA293F07A622782F38",
-   "target": "0XC02AAA39B223FE8D0A0E5C4F27EAD9083C756CC2",
-   "market": {
-    "name": "Uniswap V3 (Ethereum)",
-    "identifier": "uniswap_v3",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/665/small/uniswap-v3.png?1706864608"
-   },
-   "last": 2.5231540226,
-   "volume": 52.300831,
-   "converted_last": {
-    "btc": 0.07816047,
-    "eth": 2.52452,
-    "usd": 3664.93
-   },
-   "converted_volume": {
-    "btc": 4.087858,
-    "eth": 132.035,
-    "usd": 191679
-   },
-   "bid_ask_spread_percentage": 0.603182,
-   "timestamp": "2026-12-14T11:01:20+00:00",
-   "last_traded_at": "2026-12-14T11:01:20+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
-   "coin_id": "tether-gold",
-   "target_coin_id": "weth",
-   "coin_mcap_usd": 2965166924.4833574
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -3169,29 +3136,128 @@
     "has_trading_incentive": false,
     "logo": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
    },
-   "last": 3661.56,
-   "volume": 52.205,
+   "last": 3666.08,
+   "volume": 53.4223,
    "converted_last": {
-    "btc": 0.07810458,
-    "eth": 2.520922,
-    "usd": 3659.7
+    "btc": 0.07804966,
+    "eth": 2.523117,
+    "usd": 3663.84
    },
    "converted_volume": {
-    "btc": 4.077449,
-    "eth": 131.605,
-    "usd": 191055
+    "btc": 4.169592,
+    "eth": 134.791,
+    "usd": 195731
    },
-   "bid_ask_spread_percentage": 0.022663,
-   "timestamp": "2026-12-14T11:02:32+00:00",
-   "last_traded_at": "2026-12-14T11:02:32+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.029731,
+   "timestamp": "2026-12-14T11:32:55+00:00",
+   "last_traded_at": "2026-12-14T11:32:55+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://www.binance.com/en/trade/PAXG_USDC",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "0X68749665FF8D2D112FA859AA293F07A622782F38",
+   "target": "0XC02AAA39B223FE8D0A0E5C4F27EAD9083C756CC2",
+   "market": {
+    "name": "Uniswap V3 (Ethereum)",
+    "identifier": "uniswap_v3",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/665/small/uniswap-v3.png?1706864608"
+   },
+   "last": 2.524666999,
+   "volume": 52.860177,
+   "converted_last": {
+    "btc": 0.07829952,
+    "eth": 2.528217,
+    "usd": 3671.25
+   },
+   "converted_volume": {
+    "btc": 4.138927,
+    "eth": 133.642,
+    "usd": 194063
+   },
+   "bid_ask_spread_percentage": 0.603184,
+   "timestamp": "2026-12-14T11:14:44+00:00",
+   "last_traded_at": "2026-12-14T11:14:44+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "tether-gold",
+   "target_coin_id": "weth",
+   "coin_mcap_usd": 2969007623.941587
+  },
+  {
+   "base": "PAXG",
+   "target": "USDT",
+   "market": {
+    "name": "Tothemoon",
+    "identifier": "cryptology",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/287/small/tothemoon.png?1732508491"
+   },
+   "last": 3666.825005,
+   "volume": 51.88371917,
+   "converted_last": {
+    "btc": 0.07806552,
+    "eth": 2.523629,
+    "usd": 3664.59
+   },
+   "converted_volume": {
+    "btc": 4.05033,
+    "eth": 130.935,
+    "usd": 190132
+   },
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-14T11:32:53+00:00",
+   "last_traded_at": "2026-12-14T11:32:53+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://cryptology.com/app/next/trading/PAXG_USDT",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 1603311642.829952
+  },
+  {
+   "base": "PAXG",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false,
+    "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
+   },
+   "last": 3667.22,
+   "volume": 49.6044,
+   "converted_last": {
+    "btc": 0.07807393,
+    "eth": 2.523901,
+    "usd": 3664.98
+   },
+   "converted_volume": {
+    "btc": 3.87281,
+    "eth": 125.197,
+    "usd": 181799
+   },
+   "bid_ask_spread_percentage": 0.076924,
+   "timestamp": "2026-12-14T11:32:56+00:00",
+   "last_traded_at": "2026-12-14T11:32:56+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange?coin=PAXG_USDC",
+   "token_info_url": null,
+   "coin_id": "pax-gold",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 1603311642.829952
   },
   {
    "base": "PAXG",
@@ -3203,94 +3269,28 @@
     "logo": "https://coin-images.coingecko.com/markets/images/436/small/logo_circle_100x100.png?1706864435"
    },
    "last": 3670.44,
-   "volume": 49.62,
+   "volume": 47.6,
    "converted_last": {
-    "btc": 0.07829399,
-    "eth": 2.527036,
-    "usd": 3668.58
+    "btc": 0.07814248,
+    "eth": 2.526117,
+    "usd": 3668.2
    },
    "converted_volume": {
-    "btc": 3.884948,
-    "eth": 125.392,
-    "usd": 182035
+    "btc": 3.719582,
+    "eth": 120.243,
+    "usd": 174606
    },
-   "bid_ask_spread_percentage": 0.281141,
-   "timestamp": "2026-12-14T10:45:24+00:00",
-   "last_traded_at": "2026-12-14T10:45:24+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
+   "bid_ask_spread_percentage": 0.231417,
+   "timestamp": "2026-12-14T11:27:02+00:00",
+   "last_traded_at": "2026-12-14T11:27:02+00:00",
+   "last_fetch_at": "2026-12-14T11:32:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
    "trade_url": "https://tokpie.com/view_exchange/PAXG-USDT",
    "token_info_url": null,
    "coin_id": "pax-gold",
    "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDC",
-   "market": {
-    "name": "Biconomy.com",
-    "identifier": "biconomy",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144"
-   },
-   "last": 3660.34,
-   "volume": 49.3267,
-   "converted_last": {
-    "btc": 0.07807855,
-    "eth": 2.520082,
-    "usd": 3658.49
-   },
-   "converted_volume": {
-    "btc": 3.851357,
-    "eth": 124.307,
-    "usd": 180461
-   },
-   "bid_ask_spread_percentage": 0.0759,
-   "timestamp": "2026-12-14T11:01:15+00:00",
-   "last_traded_at": "2026-12-14T11:01:15+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange?coin=PAXG_USDC",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "usd-coin",
-   "coin_mcap_usd": 1601139479.7762125
-  },
-  {
-   "base": "PAXG",
-   "target": "USDT",
-   "market": {
-    "name": "Tothemoon",
-    "identifier": "cryptology",
-    "has_trading_incentive": false,
-    "logo": "https://coin-images.coingecko.com/markets/images/287/small/tothemoon.png?1732508491"
-   },
-   "last": 3663.655005,
-   "volume": 48.45889662,
-   "converted_last": {
-    "btc": 0.07814926,
-    "eth": 2.522364,
-    "usd": 3661.8
-   },
-   "converted_volume": {
-    "btc": 3.787027,
-    "eth": 122.231,
-    "usd": 177447
-   },
-   "bid_ask_spread_percentage": null,
-   "timestamp": "2026-12-14T11:02:35+00:00",
-   "last_traded_at": "2026-12-14T11:02:35+00:00",
-   "last_fetch_at": "2026-12-14T11:02:50+00:00",
-   "is_anomaly": false,
-   "is_stale": false,
-   "trade_url": "https://cryptology.com/app/next/trading/PAXG_USDT",
-   "token_info_url": null,
-   "coin_id": "pax-gold",
-   "target_coin_id": "tether",
-   "coin_mcap_usd": 1601139479.7762125
+   "coin_mcap_usd": 1603311642.829952
   }
  ]
 }
